@@ -1,25 +1,11 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
-    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-
-<html xmlns="http://www.w3.org/1999/xhtml">
-  <head>
-    <meta name="generator" content="HTML Tidy, see www.w3.org" />
-
-    <title>New features with Apache 2.0</title>
-  </head>
-  <!-- Background white, links blue (unvisited), navy (visited), red (active) -->
-
-  <body bgcolor="#FFFFFF" text="#000000" link="#0000FF"
-  vlink="#000080" alink="#FF0000">
-    <!--#include virtual="header.html" -->
-
-    <h1 align="center">Overview of New Features in Apache 2.0</h1>
-
-    <p>Enhancements: <a href="#core">Core</a> | <a
-    href="#module">Module</a></p>
-    <hr />
-
-    <h2><a id="core" name="core">Core Enhancements:</a></h2>
+<html><head><META http-equiv="Content-Type" content="text/html; charset=ISO-8859-1"><!--
+        XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+              This file is generated from xml source: DO NOT EDIT
+        XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+      --><title>Overview of new features in Apache 2.0 - Apache HTTP Server</title><link href="./style/manual.css" type="text/css" rel="stylesheet"></head><body><blockquote><div align="center"><img src="./images/sub.gif" alt="[APACHE DOCUMENTATION]"><h3>Apache HTTP Server Version 2.0</h3></div><h1 align="center">Overview of new features in Apache 2.0</h1>
+  <p>Enhancements:</p>
+<ul><li><a href="#core">Core Enhancements</a></li><li><a href="#module">Module Enhancements</a></li></ul><hr><h2><a name="core">Core Enhancements</a></h2>
+    
 
     <dl>
       <dt><strong>Unix Threading</strong></dt>
@@ -46,8 +32,7 @@
 
       <dd>Apache 2.0 is faster and more stable on non-Unix
       platforms such as BeOS, OS/2, and Windows. With the
-      introduction of platform-specific <a
-      href="mpm.html">multi-processing modules</a> (MPMs) and the
+      introduction of platform-specific <a href="mpm.html">multi-processing modules</a> (MPMs) and the
       Apache Portable Runtime (APR), these platforms are now
       implemented in their native API, avoiding the often buggy and
       poorly performing POSIX-emulation layers.</dd>
@@ -65,8 +50,7 @@
 
       <dd>On systems where IPv6 is supported by the underlying
       Apache Portable Runtime library, Apache gets IPv6 listening
-      sockets by default. Additionally, the Listen,
-      NameVirtualHost, and &lt;VirtualHost&gt; directives support
+      sockets by default. Additionally, the <a href="./mod/mpm_common.html#listen" class="directive"><code class="directive">Listen</code></a>, <a href="./mod/core.html#namevirtualhost" class="directive"><code class="directive">NameVirtualHost</code></a>, and <a href="./mod/core.html#virtualhost" class="directive"><code class="directive">VirtualHost</code></a> directives support
       IPv6 numeric address strings (e.g., "Listen
       [fe80::1]:8080").</dd>
 
@@ -81,12 +65,12 @@
       <dt><strong>Multilanguage Error Responses</strong></dt>
 
       <dd>Error response messages to the browser are now provided in 
-      several languages, using SSI documents.  They may be customized 
+      several languages, using SSI documents. They may be customized 
       by the administrator to achieve a consistent look and feel.</dd>
 
       <dt><strong>Simplified configuration</strong></dt>
 
-      <dd>Many confusing directives have been simplified.  The often
+      <dd>Many confusing directives have been simplified. The often
       confusing Port and BindAddress directives are gone; only the
       Listen directive is used for IP address binding; the
       ServerName directive specifies the server name and port number
@@ -95,22 +79,20 @@
       <dt><strong>Native Windows NT Unicode Support</strong></dt>
 
       <dd>Apache 2.0 on Windows NT now uses utf-8 for all filename
-      encodings.  These directly translate to the underlying Unicode
+      encodings. These directly translate to the underlying Unicode
       file system, providing multilanguage support for all Windows 
       NT-based installations, including Windows 2000 and Windows XP.
       <em>This support does not extend to Windows 95, 98 or ME, which 
       continue to use the machine's local codepage for filesystem 
       access.</em></dd>
-
     </dl>
-    <hr />
-
-    <h2><a id="module" name="module">Module Enhancements:</a></h2>
+  <h2><a name="module">Module Enhancements</a></h2>
+    
 
     <dl>
       <dt><strong>mod_ssl</strong></dt>
 
-      <dd>New module in Apache 2.0.  This module is an interface
+      <dd>New module in Apache 2.0. This module is an interface
       to the SSL/TLS encryption protocols provided by
       OpenSSL.</dd>
 
@@ -146,24 +128,21 @@
 
       <dd>The proxy module has been completely rewritten to take advantage
       of the new filter infrastructure and to implement a more
-      reliable, HTTP/1.1 compliant proxy.  In addition, new
+      reliable, HTTP/1.1 compliant proxy. In addition, new
       &lt;Proxy&gt; configuration sections provide more readable
       (and internally faster) control of proxied sites; overloaded 
-      &lt;Directory "proxy:..."&gt; configuration are not supported.  The
+      &lt;Directory "proxy:..."&gt; configuration are not supported. The
       module is now divided into specific protocol support modules 
       including proxy_connect, proxy_ftp and proxy_http.</dd>
 
       <dt><strong>mod_negotiation</strong></dt>
 
-      <dd>A new <a
-      href="mod/mod_negotiation.html#forcelanguagepriority"
-      >ForceLanguagePriority</a>
-      directive can be used to assure that the client receives a
-      single document in all cases, rather than NOT ACCEPTABLE or
-      MULTIPLE CHOICES responses.  In addition, the negotiation and MultiViews
-      algorithms have been cleaned up to provide more consistent
-      results and a new form of type map that can include document
-      content is provided.</dd>
+      <dd>A new <a href="./mod/mod_negotiation.html#forcelanguagepriority" class="directive"><code class="directive">ForceLanguagePriority</code></a> directive can be used to assure that
+      the client receives a single document in all cases, rather than
+      NOT ACCEPTABLE or MULTIPLE CHOICES responses. In addition, the
+      negotiation and MultiViews algorithms have been cleaned up to
+      provide more consistent results and a new form of type map that
+      can include document content is provided.</dd>
 
       <dt><strong>mod_autoindex</strong></dt>
 
@@ -177,25 +156,19 @@
       <dd>New directives allow the default start and end tags for SSI elements
       to be changed and allow for error and time format configuration
       to take place in the main configuration file rather than in the
-      SSI document.  Results from regular expression parsing and grouping
+      SSI document. Results from regular expression parsing and grouping
       (now based on Perl's regular expression syntax) can be retrieved
       using mod_include's variables $0 .. $9.</dd>
 
       <dt><strong>mod_auth_dbm</strong></dt>
 
       <dd>Now supports multiple types of DBM-like databases using the
-      <a
-      href="mod/mod_auth_dbm.html#authdbmtype">AuthDBMType</a>
+      <a href="./mod/mod_auth_dbm.html#authdbmtype" class="directive"><code class="directive">AuthDBMType</code></a>
       directive.</dd>
 
       <dt><strong>mod_auth_db</strong></dt>
 
       <dd>Has been removed in favor of mod_auth_dbm with the AuthDBMType
       directive.</dd>
-
-
     </dl>
-    <!--#include virtual="footer.html" -->
-  </body>
-</html>
-
+  <hr></blockquote><h3 align="center">Apache HTTP Server Version 2.0</h3><a href="./"><img src="./images/index.gif" alt="Index"></a><a href="./"><img src="./images/home.gif" alt="Home"></a></body></html>
