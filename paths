@@ -1,20 +1,13 @@
 A
 dir
-/httpd/httpd/trunk/docs/manual/misc
+/httpd/httpd/branches/1.3.x/htdocs/manual/misc
 
 
 
 
-A
+D
 dir
-/httpd/httpd/trunk/docs/manual/developer
-
-
-
-
-A
-dir
-/httpd/httpd/trunk/docs/manual/platform
+/httpd/httpd/branches/1.3.x/htdocs/manual/info
 
 
 
