@@ -63,6 +63,11 @@ modules/test/*.so
 modules/test/Makefile
 os/.deps
 os/Makefile
+os/beos/*.la
+os/beos/*.lo
+os/beos/.deps
+os/beos/.libs
+os/beos/Makefile
 os/bs2000/Makefile
 os/os2/*.la
 os/os2/*.lo
@@ -121,6 +126,11 @@ server/gen_uri_delims_D
 server/gen_uri_delims_R
 server/mpm/.deps
 server/mpm/Makefile
+server/mpm/beos/*.la
+server/mpm/beos/*.lo
+server/mpm/beos/.deps
+server/mpm/beos/.libs
+server/mpm/beos/Makefile
 server/mpm/dexter/*.la
 server/mpm/dexter/*.lo
 server/mpm/dexter/.deps
