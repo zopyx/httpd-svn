@@ -1,83 +1,62 @@
 D
 dir
-/httpd/httpd/branches/PCRE/os
+/httpd/httpd/tags/INITIAL/build
 
 
 
 
 D
 dir
-/httpd/httpd/branches/PCRE/modules
-
-
-
-
-D
-dir
-/httpd/httpd/branches/PCRE/support
+/httpd/httpd/tags/INITIAL/support
 
 
 
 
 A
 dir
-/httpd/httpd/branches/PCRE
-/httpd/httpd/trunk
-85154
+/httpd/httpd/tags/INITIAL
+/httpd/httpd/branches/avendor
+85157
 
 
 D
 dir
-/httpd/httpd/branches/PCRE/docs
-
-
-
-
-D
-dir
-/httpd/httpd/branches/PCRE/server
+/httpd/httpd/tags/INITIAL/docs
 
 
 
 
 D
 dir
-/httpd/httpd/branches/PCRE/include
+/httpd/httpd/tags/INITIAL/server
 
 
 
 
 D
 dir
-/httpd/httpd/branches/PCRE/build
+/httpd/httpd/tags/INITIAL/os
 
 
 
 
 D
 dir
-/httpd/httpd/branches/PCRE/test
+/httpd/httpd/tags/INITIAL/modules
 
 
 
 
 D
 dir
-/httpd/httpd/branches/PCRE/srclib/pcre/testdata
+/httpd/httpd/tags/INITIAL/include
 
 
 
 
 D
 dir
-/httpd/httpd/branches/PCRE/srclib/expat-lite
-
-
-
-
-D
-dir
-/httpd/httpd/branches/PCRE/srclib/pcre/doc
+/httpd/httpd/tags/INITIAL/test
 
 
 
