@@ -231,6 +231,7 @@ modules/proxy/*.la
 modules/proxy/*.lo
 modules/proxy/*.mak
 modules/proxy/*.plg
+modules/proxy/*.rc
 modules/proxy/*.slo
 modules/proxy/*.so
 modules/proxy/.deps
