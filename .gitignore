@@ -259,6 +259,7 @@ server/mpm/spmt_os2/.libs
 server/mpm/spmt_os2/Makefile
 server/test_char.h
 server/uri_delims.h
+/shlibtool
 srclib/.deps
 srclib/Makefile
 srclib/expat-lite/*.def
