@@ -393,6 +393,7 @@ support/Release
 support/ab
 support/apachectl
 support/apxs
+support/checkgid
 support/dbmmanage
 support/htdigest
 support/htpasswd
