@@ -1,71 +1,36 @@
 A
 dir
-/httpd/httpd/branches/avendor/server
-/httpd/httpd/trunk/server
-83343
+/httpd/httpd/tags/mpm-3/srclib
+/httpd/httpd/branches/dgaudet/srclib
+83347
 
 
 A
 dir
-/httpd/httpd/branches/avendor/include
-/httpd/httpd/trunk/include
-83343
-
-
-R
-dir
-/httpd/httpd/branches/avendor/docs/manual/platform
-/httpd/httpd/trunk/docs/manual/platform
-78727
-
-
-R
-dir
-/httpd/httpd/branches/avendor/docs/manual/images
-/httpd/httpd/trunk/docs/manual/images
-80404
-
-
-A
-dir
-/httpd/httpd/branches/avendor/build
-/httpd/httpd/trunk/build
-82599
+/httpd/httpd/tags/mpm-3/modules/aaa
+/httpd/httpd/branches/dgaudet/modules/aaa
+83347
 
 
 D
 dir
-/httpd/httpd/branches/avendor/modules/aaa
+/httpd/httpd/tags/mpm-3/docs
 
 
 
 
 D
 dir
-/httpd/httpd/branches/avendor/server/mpm
+/httpd/httpd/tags/mpm-3/build
 
 
 
 
 A
 dir
-/httpd/httpd/branches/avendor/modules
-/httpd/httpd/trunk/modules
-83343
-
-
-A
-dir
-/httpd/httpd/branches/avendor/docs/manual/vhosts
-/httpd/httpd/trunk/docs/manual/vhosts
-79568
-
-
-A
-dir
+/httpd/httpd/tags/mpm-3
 /httpd/httpd/branches/avendor
-/httpd/httpd/trunk
-77010
+83347
 
 
 
