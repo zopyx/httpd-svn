@@ -1,25 +1,19 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
-    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-
-<html xmlns="http://www.w3.org/1999/xhtml">
-  <head>
-    <meta name="generator" content="HTML Tidy, see www.w3.org" />
-
-    <title>Setting which addresses and ports Apache uses</title>
-  </head>
-  <!-- Background white, links blue (unvisited), navy (visited), red (active) -->
-
-  <body bgcolor="#FFFFFF" text="#000000" link="#0000FF"
-  vlink="#000080" alink="#FF0000">
-    <!--#include virtual="header.html" -->
-
-    <h1 align="center">Setting which addresses and ports Apache
-    uses</h1>
-
-    <p>When Apache starts, it connects to some port and address on
+<html xmlns="http://www.w3.org/TR/xhtml1/strict"><head><!-- 
+          XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+                This file is generated from xml source: DO NOT EDIT
+          XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+        --><title>Binding- Apache HTTP Server</title><link href="./style/manual.css" type="text/css" rel="stylesheet"/></head><body><blockquote><div align="center"><img src="./images/sub.gif" alt="[APACHE DOCUMENTATION]"/><h3>Apache HTTP Server Version 2.0</h3></div><h1 align="center">Binding</h1>
+    <p>Configuring Apache to listen on specific addresses and ports.</p>
+  <ul><li><a href="#overview">Overview</a></li><li><a href="#ipv6">Special IPv6 Considerations</a></li><li><a href="#virtualhost">How This Works With Virtual Hosts</a></li></ul><hr/><h2><a name="overview">Overview</a></h2>
+    
+    
+    <table border="1"><tr><td valign="top"><strong>Related Modules</strong><br/><br/><code><a href="./mod/core.html">core</a></code>, <br/><code><a href="./mod/mpm_common.html">mpm_common</a></code><br/></td><td valign="top"><strong>Related Directives</strong><br/><br/><a href="./mod/core.html#virtualhost" class="directive"><code class="directive">VirtualHost</code></a><br/><a href="./mod/mpm_common.html#listen" class="directive"><code class="directive">Listen</code></a><br/></td></tr></table>
+    
+    
+    <p>When Apache starts, it binds to some port and address on
     the local machine and waits for incoming requests. By default,
     it listens to all addresses on the machine.  However, it needs to
-    be told to listen to specific ports, or to listen to only selected 
+    be told to listen on specific ports, or to listen on only selected 
     addresses, or a combination. This is often combined with the 
     Virtual Host feature which determines how Apache responds to 
     different IP addresses, hostnames and ports.</p>
@@ -31,60 +25,75 @@
     listens to the given port on all interfaces. If an IP address
     is given as well as a port, the server will listen on the given
     port and interface. Multiple Listen directives may be used to
-    specify a number of addresses and ports to listen to. The
+    specify a number of addresses and ports to listen on. The
     server will respond to requests from any of the listed
     addresses and ports.</p>
 
     <p>For example, to make the server accept connections on both
     port 80 and port 8000, use:</p>
-<pre>
-   Listen 80
-   Listen 8000
-</pre>
-    To make the server accept connections on two specified
-    interfaces and port numbers, use 
-<pre>
-   Listen 192.170.2.1:80
-   Listen 192.170.2.5:8000
-</pre>
-    IPv6 addresses must be surrounded in square brackets, as in the
-    following example:
-<pre>
-   Listen [fe80::a00:20ff:fea7:ccea]:80
-</pre>
 
-    <h2>Special IPv6 considerations</h2>
+    <blockquote><table cellpadding="10"><tr><td bgcolor="#eeeeee"><code>
+      Listen 80<br>
+      Listen 8000
+    </code></td></tr></table></blockquote>
 
-    When APR supports IPv6, Apache will create IPv6-capable listening
+    <p>To make the server accept connections on two specified
+    interfaces and port numbers, use</p>
+
+    <blockquote><table cellpadding="10"><tr><td bgcolor="#eeeeee"><code>
+      Listen 192.170.2.1:80<br>
+      Listen 192.170.2.5:8000
+    </code></td></tr></table></blockquote>
+
+    <p>IPv6 addresses must be surrounded in square brackets, as in the
+    following example:</p>
+
+    <blockquote><table cellpadding="10"><tr><td bgcolor="#eeeeee"><code>
+      Listen [fe80::a00:20ff:fea7:ccea]:80
+    </code></td></tr></table></blockquote>
+  <h2><a name="ipv6">Special IPv6 Considerations</a></h2>
+    
+
+    <p>When APR supports IPv6, Apache will create IPv6-capable listening
     sockets by default (i.e., when no IP address is specified on the
-    Listen directive).  In other words, when APR supports IPv6,
-<pre>
-   Listen 80
-</pre>
-    is equivalent to 
-<pre>
-   Listen [::]:80
-</pre>
-    When APR does not support IPv6,
-<pre>
-   Listen 80
-</pre>
-    is equivalent to
-<pre>
-   Listen 0.0.0.0:80
-</pre>
-    On some platforms, such as NetBSD, binding to the IPv6 wildcard address 
+    Listen directive).  In other words, when APR supports IPv6,</p>
+
+    <blockquote><table cellpadding="10"><tr><td bgcolor="#eeeeee"><code>
+      Listen 80
+    </code></td></tr></table></blockquote>
+
+    <p>is equivalent to</p>
+
+    <blockquote><table cellpadding="10"><tr><td bgcolor="#eeeeee"><code>
+      Listen [::]:80
+    </code></td></tr></table></blockquote>
+
+    <p>When APR does not support IPv6,</p>
+
+    <blockquote><table cellpadding="10"><tr><td bgcolor="#eeeeee"><code>
+      Listen 80
+    </code></td></tr></table></blockquote>
+
+    <p>is equivalent to</p>
+
+    <blockquote><table cellpadding="10"><tr><td bgcolor="#eeeeee"><code>
+      Listen 0.0.0.0:80
+    </code></td></tr></table></blockquote>
+
+    <p>On some platforms, such as NetBSD, binding to the IPv6 wildcard address 
     ("::") does not allow Apache to accept connections on IPv4 interfaces.
     In this situation, multiple Listen directives are required, as shown
-    below:
-<pre>
-   Listen 0.0.0.0:80
-   Listen [::]:80
-</pre>
-    Apache does not currently detect this, so the Listen statements must
-    be edited manually by the administrator.
+    below:</p>
 
-    <h2>How this works with Virtual Hosts</h2>
+    <blockquote><table cellpadding="10"><tr><td bgcolor="#eeeeee"><code>
+      Listen 0.0.0.0:80<br>
+      Listen [::]:0
+    </code></td></tr></table></blockquote>
+
+    <p>Apache does not currently detect this, so the Listen statements must
+    be edited manually by the administrator.</p>
+  <h2><a name="virtualhost">How This Works With Virtual Hosts</a></h2>
+    
 
     <p>Listen does not implement Virtual Hosts. It only tells the
     main server what addresses and ports to listen to. If no
@@ -98,14 +107,4 @@
     behavior of this virtual host. Note that if the
     &lt;VirtualHost&gt; is set for an address and port that the
     server is not listening to, it cannot be accessed.</p>
-
-    <h2>See also</h2>
-    See also the documentation on <a
-    href="mod/mpm_common.html#listen">Listen directive</a>, <a
-    href="vhosts/">Virtual Hosts</a>, <a
-    href="dns-caveats.html">DNS Issues</a> and <a
-    href="mod/core.html#virtualhost">&lt;VirtualHost&gt;
-    section</a>. <!--#include virtual="footer.html" -->
-  </body>
-</html>
-
+  </blockquote><h3 align="center">Apache HTTP Server Version 2.0</h3><a href="./"><img src="./images/index.gif" alt="Index"/></a><a href="./"><img src="./images/home.gif" alt="Home"/></a></body></html>
