@@ -1,20 +1,8 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
-    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-
-<html xmlns="http://www.w3.org/1999/xhtml">
-  <head>
-    <meta name="generator" content="HTML Tidy, see www.w3.org" />
-
-    <title>Dynamic Shared Object (DSO) support</title>
-  </head>
-  <!-- Background white, links blue (unvisited), navy (visited), red (active) -->
-
-  <body bgcolor="#FFFFFF" text="#000000" link="#0000FF"
-  vlink="#000080" alink="#FF0000">
-    <!--#include virtual="header.html" -->
-
-    <h1 align="center">Dynamic Shared Object (DSO) Support</h1>
-
+<html><head><META http-equiv="Content-Type" content="text/html; charset=ISO-8859-1"><!--
+        XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+              This file is generated from xml source: DO NOT EDIT
+        XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+      --><title>Dynamic Shared Object (DSO) Support - Apache HTTP Server</title><link href="./style/manual.css" type="text/css" rel="stylesheet"></head><body><blockquote><div align="center"><img src="./images/sub.gif" alt="[APACHE DOCUMENTATION]"><h3>Apache HTTP Server Version 2.0</h3></div><h1 align="center">Dynamic Shared Object (DSO) Support</h1>
     <p>The Apache HTTP Server is a modular program where the
     administrator can choose the functionality to include in the
     server by selecting a set of modules. The modules can be
@@ -28,52 +16,23 @@
 
     <p>This document describes how to use DSO modules as well as
     the theory behind their use.</p>
+  <ul><li><a href="#implementation">Implementation</a></li><li><a href="#usage">Usage Summary</a></li><li><a href="#background">Background</a></li><li><a href="#advantages">Advantages and Disadvantages</a></li></ul><hr><h2><a name="implementation">Implementation</a></h2>
 
-    <ul>
-      <li><a href="#implementation">Implementation</a></li>
+<table border="1"><tr><td valign="top"><strong>Related Modules</strong><br><br><code><a href="./mod/mod_so.html">mod_so</a></code><br></td><td valign="top"><strong>Related Directives</strong><br><br><a href="./mod/mod_so.html#loadmodule" class="directive"><code class="directive">LoadModule</code></a><br></td></tr></table>
 
-      <li><a href="#usage">Usage Summary</a></li>
-
-      <li><a href="#background">Background</a></li>
-
-      <li><a href="#advantages">Advantages and
-      Disadvantages</a></li>
-    </ul>
-    <hr />
-
-    <table border="1">
-      <tr>
-        <td valign="top"><strong>Related Modules</strong><br />
-         <br />
-         <a href="mod/mod_so.html">mod_so</a><br />
-         </td>
-
-        <td valign="top"><strong>Related Directives</strong><br />
-         <br />
-         <a href="mod/mod_so.html#loadmodule">LoadModule</a><br />
-         </td>
-      </tr>
-    </table>
-
-    <h2><a id="implementation"
-    name="implementation">Implementation</a></h2>
-
-    <p>The DSO support for loading individual Apache modules is
-    based on a module named <a
-    href="mod/mod_so.html"><code>mod_so.c</code></a> which must be
-    statically compiled into the Apache core. It is the only module
-    besides <code>core.c</code> which cannot be put into a DSO
-    itself. Practically all other distributed Apache modules
-    can then be placed into a DSO by individually enabling the DSO
-    build for them via <code>configure</code>'s
-    <code>--enable-<i>module</i>=shared</code> option as disucussed
-    in the <a href="install.html">install documentation</a>. After
-    a module is compiled into a DSO named <code>mod_foo.so</code>
-    you can use <a href="mod/mod_so.html"><code>mod_so</code></a>'s
-    <a
-    href="mod/mod_so.html#loadmodule"><code>LoadModule</code></a>
-    command in your <code>httpd.conf</code> file to load this
-    module at server startup or restart.</p>
+    <p>The DSO support for loading individual Apache modules is based
+    on a module named <code><a href="./mod/mod_so.html">mod_so</a></code> which must be statically
+    compiled into the Apache core. It is the only module besides
+    <code><a href="./mod/core.html">core</a></code> which cannot be put into a DSO
+    itself. Practically all other distributed Apache modules can then
+    be placed into a DSO by individually enabling the DSO build for
+    them via <code>configure</code>'s
+    <code>--enable-<em>module</em>=shared</code> option as disucussed
+    in the <a href="install.html">install documentation</a>. After a
+    module is compiled into a DSO named <code>mod_foo.so</code> you
+    can use <code><a href="./mod/mod_so.html">mod_so</a></code>'s <a href="./mod/mod_so.html#loadmodule" class="directive"><code class="directive">LoadModule</code></a> command in your
+    <code>httpd.conf</code> file to load this module at server startup
+    or restart.</p>
 
     <p>To simplify this creation of DSO files for Apache modules
     (especially for third-party modules) a new support program
@@ -89,8 +48,7 @@
     source tree and without having to fiddle with the
     platform-dependent compiler and linker flags for DSO
     support.</p>
-
-    <h2><a id="usage" name="usage">Usage Summary</a></h2>
+<h2><a name="usage">Usage Summary</a></h2>
 
     <p>To give you an overview of the DSO features of Apache 2.0,
     here is a short and concise summary:</p>
@@ -101,17 +59,10 @@
         <code>mod_foo.c</code>, into its own DSO
         <code>mod_foo.so</code>: 
 
-        <table bgcolor="#f0f0f0" cellpadding="10">
-          <tr>
-            <td>
-<pre>
-$ ./configure --prefix=/path/to/install
-        --enable-foo=shared
+<blockquote><table cellpadding="10"><tr><td bgcolor="#eeeeee"><code>
+$ ./configure --prefix=/path/to/install --enable-foo=shared<br>
 $ make install
-</pre>
-            </td>
-          </tr>
-        </table>
+</code></td></tr></table></blockquote>
       </li>
 
       <li>
@@ -119,33 +70,20 @@ $ make install
         <code>mod_foo.c</code>, into its own DSO
         <code>mod_foo.so</code>: 
 
-        <table bgcolor="#f0f0f0" cellpadding="10">
-          <tr>
-            <td>
-<pre>
-$ ./configure --add-module=module_type:/path/to/3rdparty/mod_foo.c 
-        --enable-foo=shared
+<blockquote><table cellpadding="10"><tr><td bgcolor="#eeeeee"><code>
+$ ./configure --add-module=module_type:/path/to/3rdparty/mod_foo.c --enable-foo=shared<br>
 $ make install
-</pre>
-            </td>
-          </tr>
-        </table>
+</code></td></tr></table></blockquote>
       </li>
 
       <li>
         Configure Apache for <em>later installation</em> of shared
         modules: 
 
-        <table bgcolor="#f0f0f0" cellpadding="10">
-          <tr>
-            <td>
-<pre>
-$ ./configure --enable-so
+<blockquote><table cellpadding="10"><tr><td bgcolor="#eeeeee"><code>
+$ ./configure --enable-so<br>
 $ make install
-</pre>
-            </td>
-          </tr>
-        </table>
+</code></td></tr></table></blockquote>
       </li>
 
       <li>
@@ -154,27 +92,19 @@ $ make install
         <code>mod_foo.so</code> <em>outside of</em> the Apache
         source tree using <a href="programs/apxs.html">apxs</a>: 
 
-        <table bgcolor="#f0f0f0" cellpadding="10">
-          <tr>
-            <td>
-<pre>
-$ cd /path/to/3rdparty
-$ apxs -c mod_foo.c
+<blockquote><table cellpadding="10"><tr><td bgcolor="#eeeeee"><code>
+$ cd /path/to/3rdparty<br>
+$ apxs -c mod_foo.c<br>
 $ apxs -i -a -n foo mod_foo.so
-</pre>
-            </td>
-          </tr>
-        </table>
+</code></td></tr></table></blockquote>
       </li>
     </ol>
 
     <p>In all cases, once the shared module is compiled, you must
-    use a <a
-    href="mod/mod_so.html#loadmodule"><code>LoadModule</code></a>
+    use a <a href="./mod/mod_so.html#loadmodule" class="directive"><code class="directive">LoadModule</code></a>
     directive in <code>httpd.conf</code> to tell Apache to activate
     the module.</p>
-
-    <h2><a id="background" name="background">Background</a></h2>
+<h2><a name="background">Background</a></h2>
 
     <p>On modern Unix derivatives there exists a nifty mechanism
     usually called dynamic linking/loading of <em>Dynamic Shared
@@ -274,17 +204,15 @@ $ apxs -i -a -n foo mod_foo.so
     modules into the Apache core functionality. So, Apache is
     really predestined for using DSO to load its modules at
     run-time.</p>
-
-    <h2><a id="advantages" name="advantages">Advantages and
-    Disadvantages</a></h2>
+<h2><a name="advantages">Advantages and Disadvantages</a></h2>
 
     <p>The above DSO based features have the following
     advantages:</p>
 
     <ul>
       <li>The server package is more flexible at run-time because
-      the actual server process can be assembled at run-time via <a
-      href="mod/mod_so.html#loadmodule"><code>LoadModule</code></a>
+      the actual server process can be assembled at run-time via
+      <a href="./mod/mod_so.html#loadmodule" class="directive"><code class="directive">LoadModule</code></a>
       <code>httpd.conf</code> configuration commands instead of
       <code>configure</code> options at build-time. For instance
       this way one is able to run different server instances
@@ -338,7 +266,5 @@ $ apxs -i -a -n foo mod_foo.so
       Apache core itself already contains a reference to it or
       loading the code yourself via <code>dlopen()</code>.</li>
     </ul>
-    <!--#include virtual="footer.html" -->
-  </body>
-</html>
 
+<hr></blockquote><h3 align="center">Apache HTTP Server Version 2.0</h3><a href="./"><img src="./images/index.gif" alt="Index"></a><a href="./"><img src="./images/home.gif" alt="Home"></a></body></html>
