@@ -255,8 +255,6 @@ docs/manual/mod/mod_dumpio.html.en -text
 docs/manual/mod/mod_dumpio.xml -text
 docs/manual/mod/mod_dumpio.xml.meta -text
 modules/cache/NWGNUmakefile -text
-modules/debug/.deps -text
-modules/debug/Makefile -text
 modules/debug/Makefile.in -text
 modules/debug/README -text
 modules/debug/config.m4 -text
