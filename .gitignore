@@ -517,6 +517,11 @@ server/mpm/beos/*.lo
 server/mpm/beos/.deps
 server/mpm/beos/.libs
 server/mpm/beos/Makefile
+server/mpm/experimental/event/*.la
+server/mpm/experimental/event/*.lo
+server/mpm/experimental/event/.deps
+server/mpm/experimental/event/.libs
+server/mpm/experimental/event/Makefile
 server/mpm/experimental/leader/*.la
 server/mpm/experimental/leader/*.lo
 server/mpm/experimental/leader/.deps
