@@ -51,6 +51,7 @@ docs/manual/*.tex
 docs/manual/*.toc
 docs/manual/*.zip
 docs/manual/_chm
+docs/manual/_tools
 docs/manual/_zip
 docs/manual/build
 docs/manual/developer/*.aux
