@@ -100,6 +100,12 @@ extern ap_xlate_t *ap_locale_to_ascii, *ap_locale_from_ascii;
 #define AP_POP_OUTPUTCONVERSION_STATE(_buff) \
         ap_bsetopt(_buff, BO_WXLATE, &saved_output_xlate)
 
+/* ap_set_content_xlate() is called by Apache core or a module to set
+ * up character set translation (a.k.a. recoding) for content.
+ */
+API_EXPORT(ap_status_t) ap_set_content_xlate(request_rec *r, int output,
+                                             ap_xlate_t *xlate);
+
 #ifdef __cplusplus
 }
 #endif
