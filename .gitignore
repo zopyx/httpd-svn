@@ -137,6 +137,14 @@ server/test_char.h
 server/uri_delims.h
 srclib/.deps
 srclib/Makefile
+srclib/expat-lite/*.def
+srclib/expat-lite/*.dll
+srclib/expat-lite/*.la
+srclib/expat-lite/*.lo
+srclib/expat-lite/*.slo
+srclib/expat-lite/*.so
+srclib/expat-lite/.deps
+srclib/expat-lite/.libs
 srclib/expat-lite/Makefile
 srclib/pcre/*.la
 srclib/pcre/*.lo
