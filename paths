@@ -1,43 +1,8 @@
-A
-dir
-/httpd/httpd/branches/avendor/docs/manual/programs
-/httpd/httpd/trunk/docs/manual/programs
-87750
-
-
-A
-dir
-/httpd/httpd/branches/avendor/server/mpm/beos
-/httpd/httpd/trunk/server/mpm/beos
-85629
-
-
-A
+M
 dir
 /httpd/httpd/branches/avendor/modules/ssl
-/httpd/httpd/trunk/modules/ssl
-88988
 
 
-A
-dir
-/httpd/httpd/branches/avendor/docs/manual/howto
-/httpd/httpd/trunk/docs/manual/howto
-87750
-
-
-A
-dir
-/httpd/httpd/branches/avendor/server/mpm/experimental
-/httpd/httpd/trunk/server/mpm/experimental
-85902
-
-
-A
-dir
-/httpd/httpd/branches/avendor/modules/dav
-/httpd/httpd/trunk/modules/dav
-85717
 
 
 
