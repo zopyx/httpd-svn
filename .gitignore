@@ -32,6 +32,7 @@ build/find_apr.m4
 build/find_apu.m4
 build/ltconfig
 build/ltmain.sh
+build/pkg/pkginfo
 build/rules.mk
 build/win32/Apache.aps
 build/win32/Apache.rc
