@@ -1,13 +1,6 @@
 A
 dir
-/httpd/httpd/trunk/docs/docroot
-
-
-
-
-A
-dir
-/httpd/httpd/trunk/docs
+/httpd/httpd/branches/1.3.x/htdocs
 
 
 
