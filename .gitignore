@@ -509,6 +509,7 @@ server/export_files
 server/export_vars.h
 server/exports.c
 server/gen_test_char
+server/gen_test_char.exe
 server/httpd.exp
 server/mpm/.deps
 server/mpm/Makefile
