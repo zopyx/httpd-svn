@@ -42,15 +42,8 @@ build/win32/libhttpd.rc
 /configure
 docs/conf/httpd-std.conf
 docs/conf/ssl-std.conf
-docs/manual/*.aux
-docs/manual/*.chm
-docs/manual/*.log
-docs/manual/*.out
-docs/manual/*.pdf
-docs/manual/*.tex
-docs/manual/*.toc
-docs/manual/*.zip
 docs/manual/_chm
+docs/manual/_dist
 docs/manual/_tools
 docs/manual/_zip
 docs/manual/build
