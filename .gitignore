@@ -194,6 +194,7 @@ support/Debug
 support/Makefile
 support/Release
 support/ab
+support/apachectl
 support/apxs
 support/htdigest
 support/htpasswd
