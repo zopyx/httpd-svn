@@ -49,6 +49,7 @@ docs/manual/*.pdf
 docs/manual/*.tex
 docs/manual/*.toc
 docs/manual/.cvsstat.prop
+docs/manual/.outdated*
 docs/manual/_chm
 docs/manual/_dist
 docs/manual/_tools
