@@ -71,7 +71,6 @@ server/mpm/prefork/Makefile
 server/mpm/spmt_os2/Makefile
 server/test_char.h
 server/uri_delims.h
-srclib/Makefile
 srclib/expat-lite/Makefile
 support/Makefile
 support/ab
