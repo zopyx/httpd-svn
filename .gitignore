@@ -15,6 +15,7 @@
 /Release
 /aclocal.m4
 /apachecore.dll
+build/config_vars.mk
 build/rules.mk
 build/win32/Apache.aps
 build/win32/Apache.rc
@@ -25,7 +26,6 @@ build/win32/libhttpd.rc
 /config.log
 /config.nice
 /config.status
-/config_vars.mk
 /configure
 /generated_lists
 /httpd
