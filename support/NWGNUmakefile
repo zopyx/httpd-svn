@@ -151,8 +151,11 @@ XDCDATA         =
 # If there is an NLM target, put it here
 #
 TARGET_nlm = \
+	$(OBJDIR)/ab.nlm \
 	$(OBJDIR)/htpasswd.nlm \
 	$(OBJDIR)/htdigest.nlm \
+	$(OBJDIR)/htdbm.nlm \
+	$(OBJDIR)/logres.nlm \
 	$(EOLIST)
 
 #
