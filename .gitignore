@@ -45,10 +45,12 @@ modules/experimental/Makefile
 modules/experimental/modules.mk
 modules/proxy/*.def
 modules/proxy/*.dll
+modules/proxy/*.la
 modules/proxy/*.lo
 modules/proxy/*.mak
 modules/proxy/*.so
 modules/proxy/.deps
+modules/proxy/.libs
 modules/proxy/ApacheModuleProxy.dsw
 modules/proxy/ApacheModuleProxy.mdp
 modules/proxy/ApacheModuleProxy.ncb
