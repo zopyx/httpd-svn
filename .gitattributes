@@ -246,8 +246,6 @@ srclib/pcre/testdata/testoutput1 -text svneol=native#unset
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text
 support/win32/aprun.ico -text
-support/win32/apsmall.ico -text
-support/win32/apsrvmon.ico -text
 support/win32/apstop.ico -text
 support/win32/srun.bmp svneol=native#unset
 support/win32/sstop.bmp svneol=native#unset
