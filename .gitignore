@@ -1,5 +1,6 @@
 include/ap_config_auto.h*
 include/stamp-h*
+modules/.deps
 modules/Makefile
 modules/aaa/*.def
 modules/aaa/*.dll
@@ -29,6 +30,7 @@ modules/proxy/Release
 modules/test/*.lo
 modules/test/*.so
 modules/test/Makefile
+os/.deps
 os/Makefile
 os/bs2000/Makefile
 os/os2/Makefile
@@ -79,6 +81,7 @@ server/gen_uri_delims.ilk
 server/gen_uri_delims.pdb
 server/gen_uri_delims_D
 server/gen_uri_delims_R
+server/mpm/.deps
 server/mpm/Makefile
 server/mpm/dexter/*.la
 server/mpm/dexter/*.lo
@@ -90,10 +93,13 @@ server/mpm/mpmt_pthread/.libs
 server/mpm/mpmt_pthread/Makefile
 server/mpm/prefork/*.la
 server/mpm/prefork/*.lo
+server/mpm/prefork/.deps
+server/mpm/prefork/.libs
 server/mpm/prefork/Makefile
 server/mpm/spmt_os2/Makefile
 server/test_char.h
 server/uri_delims.h
+srclib/.deps
 srclib/Makefile
 srclib/expat-lite/Makefile
 srclib/pth
