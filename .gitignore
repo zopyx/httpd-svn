@@ -230,11 +230,6 @@ server/mpm/beos/*.lo
 server/mpm/beos/.deps
 server/mpm/beos/.libs
 server/mpm/beos/Makefile
-server/mpm/dexter/*.la
-server/mpm/dexter/*.lo
-server/mpm/dexter/.deps
-server/mpm/dexter/.libs
-server/mpm/dexter/Makefile
 server/mpm/experimental/perchild/*.la
 server/mpm/experimental/perchild/*.lo
 server/mpm/experimental/perchild/.deps
