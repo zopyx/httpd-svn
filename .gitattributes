@@ -264,6 +264,7 @@ srclib/pcre/testdata/testoutput3 -text
 srclib/pcre/testdata/testoutput4 -text
 srclib/pcre/testdata/testoutput5 -text
 srclib/pcre/testdata/testoutput6 -text
+support/NWGNUhtcacheclean -text
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text
 support/win32/aprun.ico -text
