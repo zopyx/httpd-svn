@@ -275,6 +275,8 @@ srclib/expat-lite/*.so
 srclib/expat-lite/.deps
 srclib/expat-lite/.libs
 srclib/expat-lite/Debug
+srclib/expat-lite/LibD
+srclib/expat-lite/LibR
 srclib/expat-lite/Makefile
 srclib/expat-lite/Release
 srclib/pcre/*.la
