@@ -127,6 +127,7 @@ srclib/pcre/chartables.c
 srclib/pcre/config.h
 srclib/pcre/config.log
 srclib/pcre/config.status
+srclib/pcre/configure
 srclib/pcre/dftables
 srclib/pcre/dftables.exe
 srclib/pcre/dftables_D
