@@ -269,6 +269,7 @@ server/uri_delims.h
 /shlibtool
 srclib/.deps
 srclib/Makefile
+srclib/openssl
 srclib/pcre/*.la
 srclib/pcre/*.lo
 srclib/pcre/*.mak
