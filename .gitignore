@@ -27,6 +27,7 @@ build/apr_common.m4
 build/config_vars.mk
 build/find_apr.m4
 build/find_apu.m4
+build/ltmain.sh
 build/rules.mk
 build/win32/Apache.aps
 build/win32/Apache.rc
