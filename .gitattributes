@@ -1,5 +1,6 @@
 * text=auto !eol
 docs/docroot/apache_pb.gif -text
+docs/docroot/apache_pb.png -text
 docs/docroot/apache_pb2.gif -text
 docs/docroot/apache_pb2.png -text
 docs/docroot/apache_pb2_ani.gif -text
