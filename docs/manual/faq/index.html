@@ -1,8 +1,6 @@
-<!--#if expr="$QUERY_STRING = ONEPAGE" -->
-<!--#set var="ONEPAGE" value="YES" -->
-<!--#else -->
-<!--#set var="ONEPAGE" value="" -->
-<!--#endif -->
+<!--#if expr="$QUERY_STRING = ONEPAGE"
+--><!--#include virtual="all_in_one.html.en" --><!--#else
+-->
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
     "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 
@@ -23,9 +21,9 @@
     main Apache web site, at &lt;<a
     href="http://httpd.apache.org/docs-2.1/faq/"
     rel="Help"><samp>http://httpd.apache.org/docs-2.1/faq/</samp></a>&gt;.
-    <!--#if expr="!$ONEPAGE" --> In addition, you can view this FAQ
-    <a href="./?ONEPAGE">all in one page</a> for easy searching and
-    printing.<!--#endif -->
+    In addition, you can view this FAQ
+    <a href="./all_in_one.html">all in one page</a> for easy searching and
+    printing.
     </p>
 
     <p>Since Apache 2.0 is very new, we don't yet know what the
@@ -35,24 +33,12 @@
     FAQ</a> to see if your question is answered there.</p>
 
     <h2>Categories</h2>
-    <!--#if expr="!$ONEPAGE" -->
 
     <dl>
       <dt><a href="support.html">Support</a></dt>
 
       <dd>What do I do when I have problems?</dd>
     </dl>
-    <!--#else -->
-
-    <dl>
-      <dt><a href="#support.html">Support</a></dt>
-
-      <dd>What do I do when I have problems?</dd>
-    </dl>
-    <hr />
-    <!--#include virtual="support.html" -->
-    <!--#endif -->
     <!--#include virtual="footer.html" -->
   </body>
-</html>
-
+</html><!--#endif -->
