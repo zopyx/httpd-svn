@@ -1,10 +1,10 @@
+/*.plg
 /*.x
 /.deps
 /.libs
 /Apache.ncb
 /Apache.opt
 /Debug
-/InstallBin.plg
 /LibD
 /LibR
 /Makefile
@@ -173,9 +173,12 @@ modules/proxy/Release
 modules/proxy/modules.mk
 modules/ssl/*.la
 modules/ssl/*.lo
+modules/ssl/*.plg
 modules/ssl/.deps
 modules/ssl/.libs
+modules/ssl/Debug
 modules/ssl/Makefile
+modules/ssl/Release
 modules/ssl/modules.mk
 modules/test/*.lo
 modules/test/*.so
