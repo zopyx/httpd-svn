@@ -551,6 +551,8 @@ server/test_char.h
 /shlibtool
 srclib/.deps
 srclib/Makefile
+srclib/apr
+srclib/apr-util
 srclib/openssl
 srclib/pcre/*.dep
 srclib/pcre/*.la
