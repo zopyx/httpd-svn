@@ -239,6 +239,7 @@ docs/manual/images/pixel.gif -text
 docs/manual/images/pixel.png -text
 docs/manual/images/sub.gif -text
 docs/manual/images/sub.png -text
+os/netware/apache.xdc -text
 srclib/pcre/ltmain.sh -text svneol=native#unset
 srclib/pcre/testdata/testinput1 -text svneol=native#unset
 srclib/pcre/testdata/testoutput1 -text svneol=native#unset
