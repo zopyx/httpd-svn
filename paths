@@ -1,50 +1,162 @@
-A
+D
 dir
-/httpd/httpd/branches/avendor/build/win32
-/httpd/httpd/trunk/build/win32
-90193
+/httpd/httpd/tags/HTTPD_LDAP_1_0_0/modules/http
 
 
-A
-dir
-/httpd/httpd/branches/avendor/docs/manual/faq
-/httpd/httpd/trunk/docs/manual/faq
-90568
 
 
 D
 dir
-/httpd/httpd/branches/avendor/docs/error/images
+/httpd/httpd/tags/HTTPD_LDAP_1_0_0/test
+
+
+
+
+D
+dir
+/httpd/httpd/tags/HTTPD_LDAP_1_0_0/modules/filters
+
+
+
+
+D
+dir
+/httpd/httpd/tags/HTTPD_LDAP_1_0_0/modules/aaa
+
+
+
+
+D
+dir
+/httpd/httpd/tags/HTTPD_LDAP_1_0_0/modules/cache
+
+
+
+
+D
+dir
+/httpd/httpd/tags/HTTPD_LDAP_1_0_0/modules/test
+
+
+
+
+D
+dir
+/httpd/httpd/tags/HTTPD_LDAP_1_0_0/modules/arch
+
+
+
+
+D
+dir
+/httpd/httpd/tags/HTTPD_LDAP_1_0_0/srclib
+
+
+
+
+D
+dir
+/httpd/httpd/tags/HTTPD_LDAP_1_0_0/os
+
+
+
+
+D
+dir
+/httpd/httpd/tags/HTTPD_LDAP_1_0_0/modules/ssl
+
+
+
+
+D
+dir
+/httpd/httpd/tags/HTTPD_LDAP_1_0_0/modules/mappers
+
+
+
+
+D
+dir
+/httpd/httpd/tags/HTTPD_LDAP_1_0_0/modules/echo
 
 
 
 
 A
 dir
-/httpd/httpd/branches/avendor/docs/error
-/httpd/httpd/trunk/docs/error
-90428
+/httpd/httpd/tags/HTTPD_LDAP_1_0_0
+/httpd/httpd/branches/avendor
+91506
 
 
-A
+D
 dir
-/httpd/httpd/branches/avendor/support/win32
-/httpd/httpd/trunk/support/win32
-89985
+/httpd/httpd/tags/HTTPD_LDAP_1_0_0/support
 
 
-A
+
+
+D
 dir
-/httpd/httpd/branches/avendor/server/mpm/mpmt_os2
-/httpd/httpd/trunk/server/mpm/mpmt_os2
-90289
+/httpd/httpd/tags/HTTPD_LDAP_1_0_0/modules/dav
 
 
-A
+
+
+D
 dir
-/httpd/httpd/branches/avendor/server/mpm/worker
-/httpd/httpd/trunk/server/mpm/worker
-89781
+/httpd/httpd/tags/HTTPD_LDAP_1_0_0/modules/metadata
+
+
+
+
+D
+dir
+/httpd/httpd/tags/HTTPD_LDAP_1_0_0/docs
+
+
+
+
+D
+dir
+/httpd/httpd/tags/HTTPD_LDAP_1_0_0/modules/loggers
+
+
+
+
+D
+dir
+/httpd/httpd/tags/HTTPD_LDAP_1_0_0/server
+
+
+
+
+D
+dir
+/httpd/httpd/tags/HTTPD_LDAP_1_0_0/modules/proxy
+
+
+
+
+D
+dir
+/httpd/httpd/tags/HTTPD_LDAP_1_0_0/modules/generators
+
+
+
+
+D
+dir
+/httpd/httpd/tags/HTTPD_LDAP_1_0_0/include
+
+
+
+
+D
+dir
+/httpd/httpd/tags/HTTPD_LDAP_1_0_0/build
+
+
 
 
 
