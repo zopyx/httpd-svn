@@ -252,7 +252,17 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
 os/netware/apache.xdc -text
 srclib/pcre/testdata/testinput1 -text
+srclib/pcre/testdata/testinput2 -text
+srclib/pcre/testdata/testinput3 -text
+srclib/pcre/testdata/testinput4 -text
+srclib/pcre/testdata/testinput5 -text
+srclib/pcre/testdata/testinput6 -text
 srclib/pcre/testdata/testoutput1 -text
+srclib/pcre/testdata/testoutput2 -text
+srclib/pcre/testdata/testoutput3 -text
+srclib/pcre/testdata/testoutput4 -text
+srclib/pcre/testdata/testoutput5 -text
+srclib/pcre/testdata/testoutput6 -text
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text
 support/win32/aprun.ico -text
