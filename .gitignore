@@ -102,10 +102,6 @@ os/win32/ApacheModuleStatusD
 os/win32/ApacheModuleStatusR
 os/win32/ApacheModuleUserTrackD
 os/win32/ApacheModuleUserTrackR
-os/win32/XMLParseD
-os/win32/XMLParseR
-os/win32/XMLTokD
-os/win32/XMLTokR
 os/win32/installer
 server/*.la
 server/*.lo
@@ -153,11 +149,16 @@ srclib/expat-lite/*.def
 srclib/expat-lite/*.dll
 srclib/expat-lite/*.la
 srclib/expat-lite/*.lo
+srclib/expat-lite/*.plg
 srclib/expat-lite/*.slo
 srclib/expat-lite/*.so
 srclib/expat-lite/.deps
 srclib/expat-lite/.libs
 srclib/expat-lite/Makefile
+srclib/expat-lite/XMLParseD
+srclib/expat-lite/XMLParseR
+srclib/expat-lite/XMLTokD
+srclib/expat-lite/XMLTokR
 srclib/pcre/*.la
 srclib/pcre/*.lo
 srclib/pcre/*.mak
