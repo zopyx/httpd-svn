@@ -82,6 +82,7 @@ modules/echo/Release
 modules/echo/modules.mk
 modules/experimental/*.la
 modules/experimental/*.lo
+modules/experimental/*.plg
 modules/experimental/*.slo
 modules/experimental/*.so
 modules/experimental/.deps
