@@ -211,7 +211,12 @@ support/rotatelogs
 support/suexec
 support/unescape
 support/vc*.idb
+test/*.lo
+test/.deps
+test/.libs
+test/Makefile
 test/a.out
+test/dbu
 test/test-writev
 test/test_date
 test/test_select
