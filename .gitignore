@@ -28,7 +28,6 @@ build/win32/libhttpd.rc
 /config.status
 /configure
 docs/conf/httpd-std.conf
-docs/conf/ssl-std.conf
 /generated_lists
 /httpd
 include/ap_config_auto.h
