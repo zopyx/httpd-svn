@@ -117,7 +117,6 @@ docs/manual/images/mod_rewrite_fig1.gif -text
 docs/manual/images/mod_rewrite_fig2.gif -text
 docs/manual/images/pixel.gif -text
 docs/manual/images/sub.gif -text
-docs/manual/index.html.fr -text svneol=native#unset
 os/win32/apache.ico -text svneol=native#unset
 srclib/pcre/ltmain.sh -text svneol=native#unset
 srclib/pcre/testdata/testinput1 -text svneol=native#unset
