@@ -42,6 +42,7 @@ build/win32/libhttpd.rc
 docs/conf/httpd-std.conf
 /generated_lists
 /httpd
+/httpd.spec
 include/ap_config_auto.h
 include/ap_config_auto.h.in
 include/ap_config_layout.h
