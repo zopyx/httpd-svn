@@ -47,6 +47,7 @@ modules/cache/*.la
 modules/cache/*.lo
 modules/cache/*.slo
 modules/cache/*.so
+modules/cache/*.x
 modules/cache/.deps
 modules/cache/.libs
 modules/cache/Debug
