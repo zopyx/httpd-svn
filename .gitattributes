@@ -244,7 +244,6 @@ srclib/pcre/ltmain.sh -text svneol=native#unset
 srclib/pcre/testdata/testinput1 -text svneol=native#unset
 srclib/pcre/testdata/testoutput1 -text svneol=native#unset
 support/win32/ApacheMonitor.ico -text
-support/win32/apache_header.bmp -text
 support/win32/aprun.ico -text
 support/win32/apsmall.ico -text
 support/win32/apsrvmon.ico -text
