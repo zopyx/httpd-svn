@@ -59,11 +59,17 @@
 #ifndef APACHE_MPM_WINNT_H
 #define APACHE_MPM_WINNT_H
 
+#include "ap_listen.h"
+
 extern int ap_threads_per_child;
 extern int ap_max_requests_per_child;
 extern int ap_extended_status;
 extern void clean_child_exit(int);
 
+typedef void (CALLBACK *ap_completion_t)();
+API_VAR_IMPORT ap_completion_t ap_mpm_init_complete;
+
+API_EXPORT(void) ap_start_shutdown(void);
 
 typedef struct CompContext {
     OVERLAPPED Overlapped;
