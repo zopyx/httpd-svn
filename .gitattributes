@@ -249,23 +249,6 @@ docs/manual/images/ssl_intro_fig3.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
 docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
-docs/manual/rewrite/index.html -text
-docs/manual/rewrite/index.html.en -text
-docs/manual/rewrite/index.xml -text
-docs/manual/rewrite/index.xml.meta -text
-docs/manual/rewrite/rewrite_guide.html -text
-docs/manual/rewrite/rewrite_guide.xml -text
-docs/manual/rewrite/rewrite_guide.xml.meta -text
-docs/manual/rewrite/rewrite_guide_advanced.xml -text
-docs/manual/rewrite/rewrite_guide_advanced.xml.meta -text
-docs/manual/rewrite/rewrite_intro.html -text
-docs/manual/rewrite/rewrite_intro.html.en -text
-docs/manual/rewrite/rewrite_intro.xml -text
-docs/manual/rewrite/rewrite_intro.xml.meta -text
-docs/manual/rewrite/rewrite_tech.html -text
-docs/manual/rewrite/rewrite_tech.html.en -text
-docs/manual/rewrite/rewrite_tech.xml -text
-docs/manual/rewrite/rewrite_tech.xml.meta -text
 os/netware/apache.xdc -text
 srclib/pcre/testdata/testinput1 -text
 srclib/pcre/testdata/testinput2 -text
