@@ -1,6 +1,13 @@
 /.deps
 /.libs
+/Apache.ncb
+/Apache.opt
+/Debug
+/InstallBin.plg
+/LibD
+/LibR
 /Makefile
+/Release
 /aclocal.m4
 /buildmk.stamp
 /config.cache
