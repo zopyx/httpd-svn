@@ -156,6 +156,8 @@ TARGET_nlm = \
 	$(OBJDIR)/proxycon.nlm \
 	$(OBJDIR)/proxyftp.nlm \
 	$(OBJDIR)/proxyhtp.nlm \
+	$(OBJDIR)/proxybalancer.nlm \
+#	$(OBJDIR)/proxyajp.nlm \
 	$(EOLIST)
 
 #
