@@ -158,9 +158,11 @@ TARGET_nlm = \
 	$(OBJDIR)/authndbm.nlm \
 	$(OBJDIR)/authndef.nlm \
 	$(OBJDIR)/authnfil.nlm \
+	$(OBJDIR)/authnzldap.nlm \
 	$(OBJDIR)/authzdbm.nlm \
 	$(OBJDIR)/authzdef.nlm \
 	$(OBJDIR)/authzgrp.nlm \
+	$(OBJDIR)/authzusr.nlm \
 	$(OBJDIR)/authzusr.nlm \
 	$(EOLIST)
 
