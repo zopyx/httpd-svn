@@ -1,5 +1,7 @@
 * text=auto !eol
 docs/docroot/apache_pb.gif -text
+docs/docroot/index.html.ru.ucs2 -text
+docs/docroot/index.html.ru.ucs4 -text
 docs/icons/a.gif -text
 docs/icons/alert.black.gif -text
 docs/icons/alert.red.gif -text
