@@ -342,9 +342,9 @@ modules/ssl/*.stc
 modules/ssl/*.sto
 modules/ssl/*.stt
 modules/ssl/*.vcproj
+modules/ssl/*.x
 modules/ssl/.deps
 modules/ssl/.libs
-modules/ssl/.x
 modules/ssl/BuildLog.htm
 modules/ssl/Debug
 modules/ssl/Makefile
