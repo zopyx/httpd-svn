@@ -1,6 +1,27 @@
-D
+A
+dir
+/httpd/httpd/vendor/pcre/current
+
+
+
+
+A
 dir
 /httpd/httpd/vendor/pcre
+
+
+
+
+A
+dir
+/httpd/httpd/vendor/pcre/current/testdata
+
+
+
+
+A
+dir
+/httpd/httpd/vendor/pcre/current/doc
 
 
 
