@@ -23,6 +23,7 @@
 /aclocal.m4
 /apachecore.dll
 /autom4te.cache
+build/PrintPath
 build/apr_common.m4
 build/config_vars.mk
 build/find_apr.m4
