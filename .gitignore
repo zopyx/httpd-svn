@@ -183,6 +183,7 @@ srclib/pcre/dftables_D
 srclib/pcre/dftables_R
 srclib/pcre/libtool
 srclib/pcre/pcre-config
+srclib/pcre/pcre.h
 srclib/pcre/pcretest
 srclib/pcre/pgrep
 srclib/pth
