@@ -1,111 +1,83 @@
-A
+D
 dir
-/httpd/httpd/trunk/server/mpm/prefork
+/httpd/httpd/branches/dgaudet/server
 
 
 
 
-A
+D
 dir
-/httpd/httpd/trunk/server/mpm/mpmt_pthread
-
-
-
-
-A
-dir
-/httpd/httpd/trunk/modules/metadata
+/httpd/httpd/branches/dgaudet/build
 
 
 
 
 A
 dir
-/httpd/httpd/trunk/modules/loggers
+/httpd/httpd/branches/dgaudet
+/httpd/httpd/trunk
+83343
 
 
-
-
-A
+D
 dir
-/httpd/httpd/trunk/server
+/httpd/httpd/branches/dgaudet/modules/metadata
 
 
 
 
-A
+D
 dir
-/httpd/httpd/trunk/modules/proxy
+/httpd/httpd/branches/dgaudet/modules/generators
 
 
 
 
-A
+D
 dir
-/httpd/httpd/trunk/modules/filters
+/httpd/httpd/branches/dgaudet/modules/filters
 
 
 
 
-A
+D
 dir
-/httpd/httpd/trunk/srclib/expat-lite
+/httpd/httpd/branches/dgaudet/docs
 
 
 
 
-A
+D
 dir
-/httpd/httpd/trunk/server/mpm
+/httpd/httpd/branches/dgaudet/modules/proxy
 
 
 
 
-A
+D
 dir
-/httpd/httpd/trunk/modules
+/httpd/httpd/branches/dgaudet/include
 
 
 
 
-A
+D
 dir
-/httpd/httpd/trunk/include
+/httpd/httpd/branches/dgaudet/modules/mappers
 
 
 
 
-A
+D
 dir
-/httpd/httpd/trunk/modules/generators
+/httpd/httpd/branches/dgaudet/modules/http
 
 
 
 
-A
+D
 dir
-/httpd/httpd/trunk/modules/http
-
-
-
-
-A
-dir
-/httpd/httpd/trunk/modules/aaa
-
-
-
-
-A
-dir
-/httpd/httpd/trunk/srclib
-
-
-
-
-A
-dir
-/httpd/httpd/trunk/modules/mappers
+/httpd/httpd/branches/dgaudet/modules/loggers
 
 
 
