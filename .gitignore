@@ -307,6 +307,7 @@ support/apxs
 support/dbmmanage
 support/htdigest
 support/htpasswd
+support/httpd.exp
 support/httpd_monitor
 support/inc2shtml
 support/log_server_status
