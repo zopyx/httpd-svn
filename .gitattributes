@@ -2,6 +2,7 @@
 /apachenw.mcp.zip -text
 build/win32/apache.ico -text
 docs/conf/extra/httpd-autoindex.conf.in -text
+docs/conf/extra/httpd-default.conf.in -text
 docs/conf/extra/httpd-info.conf.in -text
 docs/conf/extra/httpd-languages.conf.in -text
 docs/conf/extra/httpd-mpm.conf.in -text
