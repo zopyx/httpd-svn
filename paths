@@ -1,34 +1,34 @@
 D
 dir
-/httpd/httpd/tags/APACHE_BIG_SYMBOL_RENAME_POST/docs/manual/search
+/httpd/httpd/tags/APACHE_BIG_SYMBOL_RENAME_PRE/docs/manual/developer
+
+
+
+
+D
+dir
+/httpd/httpd/tags/APACHE_BIG_SYMBOL_RENAME_PRE/docs/manual/search
 
 
 
 
 A
 dir
-/httpd/httpd/tags/APACHE_BIG_SYMBOL_RENAME_POST
+/httpd/httpd/tags/APACHE_BIG_SYMBOL_RENAME_PRE
 /httpd/httpd/trunk
 80861
 
 
 D
 dir
-/httpd/httpd/tags/APACHE_BIG_SYMBOL_RENAME_POST/docs/docroot
+/httpd/httpd/tags/APACHE_BIG_SYMBOL_RENAME_PRE/docs/docroot
 
 
 
 
 D
 dir
-/httpd/httpd/tags/APACHE_BIG_SYMBOL_RENAME_POST/docs/manual/platform
-
-
-
-
-D
-dir
-/httpd/httpd/tags/APACHE_BIG_SYMBOL_RENAME_POST/docs/manual/developer
+/httpd/httpd/tags/APACHE_BIG_SYMBOL_RENAME_PRE/docs/manual/platform
 
 
 
