@@ -339,6 +339,11 @@ server/mpm/experimental/perchild/*.lo
 server/mpm/experimental/perchild/.deps
 server/mpm/experimental/perchild/.libs
 server/mpm/experimental/perchild/Makefile
+server/mpm/mpmt_os2/*.la
+server/mpm/mpmt_os2/*.lo
+server/mpm/mpmt_os2/.deps
+server/mpm/mpmt_os2/.libs
+server/mpm/mpmt_os2/Makefile
 server/mpm/perchild/*.la
 server/mpm/perchild/*.lo
 server/mpm/perchild/.deps
