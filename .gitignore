@@ -21,6 +21,7 @@ modules/proxy/*.dll
 modules/proxy/*.lo
 modules/proxy/*.mak
 modules/proxy/*.so
+modules/proxy/.deps
 modules/proxy/ApacheModuleProxy.dsw
 modules/proxy/ApacheModuleProxy.mdp
 modules/proxy/ApacheModuleProxy.ncb
@@ -29,6 +30,7 @@ modules/proxy/ApacheModuleProxy.plg
 modules/proxy/Debug
 modules/proxy/Makefile
 modules/proxy/Release
+modules/proxy/modules.mk
 modules/test/*.lo
 modules/test/*.so
 modules/test/Makefile
@@ -119,6 +121,7 @@ srclib/expat-lite/Makefile
 srclib/pcre/*.la
 srclib/pcre/*.lo
 srclib/pcre/*.mak
+srclib/pcre/.deps
 srclib/pcre/.libs
 srclib/pcre/LibD
 srclib/pcre/LibR
