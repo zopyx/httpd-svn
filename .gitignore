@@ -340,11 +340,6 @@ server/mpm/prefork/*.lo
 server/mpm/prefork/.deps
 server/mpm/prefork/.libs
 server/mpm/prefork/Makefile
-server/mpm/spmt_os2/*.la
-server/mpm/spmt_os2/*.lo
-server/mpm/spmt_os2/.deps
-server/mpm/spmt_os2/.libs
-server/mpm/spmt_os2/Makefile
 server/mpm/worker/*.la
 server/mpm/worker/*.lo
 server/mpm/worker/.deps
