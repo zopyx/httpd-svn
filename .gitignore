@@ -87,6 +87,8 @@ os/win32/*.opt
 os/win32/*.plg
 os/win32/ApacheModuleAuthAnonD
 os/win32/ApacheModuleAuthAnonR
+os/win32/ApacheModuleAuthDBMD
+os/win32/ApacheModuleAuthDBMR
 os/win32/ApacheModuleAuthDigestD
 os/win32/ApacheModuleAuthDigestR
 os/win32/ApacheModuleCERNMetaD
@@ -179,6 +181,8 @@ srclib/expat-lite/XMLParseD
 srclib/expat-lite/XMLParseR
 srclib/expat-lite/XMLTokD
 srclib/expat-lite/XMLTokR
+srclib/expat-lite/xmlparse.mak
+srclib/expat-lite/xmltok.mak
 srclib/pcre/*.la
 srclib/pcre/*.lo
 srclib/pcre/*.mak
