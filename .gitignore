@@ -176,6 +176,11 @@ modules/test/Debug
 modules/test/Makefile
 modules/test/Release
 modules/test/modules.mk
+modules/tls/*.la
+modules/tls/*.lo
+modules/tls/.deps
+modules/tls/.libs
+modules/tls/Makefile
 os/.deps
 os/Makefile
 os/beos/*.la
