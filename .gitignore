@@ -571,7 +571,8 @@ srclib/pcre/LibD
 srclib/pcre/LibR
 srclib/pcre/Makefile
 srclib/pcre/Release
-srclib/pcre/autom4te.cache
+srclib/pcre/RunTest
+srclib/pcre/autom4te*.cache
 srclib/pcre/chartables.c
 srclib/pcre/config.h
 srclib/pcre/config.log
