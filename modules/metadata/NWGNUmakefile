@@ -160,6 +160,7 @@ TARGET_nlm = \
 	$(OBJDIR)/modident.nlm \
 	$(OBJDIR)/uniqueid.nlm \
 	$(OBJDIR)/usertrk.nlm \
+	$(OBJDIR)/modversion.nlm \
 	$(EOLIST)
 
 #
