@@ -51,10 +51,8 @@ docs/manual/*.toc
 docs/manual/.outdated*
 docs/manual/_chm
 docs/manual/_dist
-docs/manual/_maf
+docs/manual/_off
 docs/manual/_tools
-docs/manual/_war
-docs/manual/_zip
 docs/manual/build
 docs/manual/developer/*.aux
 docs/manual/developer/*.tex
