@@ -477,6 +477,7 @@ server/BuildLog.htm
 server/Debug
 server/Makefile
 server/Release
+server/buildmarked.c
 server/export_files
 server/export_vars.h
 server/exports.c
