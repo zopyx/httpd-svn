@@ -1,7 +1,5 @@
 * text=auto !eol
 /apachenw.mcp.zip -text
-build/pkg/buildpkg.sh -text
-build/pkg/pkginfo.in -text
 build/win32/apache.ico -text
 docs/docroot/apache_pb.gif -text svneol=unset#image/gif
 docs/docroot/apache_pb.png -text svneol=unset#image/png
