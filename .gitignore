@@ -245,6 +245,7 @@ modules/ssl/*.lo
 modules/ssl/*.mak
 modules/ssl/*.plg
 modules/ssl/*.rc
+modules/ssl/*.slo
 modules/ssl/.deps
 modules/ssl/.libs
 modules/ssl/Debug
