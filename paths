@@ -1,27 +1,6 @@
-A
+M
 dir
-/httpd/httpd/trunk/docs/conf
-
-
-
-
-A
-dir
-/httpd/httpd/trunk/docs/icons/small
-
-
-
-
-A
-dir
-/httpd/httpd/trunk/docs/cgi-examples
-
-
-
-
-A
-dir
-/httpd/httpd/trunk/docs/icons
+/httpd/httpd/trunk/include
 
 
 
