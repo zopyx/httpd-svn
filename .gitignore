@@ -1,3 +1,5 @@
+build/win32/Apache.aps
+build/win32/Apache.rc
 modules/aaa/*.def
 modules/aaa/*.dll
 modules/aaa/*.exp
@@ -51,6 +53,11 @@ server/mpm/experimental/perchild/.deps
 server/mpm/experimental/perchild/.libs
 server/mpm/experimental/perchild/Makefile
 server/mpm/prefork/Makefile
+server/mpm/worker/*.la
+server/mpm/worker/*.lo
+server/mpm/worker/.deps
+server/mpm/worker/.libs
+server/mpm/worker/Makefile
 srclib/.deps
 srclib/Makefile
 srclib/pth
@@ -65,6 +72,9 @@ support/logresolve
 support/rotatelogs
 support/suexec
 support/unescape
+support/win32/*.plg
+support/win32/Debug
+support/win32/Release
 test/a.out
 test/test-writev
 test/test_date
