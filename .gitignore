@@ -177,6 +177,16 @@ modules/http/Debug
 modules/http/Makefile
 modules/http/Release
 modules/http/modules.mk
+modules/ldap/*.la
+modules/ldap/*.lo
+modules/ldap/*.slo
+modules/ldap/*.so
+modules/ldap/.deps
+modules/ldap/.libs
+modules/ldap/Debug
+modules/ldap/Makefile
+modules/ldap/Release
+modules/ldap/modules.mk
 modules/loggers/*.aps
 modules/loggers/*.dep
 modules/loggers/*.la
