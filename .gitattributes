@@ -253,6 +253,7 @@ docs/manual/images/up.gif -text svneol=unset#image/gif
 modules/cache/NWGNUmakefile -text
 modules/experimental/NWGNUmod_filter -text
 os/netware/apache.xdc -text
+srclib/pcre/pcreposix.h -text
 srclib/pcre/testdata/testinput1 -text
 srclib/pcre/testdata/testinput2 -text
 srclib/pcre/testdata/testinput3 -text
