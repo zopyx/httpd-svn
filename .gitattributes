@@ -1,4 +1,5 @@
 * text=auto !eol
+/apachenw.mcp.zip -text
 build/win32/apache.ico -text
 docs/docroot/apache_pb.gif -text
 docs/docroot/apache_pb.png -text
@@ -232,6 +233,10 @@ docs/manual/images/mod_rewrite_fig2.gif -text
 docs/manual/images/mod_rewrite_fig2.png -text
 docs/manual/images/pixel.gif -text
 docs/manual/images/sub.gif -text
+docs/manual/ssl/ssl_intro_fig1.gif -text
+docs/manual/ssl/ssl_intro_fig2.gif -text
+docs/manual/ssl/ssl_intro_fig3.gif -text
+os/netware/apache.xdc -text
 os/tpf/samples/linkdll.jcl -text svneol=native#unset
 os/tpf/samples/loadset.jcl -text svneol=native#unset
 srclib/pcre/ltmain.sh -text svneol=native#unset
