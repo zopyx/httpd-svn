@@ -1,7 +1,4 @@
 * text=auto !eol
-docs/docroot/apache_pb.gif -text
-docs/docroot/index.html.ru.ucs2 -text
-docs/docroot/index.html.ru.ucs4 -text
 docs/icons/a.gif -text
 docs/icons/alert.black.gif -text
 docs/icons/alert.red.gif -text
@@ -109,10 +106,4 @@ docs/icons/uu.gif -text
 docs/icons/uuencoded.gif -text
 docs/icons/world1.gif -text
 docs/icons/world2.gif -text
-docs/manual/images/custom_errordocs.gif -text
-docs/manual/images/home.gif -text
-docs/manual/images/index.gif -text
-docs/manual/images/mod_rewrite_fig1.gif -text
-docs/manual/images/mod_rewrite_fig2.gif -text
-docs/manual/images/sub.gif -text
 os/win32/apache.ico svneol=native#unset

@@ -1,6 +1,3 @@
-include/ap_config_auto.h*
-include/ap_config_path.h
-include/stamp-h*
 modules/.deps
 modules/Makefile
 modules/aaa/*.def
@@ -110,10 +107,7 @@ server/mpm/spmt_os2/.libs
 server/mpm/spmt_os2/Makefile
 server/test_char.h
 server/uri_delims.h
-srclib/.deps
-srclib/Makefile
 srclib/expat-lite/Makefile
-srclib/pth
 support/*.lo
 support/.deps
 support/.libs
