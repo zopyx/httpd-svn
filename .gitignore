@@ -321,6 +321,7 @@ server/*.mak
 server/*.plg
 server/.deps
 server/.libs
+server/ApacheCoreOS2.def
 server/Debug
 server/Makefile
 server/Release
