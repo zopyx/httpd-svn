@@ -92,5 +92,8 @@ dav_error * dav_dbm_open_direct(ap_pool_t *p, const char *pathname, int ro,
 void dav_dbm_get_statefiles(ap_pool_t *p, const char *fname,
 			    const char **state1, const char **state2);
 
+/* where is the lock database located? */
+const char *dav_get_lockdb_path(const request_rec *r);
+
 
 #endif /* _DAV_FS_REPOS_H_ */
