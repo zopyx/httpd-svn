@@ -1,4 +1,5 @@
 * text=auto !eol
+build/win32/apache.ico -text
 docs/docroot/apache_pb.gif -text
 docs/docroot/apache_pb.png -text
 docs/docroot/apache_pb2.gif -text
@@ -239,7 +240,6 @@ docs/manual/images/pixel.gif -text
 docs/manual/images/pixel.png -text
 docs/manual/images/sub.gif -text
 docs/manual/images/sub.png -text
-os/win32/apache.ico -text svneol=native#unset
 srclib/pcre/ltmain.sh -text svneol=native#unset
 srclib/pcre/testdata/testinput1 -text svneol=native#unset
 srclib/pcre/testdata/testoutput1 -text svneol=native#unset

@@ -11,6 +11,8 @@
 /Release
 /aclocal.m4
 /apachecore.dll
+build/win32/Apache.aps
+build/win32/Apache.rc
 /buildmk.stamp
 /config.cache
 /config.log
