@@ -94,6 +94,7 @@ server/*.mak
 server/.deps
 server/.libs
 server/Makefile
+server/exports.c
 server/gen_test_char
 server/gen_test_char.ilk
 server/gen_test_char.pdb
