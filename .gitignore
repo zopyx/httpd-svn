@@ -1,3 +1,4 @@
+/*.x
 /.deps
 /.libs
 /Apache.ncb
@@ -9,6 +10,7 @@
 /Makefile
 /Release
 /aclocal.m4
+/apachecore.dll
 /buildmk.stamp
 /config.cache
 /config.log
@@ -34,6 +36,7 @@ modules/aaa/*.la
 modules/aaa/*.lo
 modules/aaa/*.slo
 modules/aaa/*.so
+modules/aaa/*.x
 modules/aaa/.deps
 modules/aaa/.libs
 modules/aaa/Debug
@@ -85,6 +88,7 @@ modules/experimental/*.lo
 modules/experimental/*.plg
 modules/experimental/*.slo
 modules/experimental/*.so
+modules/experimental/*.x
 modules/experimental/.deps
 modules/experimental/.libs
 modules/experimental/Debug
@@ -95,6 +99,7 @@ modules/filters/*.la
 modules/filters/*.lo
 modules/filters/*.slo
 modules/filters/*.so
+modules/filters/*.x
 modules/filters/.deps
 modules/filters/.libs
 modules/filters/Debug
@@ -105,6 +110,7 @@ modules/generators/*.la
 modules/generators/*.lo
 modules/generators/*.slo
 modules/generators/*.so
+modules/generators/*.x
 modules/generators/.deps
 modules/generators/.libs
 modules/generators/Debug
@@ -125,6 +131,7 @@ modules/loggers/*.la
 modules/loggers/*.lo
 modules/loggers/*.slo
 modules/loggers/*.so
+modules/loggers/*.x
 modules/loggers/.deps
 modules/loggers/.libs
 modules/loggers/Debug
@@ -135,6 +142,7 @@ modules/mappers/*.la
 modules/mappers/*.lo
 modules/mappers/*.slo
 modules/mappers/*.so
+modules/mappers/*.x
 modules/mappers/.deps
 modules/mappers/.libs
 modules/mappers/Debug
@@ -145,6 +153,7 @@ modules/metadata/*.la
 modules/metadata/*.lo
 modules/metadata/*.slo
 modules/metadata/*.so
+modules/metadata/*.x
 modules/metadata/.deps
 modules/metadata/.libs
 modules/metadata/Debug
