@@ -1,20 +1,13 @@
 A
 dir
-/httpd/httpd/win32-msi/trunk
+/httpd/httpd/win32-msi/trunk/awk
 
 
 
 
 A
 dir
-/httpd/httpd/win32-msi/branches
-
-
-
-
-A
-dir
-/httpd/httpd/win32-msi/tags
+/httpd/httpd/win32-msi/trunk/src
 
 
 
