@@ -238,6 +238,7 @@ modules/metadata/Release
 modules/metadata/modules.mk
 modules/proxy/*.la
 modules/proxy/*.lo
+modules/proxy/*.mak
 modules/proxy/*.plg
 modules/proxy/*.slo
 modules/proxy/*.so
