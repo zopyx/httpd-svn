@@ -25,6 +25,8 @@
 /autom4te.cache
 build/PrintPath
 build/apr_common.m4
+build/config.guess
+build/config.sub
 build/config_vars.mk
 build/find_apr.m4
 build/find_apu.m4
