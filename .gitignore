@@ -187,7 +187,10 @@ modules/tls/*.la
 modules/tls/*.lo
 modules/tls/.deps
 modules/tls/.libs
+modules/tls/Debug
 modules/tls/Makefile
+modules/tls/Release
+modules/tls/mod_tls.plg
 modules/tls/modules.mk
 os/.deps
 os/Makefile
