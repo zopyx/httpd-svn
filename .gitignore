@@ -65,14 +65,9 @@ server/gen_uri_delims.ilk
 server/gen_uri_delims.pdb
 server/gen_uri_delims_D
 server/gen_uri_delims_R
-server/mpm/dexter/Makefile
-server/mpm/mpmt_pthread/Makefile
-server/mpm/prefork/Makefile
-server/mpm/spmt_os2/Makefile
 server/test_char.h
 server/uri_delims.h
 srclib/Makefile
-srclib/expat-lite/Makefile
 support/Makefile
 support/ab
 support/apxs
