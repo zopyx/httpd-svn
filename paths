@@ -1,118 +1,20 @@
 M
 dir
-/httpd/httpd/trunk/modules/experimental
+/httpd/httpd/trunk/server
 
 
 
 
 M
 dir
-/httpd/httpd/trunk/modules/metadata
+/httpd/httpd/trunk/srclib/pcre
 
 
 
 
 M
 dir
-/httpd/httpd/trunk/modules/dav/main
-
-
-
-
-M
-dir
-/httpd/httpd/trunk/modules/loggers
-
-
-
-
-M
-dir
-/httpd/httpd/trunk/modules/generators
-
-
-
-
-M
-dir
-/httpd/httpd/trunk/modules/dav/fs
-
-
-
-
-M
-dir
-/httpd/httpd/trunk/modules/http
-
-
-
-
-M
-dir
-/httpd/httpd/trunk/modules/tls
-
-
-
-
-M
-dir
-/httpd/httpd/trunk/modules/filters
-
-
-
-
-M
-dir
-/httpd/httpd/trunk/modules/aaa
-
-
-
-
-M
-dir
-/httpd/httpd/trunk/modules/test
-
-
-
-
-M
-dir
-/httpd/httpd/trunk/modules/cache
-
-
-
-
-M
-dir
-/httpd/httpd/trunk/support/win32
-
-
-
-
-M
-dir
-/httpd/httpd/trunk/modules/ssl
-
-
-
-
-M
-dir
-/httpd/httpd/trunk/modules/mappers
-
-
-
-
-M
-dir
-/httpd/httpd/trunk/modules/echo
-
-
-
-
-M
-dir
-/httpd/httpd/trunk/support
+/httpd/httpd/trunk
 
 
 
