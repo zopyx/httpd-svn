@@ -157,6 +157,7 @@ TARGET_nlm = \
 	$(OBJDIR)/expires.nlm \
 	$(OBJDIR)/headers.nlm \
 	$(OBJDIR)/mimemagi.nlm \
+	$(OBJDIR)/modident.nlm \
 	$(OBJDIR)/uniqueid.nlm \
 	$(OBJDIR)/usertrk.nlm \
 	$(EOLIST)
