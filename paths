@@ -1,57 +1,8 @@
-A
+M
 dir
-/httpd/httpd/tags/2.0.28
-/httpd/httpd/trunk
-91807
+/httpd/httpd/trunk/support/win32
 
 
-R
-dir
-/httpd/httpd/tags/2.0.28/docs
-/httpd/httpd/trunk/docs
-91809
-
-
-R
-dir
-/httpd/httpd/tags/2.0.28/srclib/pcre/testdata
-/httpd/httpd/trunk/srclib/pcre/testdata
-91807
-
-
-R
-dir
-/httpd/httpd/tags/2.0.28/modules/generators
-/httpd/httpd/trunk/modules/generators
-91852
-
-
-R
-dir
-/httpd/httpd/tags/2.0.28/build
-/httpd/httpd/trunk/build
-91826
-
-
-D
-dir
-/httpd/httpd/tags/2.0.28/server/mpm/experimental
-
-
-
-
-R
-dir
-/httpd/httpd/tags/2.0.28/srclib
-/httpd/httpd/branches/avendor/srclib
-91807
-
-
-R
-dir
-/httpd/httpd/tags/2.0.28/modules
-/httpd/httpd/trunk/modules
-91812
 
 
 
