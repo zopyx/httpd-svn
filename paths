@@ -1,27 +1,27 @@
-D
-dir
-/httpd/httpd/tags/APACHE_1_2b5/docs/manual/platform
-
-
-
-
 A
 dir
-/httpd/httpd/tags/APACHE_1_2b5
+/httpd/httpd/tags/APACHE_1_2b6
 /httpd/httpd/trunk
 77506
 
 
 D
 dir
-/httpd/httpd/tags/APACHE_1_2b5/docs/manual/developer
+/httpd/httpd/tags/APACHE_1_2b6/docs/docroot
 
 
 
 
 D
 dir
-/httpd/httpd/tags/APACHE_1_2b5/docs/docroot
+/httpd/httpd/tags/APACHE_1_2b6/docs/manual/developer
+
+
+
+
+D
+dir
+/httpd/httpd/tags/APACHE_1_2b6/docs/manual/platform
 
 
 
