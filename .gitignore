@@ -255,12 +255,16 @@ modules/ssl/Release
 modules/ssl/modules.mk
 modules/test/*.aps
 modules/test/*.dep
+modules/test/*.la
 modules/test/*.lo
 modules/test/*.mak
 modules/test/*.plg
 modules/test/*.rc
+modules/test/*.slo
 modules/test/*.so
+modules/test/*.x
 modules/test/.deps
+modules/test/.libs
 modules/test/Debug
 modules/test/Makefile
 modules/test/Release
