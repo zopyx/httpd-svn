@@ -312,6 +312,7 @@ modules/metadata/Debug
 modules/metadata/Makefile
 modules/metadata/Release
 modules/metadata/modules.mk
+modules/proxy/*.dep
 modules/proxy/*.la
 modules/proxy/*.lo
 modules/proxy/*.mak
