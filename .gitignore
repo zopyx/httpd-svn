@@ -473,6 +473,7 @@ srclib/pcre/pcre.h
 srclib/pcre/pcretest
 srclib/pcre/pgrep
 srclib/pth
+srclib/zlib
 support/*.aps
 support/*.dep
 support/*.lo
