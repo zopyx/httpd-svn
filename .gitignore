@@ -32,11 +32,10 @@ include/ap_config_auto.h.in
 /modules.c
 /modules.lo
 modules/.deps
-modules/Debug
 modules/Makefile
-modules/Release
 modules/aaa/*.la
 modules/aaa/*.lo
+modules/aaa/*.rc
 modules/aaa/*.slo
 modules/aaa/*.so
 modules/aaa/*.x
@@ -48,6 +47,7 @@ modules/aaa/Release
 modules/aaa/modules.mk
 modules/cache/*.la
 modules/cache/*.lo
+modules/cache/*.rc
 modules/cache/*.slo
 modules/cache/*.so
 modules/cache/*.x
@@ -59,6 +59,7 @@ modules/cache/Release
 modules/cache/modules.mk
 modules/dav/fs/*.la
 modules/dav/fs/*.lo
+modules/dav/fs/*.rc
 modules/dav/fs/*.slo
 modules/dav/fs/*.so
 modules/dav/fs/.deps
@@ -69,6 +70,7 @@ modules/dav/fs/Release
 modules/dav/fs/modules.mk
 modules/dav/main/*.la
 modules/dav/main/*.lo
+modules/dav/main/*.rc
 modules/dav/main/*.slo
 modules/dav/main/*.so
 modules/dav/main/.deps
@@ -79,6 +81,7 @@ modules/dav/main/Release
 modules/dav/main/modules.mk
 modules/echo/*.la
 modules/echo/*.lo
+modules/echo/*.rc
 modules/echo/*.slo
 modules/echo/*.so
 modules/echo/.deps
@@ -90,6 +93,7 @@ modules/echo/modules.mk
 modules/experimental/*.la
 modules/experimental/*.lo
 modules/experimental/*.plg
+modules/experimental/*.rc
 modules/experimental/*.slo
 modules/experimental/*.so
 modules/experimental/*.x
@@ -101,6 +105,7 @@ modules/experimental/Release
 modules/experimental/modules.mk
 modules/filters/*.la
 modules/filters/*.lo
+modules/filters/*.rc
 modules/filters/*.slo
 modules/filters/*.so
 modules/filters/*.x
@@ -112,6 +117,7 @@ modules/filters/Release
 modules/filters/modules.mk
 modules/generators/*.la
 modules/generators/*.lo
+modules/generators/*.rc
 modules/generators/*.slo
 modules/generators/*.so
 modules/generators/*.x
@@ -123,6 +129,7 @@ modules/generators/Release
 modules/generators/modules.mk
 modules/http/*.la
 modules/http/*.lo
+modules/http/*.rc
 modules/http/*.slo
 modules/http/*.so
 modules/http/.deps
@@ -133,6 +140,7 @@ modules/http/Release
 modules/http/modules.mk
 modules/loggers/*.la
 modules/loggers/*.lo
+modules/loggers/*.rc
 modules/loggers/*.slo
 modules/loggers/*.so
 modules/loggers/*.x
@@ -144,6 +152,7 @@ modules/loggers/Release
 modules/loggers/modules.mk
 modules/mappers/*.la
 modules/mappers/*.lo
+modules/mappers/*.rc
 modules/mappers/*.slo
 modules/mappers/*.so
 modules/mappers/*.x
@@ -155,6 +164,7 @@ modules/mappers/Release
 modules/mappers/modules.mk
 modules/metadata/*.la
 modules/metadata/*.lo
+modules/metadata/*.rc
 modules/metadata/*.slo
 modules/metadata/*.so
 modules/metadata/*.x
@@ -177,6 +187,7 @@ modules/proxy/modules.mk
 modules/ssl/*.la
 modules/ssl/*.lo
 modules/ssl/*.plg
+modules/ssl/*.rc
 modules/ssl/.deps
 modules/ssl/.libs
 modules/ssl/Debug
@@ -184,6 +195,7 @@ modules/ssl/Makefile
 modules/ssl/Release
 modules/ssl/modules.mk
 modules/test/*.lo
+modules/test/*.rc
 modules/test/*.so
 modules/test/.deps
 modules/test/Debug
@@ -192,6 +204,7 @@ modules/test/Release
 modules/test/modules.mk
 modules/tls/*.la
 modules/tls/*.lo
+modules/tls/*.rc
 modules/tls/.deps
 modules/tls/.libs
 modules/tls/Debug
