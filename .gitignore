@@ -519,7 +519,7 @@ support/win32/*.stc
 support/win32/*.sto
 support/win32/*.stt
 support/win32/*.vcproj
-support/win32/ApacheMonitorVersion.rc
+support/win32/ApacheMonitorVer.h
 support/win32/BuildLog.htm
 support/win32/Debug
 support/win32/Release
