@@ -95,6 +95,11 @@ os/win32/ApacheModuleStatusD
 os/win32/ApacheModuleStatusR
 os/win32/ApacheModuleUserTrackD
 os/win32/ApacheModuleUserTrackR
+os/win32/XMLParseD
+os/win32/XMLParseR
+os/win32/XMLTokD
+os/win32/XMLTokR
+os/win32/installer
 server/*.la
 server/*.lo
 server/*.mak
