@@ -313,7 +313,6 @@ server/ApacheCoreOS2.def
 server/Debug
 server/Makefile
 server/Release
-server/apache.exports
 server/export_vars.h
 server/exports.c
 server/gen_test_char
