@@ -108,10 +108,7 @@ server/mpm/spmt_os2/.libs
 server/mpm/spmt_os2/Makefile
 server/test_char.h
 server/uri_delims.h
-srclib/.deps
-srclib/Makefile
 srclib/expat-lite/Makefile
-srclib/pth
 support/Makefile
 support/ab
 support/apxs
