@@ -33,9 +33,16 @@ modules/dav/main/.deps
 modules/dav/main/.libs
 modules/dav/main/Makefile
 modules/dav/main/modules.mk
+modules/experimental/*.def
+modules/experimental/*.dll
+modules/experimental/*.la
 modules/experimental/*.lo
+modules/experimental/*.slo
 modules/experimental/*.so
+modules/experimental/.deps
+modules/experimental/.libs
 modules/experimental/Makefile
+modules/experimental/modules.mk
 modules/proxy/*.def
 modules/proxy/*.dll
 modules/proxy/*.lo
