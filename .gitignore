@@ -1,4 +1,8 @@
+/*.aps
+/*.dep
+/*.mak
 /*.plg
+/*.rc
 /*.x
 /.deps
 /.libs
@@ -298,9 +302,11 @@ os/win32/*.opt
 os/win32/*.plg
 os/win32/mod_*D
 os/win32/mod_*R
+server/*.dep
 server/*.la
 server/*.lo
 server/*.mak
+server/*.plg
 server/.deps
 server/.libs
 server/Debug
@@ -353,9 +359,11 @@ server/test_char.h
 srclib/.deps
 srclib/Makefile
 srclib/openssl
+srclib/pcre/*.dep
 srclib/pcre/*.la
 srclib/pcre/*.lo
 srclib/pcre/*.mak
+srclib/pcre/*.plg
 srclib/pcre/.deps
 srclib/pcre/.libs
 srclib/pcre/Debug
