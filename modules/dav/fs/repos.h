@@ -100,4 +100,6 @@ int dav_fs_hook_get_resource(request_rec *r, const char *root_dir,
 const dav_hooks_locks *dav_fs_get_lock_hooks(request_rec *r);
 const dav_hooks_propdb *dav_fs_get_propdb_hooks(request_rec *r);
 
+void dav_fs_register_uris(ap_pool_t *p);
+
 #endif /* _DAV_FS_REPOS_H_ */
