@@ -1,1 +1,15 @@
+R
+dir
+/httpd/httpd/tags/1.3/APACHE_1_1b1/cgi-bin
+/httpd/httpd/branches/1.3/APACHE_1_0_0/cgi-bin
+76485
+
+
+A
+dir
+/httpd/httpd/tags/1.3/APACHE_1_1b1
+/httpd/httpd/branches/1.3.x
+76485
+
+
 
