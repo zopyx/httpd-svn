@@ -1,4 +1,5 @@
 include/ap_config_auto.h*
+include/ap_config_path.h
 include/stamp-h*
 modules/.deps
 modules/Makefile
