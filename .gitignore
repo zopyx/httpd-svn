@@ -71,6 +71,7 @@ docs/manual/programs/*.aux
 docs/manual/programs/*.tex
 docs/manual/ssl/*.aux
 docs/manual/ssl/*.tex
+docs/manual/style/_generated
 docs/manual/vhosts/*.aux
 docs/manual/vhosts/*.tex
 /generated_lists
