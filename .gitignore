@@ -13,6 +13,7 @@
 /apachecore.dll
 build/win32/Apache.aps
 build/win32/Apache.rc
+build/win32/libhttpd.rc
 /buildmk.stamp
 /config.cache
 /config.log
