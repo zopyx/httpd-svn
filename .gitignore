@@ -392,6 +392,7 @@ support/apachectl
 support/apxs
 support/checkgid
 support/dbmmanage
+support/envvars-std
 support/htdigest
 support/htpasswd
 support/httpd_monitor
