@@ -1,20 +1,13 @@
-A
-dir
-/apr/apr-util/trunk/xml/expat/conftools
-
-
-
-
-A
-dir
-/apr/apr-util/trunk/xml/expat/lib
-
-
-
-
-A
+M
 dir
 /apr/apr-util/trunk/xml/expat
+
+
+
+
+M
+dir
+/apr/apr-util/trunk/xml/expat/lib
 
 
 
