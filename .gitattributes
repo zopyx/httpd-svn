@@ -1,5 +1,4 @@
 * text=auto !eol
-/CHANGES -text svneol=native#unset
 build/win32/apache.ico -text
 docs/docroot/apache_pb.gif -text
 docs/docroot/apache_pb.png -text
