@@ -1,2 +1,3 @@
+server/mpm/mpmt_pthread/Makefile
 server/mpm/prefork/Makefile
 srclib/expat-lite/Makefile
