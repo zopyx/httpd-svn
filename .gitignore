@@ -330,6 +330,9 @@ support/split-logfile
 support/suexec
 support/unescape
 support/vc*.idb
+support/win32/*.plg
+support/win32/Debug
+support/win32/Release
 test/*.lo
 test/.deps
 test/.libs
