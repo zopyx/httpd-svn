@@ -250,6 +250,10 @@ docs/manual/images/ssl_intro_fig3.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
 docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/mod/mod_cache.xml.ja -text
+docs/manual/mod/mod_disk_cache.xml.ja -text
+docs/manual/mod/mod_proxy_ajp.xml.ja -text
+docs/manual/mod/mod_proxy_balancer.xml.ja -text
 os/netware/apache.xdc -text
 server/mpm/experimental/event/Makefile.in -text
 server/mpm/experimental/event/config5.m4 -text
