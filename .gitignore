@@ -557,6 +557,7 @@ server/test_char.h
 srclib/.deps
 srclib/Makefile
 srclib/apr
+srclib/apr-iconv
 srclib/apr-util
 srclib/openssl
 srclib/pcre/*.dep
