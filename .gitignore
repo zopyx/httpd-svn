@@ -214,6 +214,7 @@ server/.libs
 server/Debug
 server/Makefile
 server/Release
+server/apache.exports
 server/exports.c
 server/gen_test_char
 server/gen_uri_delims
