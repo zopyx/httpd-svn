@@ -55,6 +55,10 @@ modules/aaa/Debug
 modules/aaa/Makefile
 modules/aaa/Release
 modules/aaa/modules.mk
+modules/arch/win32/*.mak
+modules/arch/win32/*.rc
+modules/arch/win32/Debug
+modules/arch/win32/Release
 modules/cache/*.aps
 modules/cache/*.dep
 modules/cache/*.la
