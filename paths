@@ -1,15 +1,1 @@
-D
-dir
-/httpd/httpd/trunk/server/mpm/mpmt_pthread
-
-
-
-
-M
-dir
-/httpd/httpd/trunk/server/mpm/threaded
-
-
-
-
 
