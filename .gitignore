@@ -181,6 +181,7 @@ modules/tls/*.lo
 modules/tls/.deps
 modules/tls/.libs
 modules/tls/Makefile
+modules/tls/modules.mk
 os/.deps
 os/Makefile
 os/beos/*.la
