@@ -411,9 +411,10 @@ support/win32/*.aps
 support/win32/*.dep
 support/win32/*.mak
 support/win32/*.plg
-support/win32/*.rc
+support/win32/ApacheMonitorVersion.rc
 support/win32/Debug
 support/win32/Release
+support/win32/wintty.rc
 test/*.lo
 test/.deps
 test/.libs
