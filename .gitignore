@@ -18,9 +18,8 @@
 /configure
 /generated_lists
 /httpd
-include/ap_config_auto.h*
-include/ap_config_path.h
-include/stamp-h*
+include/ap_config_auto.h
+include/ap_config_auto.h.in
 /install-sh
 /libtool
 /missing
