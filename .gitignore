@@ -301,12 +301,17 @@ support/Release
 support/ab
 support/apachectl
 support/apxs
+support/dbmmanage
 support/htdigest
 support/htpasswd
 support/httpd_monitor
 support/inc2shtml
+support/log_server_status
 support/logresolve
+support/logresolve.pl
+support/phf_abuse_log.cgi
 support/rotatelogs
+support/split-logfile
 support/suexec
 support/unescape
 support/vc*.idb
