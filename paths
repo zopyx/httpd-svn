@@ -1,69 +1,69 @@
 M
 dir
-/httpd/httpd/trunk/docs/manual/developer
+/httpd/httpd/branches/APACHE_2_0_BRANCH/docs/manual/mod
 
 
 
 
 M
 dir
-/httpd/httpd/trunk/docs/manual/howto
+/httpd/httpd/branches/APACHE_2_0_BRANCH/docs/manual/developer
 
 
 
 
 M
 dir
-/httpd/httpd/trunk/docs/manual/ssl
+/httpd/httpd/branches/APACHE_2_0_BRANCH/docs/manual/misc
 
 
 
 
 M
 dir
-/httpd/httpd/trunk/docs/manual
+/httpd/httpd/branches/APACHE_2_0_BRANCH/docs/manual/howto
 
 
 
 
 M
 dir
-/httpd/httpd/trunk/docs/manual/misc
+/httpd/httpd/branches/APACHE_2_0_BRANCH/docs/manual/ssl
 
 
 
 
 M
 dir
-/httpd/httpd/trunk/docs/manual/faq
+/httpd/httpd/branches/APACHE_2_0_BRANCH/docs/manual/programs
 
 
 
 
 M
 dir
-/httpd/httpd/trunk/docs/manual/programs
+/httpd/httpd/branches/APACHE_2_0_BRANCH/docs/manual
 
 
 
 
 M
 dir
-/httpd/httpd/trunk/docs/manual/platform
+/httpd/httpd/branches/APACHE_2_0_BRANCH/docs/manual/platform
 
 
 
 
 M
 dir
-/httpd/httpd/trunk/docs/manual/vhosts
+/httpd/httpd/branches/APACHE_2_0_BRANCH/docs/manual/vhosts
 
 
 
 
 M
 dir
-/httpd/httpd/trunk/docs/manual/mod
+/httpd/httpd/branches/APACHE_2_0_BRANCH/docs/manual/faq
 
 
 
