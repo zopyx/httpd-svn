@@ -63,13 +63,9 @@
 #include "apr_strings.h"
 #include "unixd.h"
 #include "mpm_common.h"
+#include "mod_suexec.h"
 
 module AP_MODULE_DECLARE_DATA suexec_module;
-
-typedef struct {
-    ap_unix_identity_t ugid;
-    int active;
-} suexec_config_t;
 
 /*
  * Create a configuration specific to this module for a server or directory
