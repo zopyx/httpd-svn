@@ -270,6 +270,11 @@ server/mpm/threaded/*.lo
 server/mpm/threaded/.deps
 server/mpm/threaded/.libs
 server/mpm/threaded/Makefile
+server/mpm/worker/*.la
+server/mpm/worker/*.lo
+server/mpm/worker/.deps
+server/mpm/worker/.libs
+server/mpm/worker/Makefile
 server/test_char.h
 /shlibtool
 srclib/.deps
