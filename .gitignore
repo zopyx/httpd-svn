@@ -340,11 +340,6 @@ server/mpm/spmt_os2/*.lo
 server/mpm/spmt_os2/.deps
 server/mpm/spmt_os2/.libs
 server/mpm/spmt_os2/Makefile
-server/mpm/threaded/*.la
-server/mpm/threaded/*.lo
-server/mpm/threaded/.deps
-server/mpm/threaded/.libs
-server/mpm/threaded/Makefile
 server/mpm/worker/*.la
 server/mpm/worker/*.lo
 server/mpm/worker/.deps
