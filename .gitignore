@@ -112,6 +112,8 @@ srclib/.deps
 srclib/Makefile
 srclib/expat-lite/Makefile
 srclib/pth
+support/*.lo
+support/.deps
 support/Makefile
 support/ab
 support/apxs
