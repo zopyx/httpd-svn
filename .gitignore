@@ -21,6 +21,7 @@
 /Release
 /aclocal.m4
 /apachecore.dll
+/autom4te.cache
 build/config_vars.mk
 build/rules.mk
 build/win32/Apache.aps
@@ -460,6 +461,7 @@ srclib/pcre/LibD
 srclib/pcre/LibR
 srclib/pcre/Makefile
 srclib/pcre/Release
+srclib/pcre/autom4te.cache
 srclib/pcre/chartables.c
 srclib/pcre/config.h
 srclib/pcre/config.log
