@@ -244,8 +244,11 @@ docs/manual/images/right.gif -text
 docs/manual/images/sub.gif -text
 docs/manual/images/up.gif -text
 docs/manual/ssl/ssl_intro_fig1.gif -text
+docs/manual/ssl/ssl_intro_fig1.png -text
 docs/manual/ssl/ssl_intro_fig2.gif -text
+docs/manual/ssl/ssl_intro_fig2.png -text
 docs/manual/ssl/ssl_intro_fig3.gif -text
+docs/manual/ssl/ssl_intro_fig3.png -text
 os/netware/apache.xdc -text
 srclib/pcre/testdata/testinput1 -text svneol=native#unset
 srclib/pcre/testdata/testoutput1 -text svneol=native#unset
