@@ -70,6 +70,7 @@ docs/manual/misc/.cvsstat.prop
 docs/manual/mod/*.aux
 docs/manual/mod/*.tex
 docs/manual/mod/.cvsstat.prop
+docs/manual/mod/.translated.*
 docs/manual/platform/*.aux
 docs/manual/platform/*.tex
 docs/manual/platform/.cvsstat.prop
