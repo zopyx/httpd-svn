@@ -1,3 +1,4 @@
+include/ap_config_auto.h
 server/mpm/dexter/Makefile
 server/mpm/mpmt_pthread/Makefile
 server/mpm/prefork/Makefile
