@@ -1,43 +1,71 @@
+A
+dir
+/httpd/httpd/branches/avendor/server
+/httpd/httpd/trunk/server
+83343
+
+
+A
+dir
+/httpd/httpd/branches/avendor/include
+/httpd/httpd/trunk/include
+83343
+
+
+R
+dir
+/httpd/httpd/branches/avendor/docs/manual/platform
+/httpd/httpd/trunk/docs/manual/platform
+78727
+
+
+R
+dir
+/httpd/httpd/branches/avendor/docs/manual/images
+/httpd/httpd/trunk/docs/manual/images
+80404
+
+
+A
+dir
+/httpd/httpd/branches/avendor/build
+/httpd/httpd/trunk/build
+82599
+
+
 D
 dir
-/httpd/httpd/branches/unlabeled-1.1.1/docs
+/httpd/httpd/branches/avendor/modules/aaa
 
 
 
 
 D
 dir
-/httpd/httpd/branches/unlabeled-1.1.1/modules
-
-
-
-
-D
-dir
-/httpd/httpd/branches/unlabeled-1.1.1/include
-
-
-
-
-D
-dir
-/httpd/httpd/branches/unlabeled-1.1.1/srclib
-
-
-
-
-D
-dir
-/httpd/httpd/branches/unlabeled-1.1.1/build
+/httpd/httpd/branches/avendor/server/mpm
 
 
 
 
 A
 dir
-/httpd/httpd/branches/unlabeled-1.1.1
-/httpd/httpd/trunk
+/httpd/httpd/branches/avendor/modules
+/httpd/httpd/trunk/modules
 83343
+
+
+A
+dir
+/httpd/httpd/branches/avendor/docs/manual/vhosts
+/httpd/httpd/trunk/docs/manual/vhosts
+79568
+
+
+A
+dir
+/httpd/httpd/branches/avendor
+/httpd/httpd/trunk
+77010
 
 
 
