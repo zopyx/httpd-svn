@@ -322,6 +322,7 @@ modules/proxy/*.stc
 modules/proxy/*.sto
 modules/proxy/*.stt
 modules/proxy/*.vcproj
+modules/proxy/*.x
 modules/proxy/.deps
 modules/proxy/.libs
 modules/proxy/BuildLog.htm
@@ -343,6 +344,7 @@ modules/ssl/*.stt
 modules/ssl/*.vcproj
 modules/ssl/.deps
 modules/ssl/.libs
+modules/ssl/.x
 modules/ssl/BuildLog.htm
 modules/ssl/Debug
 modules/ssl/Makefile
