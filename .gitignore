@@ -119,9 +119,12 @@ srclib/expat-lite/Makefile
 srclib/pth
 support/*.lo
 support/*.mak
+support/*.pdb
 support/.deps
 support/.libs
+support/Debug
 support/Makefile
+support/Release
 support/ab
 support/apxs
 support/htdigest
@@ -132,6 +135,7 @@ support/logresolve
 support/rotatelogs
 support/suexec
 support/unescape
+support/vc*.idb
 test/a.out
 test/test-writev
 test/test_date
