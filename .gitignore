@@ -119,7 +119,9 @@ srclib/expat-lite/Makefile
 srclib/pth
 support/*.lo
 support/*.mak
+support/*.opt
 support/*.pdb
+support/*.plg
 support/.deps
 support/.libs
 support/Debug
