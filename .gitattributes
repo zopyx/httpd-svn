@@ -1,4 +1,5 @@
 * text=auto !eol
+/STATUS -text svneol=native#unset
 /apachenw.mcp.zip -text
 build/win32/apache.ico -text
 docs/docroot/apache_pb.gif -text
