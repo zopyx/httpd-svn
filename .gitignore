@@ -73,6 +73,7 @@ server/test_char.h
 server/uri_delims.h
 srclib/Makefile
 srclib/expat-lite/Makefile
+srclib/pth
 support/Makefile
 support/ab
 support/apxs
