@@ -1,11 +1,15 @@
 * text=auto !eol
 docs/docroot/apache_pb.gif -text
+docs/docroot/apache_pb2.gif -text
+docs/docroot/apache_pb2_ani.gif -text
 docs/docroot/index.html.ru.ucs2 -text
 docs/docroot/index.html.ru.ucs4 -text
 docs/icons/a.gif -text
 docs/icons/alert.black.gif -text
 docs/icons/alert.red.gif -text
 docs/icons/apache_pb.gif -text
+docs/icons/apache_pb2.gif -text
+docs/icons/apache_pb2_ani.gif -text
 docs/icons/back.gif -text
 docs/icons/ball.gray.gif -text
 docs/icons/ball.red.gif -text
