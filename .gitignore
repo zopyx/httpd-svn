@@ -233,7 +233,6 @@ server/apache.exports
 server/export_vars.h
 server/exports.c
 server/gen_test_char
-server/gen_uri_delims
 server/httpd.exp
 server/mpm/.deps
 server/mpm/Makefile
@@ -268,7 +267,6 @@ server/mpm/threaded/.deps
 server/mpm/threaded/.libs
 server/mpm/threaded/Makefile
 server/test_char.h
-server/uri_delims.h
 /shlibtool
 srclib/.deps
 srclib/Makefile
