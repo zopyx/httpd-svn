@@ -113,3 +113,5 @@ docs/manual/images/index.gif -text
 docs/manual/images/mod_rewrite_fig1.gif -text
 docs/manual/images/mod_rewrite_fig2.gif -text
 docs/manual/images/sub.gif -text
+os/tpf/samples/linkdll.jcl -text svneol=native#unset
+os/tpf/samples/loadset.jcl -text svneol=native#unset
