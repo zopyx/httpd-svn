@@ -324,6 +324,7 @@ support/*.mak
 support/*.opt
 support/*.pdb
 support/*.plg
+support/*.rc
 support/.deps
 support/.libs
 support/Debug
@@ -348,6 +349,7 @@ support/unescape
 support/vc*.idb
 support/win32/*.aps
 support/win32/*.plg
+support/win32/*.rc
 support/win32/ApacheMonitor.ver
 support/win32/Debug
 support/win32/Release
