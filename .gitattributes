@@ -6,6 +6,7 @@ docs/conf/extra/httpd-info.conf -text
 docs/conf/extra/httpd-languages.conf -text
 docs/conf/extra/httpd-multilang-errordoc.conf -text
 docs/conf/extra/httpd-userdir.conf -text
+docs/conf/extra/httpd-vhosts.conf -text
 docs/docroot/apache_pb.gif -text svneol=unset#image/gif
 docs/docroot/apache_pb.png -text svneol=unset#image/png
 docs/docroot/apache_pb2.gif -text svneol=unset#image/gif
