@@ -1,255 +1,255 @@
 * text=auto !eol
 /apachenw.mcp.zip -text
 build/win32/apache.ico -text
-docs/docroot/apache_pb.gif -text
-docs/docroot/apache_pb.png -text
-docs/docroot/apache_pb2.gif -text
-docs/docroot/apache_pb2.png -text
-docs/docroot/apache_pb2_ani.gif -text
-docs/icons/a.gif -text
-docs/icons/a.png -text
-docs/icons/alert.black.gif -text
-docs/icons/alert.black.png -text
-docs/icons/alert.red.gif -text
-docs/icons/alert.red.png -text
-docs/icons/apache_pb.gif -text
-docs/icons/apache_pb.png -text
-docs/icons/apache_pb2.gif -text
-docs/icons/apache_pb2.png -text
-docs/icons/apache_pb2_ani.gif -text
-docs/icons/back.gif -text
-docs/icons/back.png -text
-docs/icons/ball.gray.gif -text
-docs/icons/ball.gray.png -text
-docs/icons/ball.red.gif -text
-docs/icons/ball.red.png -text
-docs/icons/binary.gif -text
-docs/icons/binary.png -text
-docs/icons/binhex.gif -text
-docs/icons/binhex.png -text
-docs/icons/blank.gif -text
-docs/icons/blank.png -text
-docs/icons/bomb.gif -text
-docs/icons/bomb.png -text
-docs/icons/box1.gif -text
-docs/icons/box1.png -text
-docs/icons/box2.gif -text
-docs/icons/box2.png -text
-docs/icons/broken.gif -text
-docs/icons/broken.png -text
-docs/icons/burst.gif -text
-docs/icons/burst.png -text
-docs/icons/c.gif -text
-docs/icons/c.png -text
-docs/icons/comp.blue.gif -text
-docs/icons/comp.blue.png -text
-docs/icons/comp.gray.gif -text
-docs/icons/comp.gray.png -text
-docs/icons/compressed.gif -text
-docs/icons/compressed.png -text
-docs/icons/continued.gif -text
-docs/icons/continued.png -text
-docs/icons/dir.gif -text
-docs/icons/dir.png -text
-docs/icons/diskimg.gif -text
-docs/icons/diskimg.png -text
-docs/icons/down.gif -text
-docs/icons/down.png -text
-docs/icons/dvi.gif -text
-docs/icons/dvi.png -text
-docs/icons/f.gif -text
-docs/icons/f.png -text
-docs/icons/folder.gif -text
-docs/icons/folder.open.gif -text
-docs/icons/folder.open.png -text
-docs/icons/folder.png -text
-docs/icons/folder.sec.gif -text
-docs/icons/folder.sec.png -text
-docs/icons/forward.gif -text
-docs/icons/forward.png -text
-docs/icons/generic.gif -text
-docs/icons/generic.png -text
-docs/icons/generic.red.gif -text
-docs/icons/generic.red.png -text
-docs/icons/generic.sec.gif -text
-docs/icons/generic.sec.png -text
-docs/icons/hand.right.gif -text
-docs/icons/hand.right.png -text
-docs/icons/hand.up.gif -text
-docs/icons/hand.up.png -text
-docs/icons/icon.sheet.gif -text
-docs/icons/icon.sheet.png -text
-docs/icons/image1.gif -text
-docs/icons/image1.png -text
-docs/icons/image2.gif -text
-docs/icons/image2.png -text
-docs/icons/image3.gif -text
-docs/icons/image3.png -text
-docs/icons/index.gif -text
-docs/icons/index.png -text
-docs/icons/layout.gif -text
-docs/icons/layout.png -text
-docs/icons/left.gif -text
-docs/icons/left.png -text
-docs/icons/link.gif -text
-docs/icons/link.png -text
-docs/icons/movie.gif -text
-docs/icons/movie.png -text
-docs/icons/p.gif -text
-docs/icons/p.png -text
-docs/icons/patch.gif -text
-docs/icons/patch.png -text
-docs/icons/pdf.gif -text
-docs/icons/pdf.png -text
-docs/icons/pie0.gif -text
-docs/icons/pie0.png -text
-docs/icons/pie1.gif -text
-docs/icons/pie1.png -text
-docs/icons/pie2.gif -text
-docs/icons/pie2.png -text
-docs/icons/pie3.gif -text
-docs/icons/pie3.png -text
-docs/icons/pie4.gif -text
-docs/icons/pie4.png -text
-docs/icons/pie5.gif -text
-docs/icons/pie5.png -text
-docs/icons/pie6.gif -text
-docs/icons/pie6.png -text
-docs/icons/pie7.gif -text
-docs/icons/pie7.png -text
-docs/icons/pie8.gif -text
-docs/icons/pie8.png -text
-docs/icons/portal.gif -text
-docs/icons/portal.png -text
-docs/icons/ps.gif -text
-docs/icons/ps.png -text
-docs/icons/quill.gif -text
-docs/icons/quill.png -text
-docs/icons/right.gif -text
-docs/icons/right.png -text
-docs/icons/screw1.gif -text
-docs/icons/screw1.png -text
-docs/icons/screw2.gif -text
-docs/icons/screw2.png -text
-docs/icons/script.gif -text
-docs/icons/script.png -text
-docs/icons/small/back.gif -text
-docs/icons/small/back.png -text
-docs/icons/small/binary.gif -text
-docs/icons/small/binary.png -text
-docs/icons/small/binhex.gif -text
-docs/icons/small/binhex.png -text
-docs/icons/small/blank.gif -text
-docs/icons/small/blank.png -text
-docs/icons/small/broken.gif -text
-docs/icons/small/broken.png -text
-docs/icons/small/burst.gif -text
-docs/icons/small/burst.png -text
-docs/icons/small/comp1.gif -text
-docs/icons/small/comp1.png -text
-docs/icons/small/comp2.gif -text
-docs/icons/small/comp2.png -text
-docs/icons/small/compressed.gif -text
-docs/icons/small/compressed.png -text
-docs/icons/small/continued.gif -text
-docs/icons/small/continued.png -text
-docs/icons/small/dir.gif -text
-docs/icons/small/dir.png -text
-docs/icons/small/dir2.gif -text
-docs/icons/small/dir2.png -text
-docs/icons/small/doc.gif -text
-docs/icons/small/doc.png -text
-docs/icons/small/forward.gif -text
-docs/icons/small/forward.png -text
-docs/icons/small/generic.gif -text
-docs/icons/small/generic.png -text
-docs/icons/small/generic2.gif -text
-docs/icons/small/generic2.png -text
-docs/icons/small/generic3.gif -text
-docs/icons/small/generic3.png -text
-docs/icons/small/image.gif -text
-docs/icons/small/image.png -text
-docs/icons/small/image2.gif -text
-docs/icons/small/image2.png -text
-docs/icons/small/index.gif -text
-docs/icons/small/index.png -text
-docs/icons/small/key.gif -text
-docs/icons/small/key.png -text
-docs/icons/small/movie.gif -text
-docs/icons/small/movie.png -text
-docs/icons/small/patch.gif -text
-docs/icons/small/patch.png -text
-docs/icons/small/ps.gif -text
-docs/icons/small/ps.png -text
-docs/icons/small/rainbow.gif -text
-docs/icons/small/rainbow.png -text
-docs/icons/small/sound.gif -text
-docs/icons/small/sound.png -text
-docs/icons/small/sound2.gif -text
-docs/icons/small/sound2.png -text
-docs/icons/small/tar.gif -text
-docs/icons/small/tar.png -text
-docs/icons/small/text.gif -text
-docs/icons/small/text.png -text
-docs/icons/small/transfer.gif -text
-docs/icons/small/transfer.png -text
-docs/icons/small/unknown.gif -text
-docs/icons/small/unknown.png -text
-docs/icons/small/uu.gif -text
-docs/icons/small/uu.png -text
-docs/icons/sound1.gif -text
-docs/icons/sound1.png -text
-docs/icons/sound2.gif -text
-docs/icons/sound2.png -text
-docs/icons/sphere1.gif -text
-docs/icons/sphere1.png -text
-docs/icons/sphere2.gif -text
-docs/icons/sphere2.png -text
-docs/icons/tar.gif -text
-docs/icons/tar.png -text
-docs/icons/tex.gif -text
-docs/icons/tex.png -text
-docs/icons/text.gif -text
-docs/icons/text.png -text
-docs/icons/transfer.gif -text
-docs/icons/transfer.png -text
-docs/icons/unknown.gif -text
-docs/icons/unknown.png -text
-docs/icons/up.gif -text
-docs/icons/up.png -text
-docs/icons/uu.gif -text
-docs/icons/uu.png -text
-docs/icons/uuencoded.gif -text
-docs/icons/uuencoded.png -text
-docs/icons/world1.gif -text
-docs/icons/world1.png -text
-docs/icons/world2.gif -text
-docs/icons/world2.png -text
-docs/manual/images/apache_header.gif -text
-docs/manual/images/custom_errordocs.png -text
-docs/manual/images/down.gif -text
+docs/docroot/apache_pb.gif -text svneol=unset#image/gif
+docs/docroot/apache_pb.png -text svneol=unset#image/png
+docs/docroot/apache_pb2.gif -text svneol=unset#image/gif
+docs/docroot/apache_pb2.png -text svneol=unset#image/png
+docs/docroot/apache_pb2_ani.gif -text svneol=unset#image/gif
+docs/icons/a.gif -text svneol=unset#image/gif
+docs/icons/a.png -text svneol=unset#image/png
+docs/icons/alert.black.gif -text svneol=unset#image/gif
+docs/icons/alert.black.png -text svneol=unset#image/png
+docs/icons/alert.red.gif -text svneol=unset#image/gif
+docs/icons/alert.red.png -text svneol=unset#image/png
+docs/icons/apache_pb.gif -text svneol=unset#image/gif
+docs/icons/apache_pb.png -text svneol=unset#image/png
+docs/icons/apache_pb2.gif -text svneol=unset#image/gif
+docs/icons/apache_pb2.png -text svneol=unset#image/png
+docs/icons/apache_pb2_ani.gif -text svneol=unset#image/gif
+docs/icons/back.gif -text svneol=unset#image/gif
+docs/icons/back.png -text svneol=unset#image/png
+docs/icons/ball.gray.gif -text svneol=unset#image/gif
+docs/icons/ball.gray.png -text svneol=unset#image/png
+docs/icons/ball.red.gif -text svneol=unset#image/gif
+docs/icons/ball.red.png -text svneol=unset#image/png
+docs/icons/binary.gif -text svneol=unset#image/gif
+docs/icons/binary.png -text svneol=unset#image/png
+docs/icons/binhex.gif -text svneol=unset#image/gif
+docs/icons/binhex.png -text svneol=unset#image/png
+docs/icons/blank.gif -text svneol=unset#image/gif
+docs/icons/blank.png -text svneol=unset#image/png
+docs/icons/bomb.gif -text svneol=unset#image/gif
+docs/icons/bomb.png -text svneol=unset#image/png
+docs/icons/box1.gif -text svneol=unset#image/gif
+docs/icons/box1.png -text svneol=unset#image/png
+docs/icons/box2.gif -text svneol=unset#image/gif
+docs/icons/box2.png -text svneol=unset#image/png
+docs/icons/broken.gif -text svneol=unset#image/gif
+docs/icons/broken.png -text svneol=unset#image/png
+docs/icons/burst.gif -text svneol=unset#image/gif
+docs/icons/burst.png -text svneol=unset#image/png
+docs/icons/c.gif -text svneol=unset#image/gif
+docs/icons/c.png -text svneol=unset#image/png
+docs/icons/comp.blue.gif -text svneol=unset#image/gif
+docs/icons/comp.blue.png -text svneol=unset#image/png
+docs/icons/comp.gray.gif -text svneol=unset#image/gif
+docs/icons/comp.gray.png -text svneol=unset#image/png
+docs/icons/compressed.gif -text svneol=unset#image/gif
+docs/icons/compressed.png -text svneol=unset#image/png
+docs/icons/continued.gif -text svneol=unset#image/gif
+docs/icons/continued.png -text svneol=unset#image/png
+docs/icons/dir.gif -text svneol=unset#image/gif
+docs/icons/dir.png -text svneol=unset#image/png
+docs/icons/diskimg.gif -text svneol=unset#image/gif
+docs/icons/diskimg.png -text svneol=unset#image/png
+docs/icons/down.gif -text svneol=unset#image/gif
+docs/icons/down.png -text svneol=unset#image/png
+docs/icons/dvi.gif -text svneol=unset#image/gif
+docs/icons/dvi.png -text svneol=unset#image/png
+docs/icons/f.gif -text svneol=unset#image/gif
+docs/icons/f.png -text svneol=unset#image/png
+docs/icons/folder.gif -text svneol=unset#image/gif
+docs/icons/folder.open.gif -text svneol=unset#image/gif
+docs/icons/folder.open.png -text svneol=unset#image/png
+docs/icons/folder.png -text svneol=unset#image/png
+docs/icons/folder.sec.gif -text svneol=unset#image/gif
+docs/icons/folder.sec.png -text svneol=unset#image/png
+docs/icons/forward.gif -text svneol=unset#image/gif
+docs/icons/forward.png -text svneol=unset#image/png
+docs/icons/generic.gif -text svneol=unset#image/gif
+docs/icons/generic.png -text svneol=unset#image/png
+docs/icons/generic.red.gif -text svneol=unset#image/gif
+docs/icons/generic.red.png -text svneol=unset#image/png
+docs/icons/generic.sec.gif -text svneol=unset#image/gif
+docs/icons/generic.sec.png -text svneol=unset#image/png
+docs/icons/hand.right.gif -text svneol=unset#image/gif
+docs/icons/hand.right.png -text svneol=unset#image/png
+docs/icons/hand.up.gif -text svneol=unset#image/gif
+docs/icons/hand.up.png -text svneol=unset#image/png
+docs/icons/icon.sheet.gif -text svneol=unset#image/gif
+docs/icons/icon.sheet.png -text svneol=unset#image/png
+docs/icons/image1.gif -text svneol=unset#image/gif
+docs/icons/image1.png -text svneol=unset#image/png
+docs/icons/image2.gif -text svneol=unset#image/gif
+docs/icons/image2.png -text svneol=unset#image/png
+docs/icons/image3.gif -text svneol=unset#image/gif
+docs/icons/image3.png -text svneol=unset#image/png
+docs/icons/index.gif -text svneol=unset#image/gif
+docs/icons/index.png -text svneol=unset#image/png
+docs/icons/layout.gif -text svneol=unset#image/gif
+docs/icons/layout.png -text svneol=unset#image/png
+docs/icons/left.gif -text svneol=unset#image/gif
+docs/icons/left.png -text svneol=unset#image/png
+docs/icons/link.gif -text svneol=unset#image/gif
+docs/icons/link.png -text svneol=unset#image/png
+docs/icons/movie.gif -text svneol=unset#image/gif
+docs/icons/movie.png -text svneol=unset#image/png
+docs/icons/p.gif -text svneol=unset#image/gif
+docs/icons/p.png -text svneol=unset#image/png
+docs/icons/patch.gif -text svneol=unset#image/gif
+docs/icons/patch.png -text svneol=unset#image/png
+docs/icons/pdf.gif -text svneol=unset#image/gif
+docs/icons/pdf.png -text svneol=unset#image/png
+docs/icons/pie0.gif -text svneol=unset#image/gif
+docs/icons/pie0.png -text svneol=unset#image/png
+docs/icons/pie1.gif -text svneol=unset#image/gif
+docs/icons/pie1.png -text svneol=unset#image/png
+docs/icons/pie2.gif -text svneol=unset#image/gif
+docs/icons/pie2.png -text svneol=unset#image/png
+docs/icons/pie3.gif -text svneol=unset#image/gif
+docs/icons/pie3.png -text svneol=unset#image/png
+docs/icons/pie4.gif -text svneol=unset#image/gif
+docs/icons/pie4.png -text svneol=unset#image/png
+docs/icons/pie5.gif -text svneol=unset#image/gif
+docs/icons/pie5.png -text svneol=unset#image/png
+docs/icons/pie6.gif -text svneol=unset#image/gif
+docs/icons/pie6.png -text svneol=unset#image/png
+docs/icons/pie7.gif -text svneol=unset#image/gif
+docs/icons/pie7.png -text svneol=unset#image/png
+docs/icons/pie8.gif -text svneol=unset#image/gif
+docs/icons/pie8.png -text svneol=unset#image/png
+docs/icons/portal.gif -text svneol=unset#image/gif
+docs/icons/portal.png -text svneol=unset#image/png
+docs/icons/ps.gif -text svneol=unset#image/gif
+docs/icons/ps.png -text svneol=unset#image/png
+docs/icons/quill.gif -text svneol=unset#image/gif
+docs/icons/quill.png -text svneol=unset#image/png
+docs/icons/right.gif -text svneol=unset#image/gif
+docs/icons/right.png -text svneol=unset#image/png
+docs/icons/screw1.gif -text svneol=unset#image/gif
+docs/icons/screw1.png -text svneol=unset#image/png
+docs/icons/screw2.gif -text svneol=unset#image/gif
+docs/icons/screw2.png -text svneol=unset#image/png
+docs/icons/script.gif -text svneol=unset#image/gif
+docs/icons/script.png -text svneol=unset#image/png
+docs/icons/small/back.gif -text svneol=unset#image/gif
+docs/icons/small/back.png -text svneol=unset#image/png
+docs/icons/small/binary.gif -text svneol=unset#image/gif
+docs/icons/small/binary.png -text svneol=unset#image/png
+docs/icons/small/binhex.gif -text svneol=unset#image/gif
+docs/icons/small/binhex.png -text svneol=unset#image/png
+docs/icons/small/blank.gif -text svneol=unset#image/gif
+docs/icons/small/blank.png -text svneol=unset#image/png
+docs/icons/small/broken.gif -text svneol=unset#image/gif
+docs/icons/small/broken.png -text svneol=unset#image/png
+docs/icons/small/burst.gif -text svneol=unset#image/gif
+docs/icons/small/burst.png -text svneol=unset#image/png
+docs/icons/small/comp1.gif -text svneol=unset#image/gif
+docs/icons/small/comp1.png -text svneol=unset#image/png
+docs/icons/small/comp2.gif -text svneol=unset#image/gif
+docs/icons/small/comp2.png -text svneol=unset#image/png
+docs/icons/small/compressed.gif -text svneol=unset#image/gif
+docs/icons/small/compressed.png -text svneol=unset#image/png
+docs/icons/small/continued.gif -text svneol=unset#image/gif
+docs/icons/small/continued.png -text svneol=unset#image/png
+docs/icons/small/dir.gif -text svneol=unset#image/gif
+docs/icons/small/dir.png -text svneol=unset#image/png
+docs/icons/small/dir2.gif -text svneol=unset#image/gif
+docs/icons/small/dir2.png -text svneol=unset#image/png
+docs/icons/small/doc.gif -text svneol=unset#image/gif
+docs/icons/small/doc.png -text svneol=unset#image/png
+docs/icons/small/forward.gif -text svneol=unset#image/gif
+docs/icons/small/forward.png -text svneol=unset#image/png
+docs/icons/small/generic.gif -text svneol=unset#image/gif
+docs/icons/small/generic.png -text svneol=unset#image/png
+docs/icons/small/generic2.gif -text svneol=unset#image/gif
+docs/icons/small/generic2.png -text svneol=unset#image/png
+docs/icons/small/generic3.gif -text svneol=unset#image/gif
+docs/icons/small/generic3.png -text svneol=unset#image/png
+docs/icons/small/image.gif -text svneol=unset#image/gif
+docs/icons/small/image.png -text svneol=unset#image/png
+docs/icons/small/image2.gif -text svneol=unset#image/gif
+docs/icons/small/image2.png -text svneol=unset#image/png
+docs/icons/small/index.gif -text svneol=unset#image/gif
+docs/icons/small/index.png -text svneol=unset#image/png
+docs/icons/small/key.gif -text svneol=unset#image/gif
+docs/icons/small/key.png -text svneol=unset#image/png
+docs/icons/small/movie.gif -text svneol=unset#image/gif
+docs/icons/small/movie.png -text svneol=unset#image/png
+docs/icons/small/patch.gif -text svneol=unset#image/gif
+docs/icons/small/patch.png -text svneol=unset#image/png
+docs/icons/small/ps.gif -text svneol=unset#image/gif
+docs/icons/small/ps.png -text svneol=unset#image/png
+docs/icons/small/rainbow.gif -text svneol=unset#image/gif
+docs/icons/small/rainbow.png -text svneol=unset#image/png
+docs/icons/small/sound.gif -text svneol=unset#image/gif
+docs/icons/small/sound.png -text svneol=unset#image/png
+docs/icons/small/sound2.gif -text svneol=unset#image/gif
+docs/icons/small/sound2.png -text svneol=unset#image/png
+docs/icons/small/tar.gif -text svneol=unset#image/gif
+docs/icons/small/tar.png -text svneol=unset#image/png
+docs/icons/small/text.gif -text svneol=unset#image/gif
+docs/icons/small/text.png -text svneol=unset#image/png
+docs/icons/small/transfer.gif -text svneol=unset#image/gif
+docs/icons/small/transfer.png -text svneol=unset#image/png
+docs/icons/small/unknown.gif -text svneol=unset#image/gif
+docs/icons/small/unknown.png -text svneol=unset#image/png
+docs/icons/small/uu.gif -text svneol=unset#image/gif
+docs/icons/small/uu.png -text svneol=unset#image/png
+docs/icons/sound1.gif -text svneol=unset#image/gif
+docs/icons/sound1.png -text svneol=unset#image/png
+docs/icons/sound2.gif -text svneol=unset#image/gif
+docs/icons/sound2.png -text svneol=unset#image/png
+docs/icons/sphere1.gif -text svneol=unset#image/gif
+docs/icons/sphere1.png -text svneol=unset#image/png
+docs/icons/sphere2.gif -text svneol=unset#image/gif
+docs/icons/sphere2.png -text svneol=unset#image/png
+docs/icons/tar.gif -text svneol=unset#image/gif
+docs/icons/tar.png -text svneol=unset#image/png
+docs/icons/tex.gif -text svneol=unset#image/gif
+docs/icons/tex.png -text svneol=unset#image/png
+docs/icons/text.gif -text svneol=unset#image/gif
+docs/icons/text.png -text svneol=unset#image/png
+docs/icons/transfer.gif -text svneol=unset#image/gif
+docs/icons/transfer.png -text svneol=unset#image/png
+docs/icons/unknown.gif -text svneol=unset#image/gif
+docs/icons/unknown.png -text svneol=unset#image/png
+docs/icons/up.gif -text svneol=unset#image/gif
+docs/icons/up.png -text svneol=unset#image/png
+docs/icons/uu.gif -text svneol=unset#image/gif
+docs/icons/uu.png -text svneol=unset#image/png
+docs/icons/uuencoded.gif -text svneol=unset#image/gif
+docs/icons/uuencoded.png -text svneol=unset#image/png
+docs/icons/world1.gif -text svneol=unset#image/gif
+docs/icons/world1.png -text svneol=unset#image/png
+docs/icons/world2.gif -text svneol=unset#image/gif
+docs/icons/world2.png -text svneol=unset#image/png
+docs/manual/images/apache_header.gif -text svneol=unset#image/gif
+docs/manual/images/custom_errordocs.png -text svneol=unset#image/png
+docs/manual/images/down.gif -text svneol=unset#image/gif
 docs/manual/images/favicon.ico -text
-docs/manual/images/feather.gif -text
-docs/manual/images/feather.png -text
-docs/manual/images/home.gif -text
-docs/manual/images/index.gif -text
-docs/manual/images/left.gif -text
-docs/manual/images/mod_filter_new.gif -text
-docs/manual/images/mod_filter_old.gif -text
-docs/manual/images/mod_rewrite_fig1.gif -text
-docs/manual/images/mod_rewrite_fig1.png -text
-docs/manual/images/mod_rewrite_fig2.gif -text
-docs/manual/images/mod_rewrite_fig2.png -text
-docs/manual/images/pixel.gif -text
-docs/manual/images/right.gif -text
-docs/manual/images/ssl_intro_fig1.gif -text
-docs/manual/images/ssl_intro_fig1.png -text
-docs/manual/images/ssl_intro_fig2.gif -text
-docs/manual/images/ssl_intro_fig2.png -text
-docs/manual/images/ssl_intro_fig3.gif -text
-docs/manual/images/ssl_intro_fig3.png -text
-docs/manual/images/sub.gif -text
-docs/manual/images/up.gif -text
+docs/manual/images/feather.gif -text svneol=unset#image/gif
+docs/manual/images/feather.png -text svneol=unset#image/png
+docs/manual/images/home.gif -text svneol=unset#image/gif
+docs/manual/images/index.gif -text svneol=unset#image/gif
+docs/manual/images/left.gif -text svneol=unset#image/gif
+docs/manual/images/mod_filter_new.gif -text svneol=unset#image/gif
+docs/manual/images/mod_filter_old.gif -text svneol=unset#image/gif
+docs/manual/images/mod_rewrite_fig1.gif -text svneol=unset#image/gif
+docs/manual/images/mod_rewrite_fig1.png -text svneol=unset#image/png
+docs/manual/images/mod_rewrite_fig2.gif -text svneol=unset#image/gif
+docs/manual/images/mod_rewrite_fig2.png -text svneol=unset#image/png
+docs/manual/images/pixel.gif -text svneol=unset#image/gif
+docs/manual/images/right.gif -text svneol=unset#image/gif
+docs/manual/images/ssl_intro_fig1.gif -text svneol=unset#image/gif
+docs/manual/images/ssl_intro_fig1.png -text svneol=unset#image/png
+docs/manual/images/ssl_intro_fig2.gif -text svneol=unset#image/gif
+docs/manual/images/ssl_intro_fig2.png -text svneol=unset#image/png
+docs/manual/images/ssl_intro_fig3.gif -text svneol=unset#image/gif
+docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
+docs/manual/images/sub.gif -text svneol=unset#image/gif
+docs/manual/images/up.gif -text svneol=unset#image/gif
 os/netware/apache.xdc -text
 server/mpm/experimental/event/Makefile.in -text
 server/mpm/experimental/event/config5.m4 -text
