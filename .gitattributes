@@ -109,11 +109,13 @@ docs/icons/uu.gif -text
 docs/icons/uuencoded.gif -text
 docs/icons/world1.gif -text
 docs/icons/world2.gif -text
+docs/manual/images/apache_header.gif -text
 docs/manual/images/custom_errordocs.gif -text
 docs/manual/images/home.gif -text
 docs/manual/images/index.gif -text
 docs/manual/images/mod_rewrite_fig1.gif -text
 docs/manual/images/mod_rewrite_fig2.gif -text
+docs/manual/images/pixel.gif -text
 docs/manual/images/sub.gif -text
 os/win32/apache.ico -text svneol=native#unset
 srclib/pcre/ltmain.sh -text svneol=native#unset
