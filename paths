@@ -1,34 +1,6 @@
-D
-dir
-/httpd/httpd/tags/2.0.10/server/mpm/experimental
-
-
-
-
 A
 dir
-/httpd/httpd/tags/2.0.10
-/httpd/httpd/trunk
-88087
-
-
-R
-dir
-/httpd/httpd/tags/2.0.10/srclib/pcre
-/httpd/httpd/branches/avendor/srclib/pcre
-88087
-
-
-R
-dir
-/httpd/httpd/tags/2.0.10/srclib/pcre/testdata
-/httpd/httpd/trunk/srclib/pcre/testdata
-88087
-
-
-D
-dir
-/httpd/httpd/tags/2.0.10/modules/arch
+/httpd/httpd/trunk/modules/tls
 
 
 
