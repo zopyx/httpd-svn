@@ -159,6 +159,8 @@ srclib/expat-lite/XMLParseD
 srclib/expat-lite/XMLParseR
 srclib/expat-lite/XMLTokD
 srclib/expat-lite/XMLTokR
+srclib/expat-lite/expatlibD
+srclib/expat-lite/expatlibR
 srclib/expat-lite/xmlparse.mak
 srclib/expat-lite/xmltok.mak
 srclib/pcre/*.la
