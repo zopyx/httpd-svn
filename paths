@@ -1,85 +1,43 @@
 D
 dir
-/httpd/httpd/branches/dgaudet/server
+/httpd/httpd/branches/unlabeled-1.1.1/docs
 
 
 
 
 D
 dir
-/httpd/httpd/branches/dgaudet/build
+/httpd/httpd/branches/unlabeled-1.1.1/modules
+
+
+
+
+D
+dir
+/httpd/httpd/branches/unlabeled-1.1.1/include
+
+
+
+
+D
+dir
+/httpd/httpd/branches/unlabeled-1.1.1/srclib
+
+
+
+
+D
+dir
+/httpd/httpd/branches/unlabeled-1.1.1/build
 
 
 
 
 A
 dir
-/httpd/httpd/branches/dgaudet
+/httpd/httpd/branches/unlabeled-1.1.1
 /httpd/httpd/trunk
 83343
-
-
-D
-dir
-/httpd/httpd/branches/dgaudet/modules/metadata
-
-
-
-
-D
-dir
-/httpd/httpd/branches/dgaudet/modules/generators
-
-
-
-
-D
-dir
-/httpd/httpd/branches/dgaudet/modules/filters
-
-
-
-
-D
-dir
-/httpd/httpd/branches/dgaudet/docs
-
-
-
-
-D
-dir
-/httpd/httpd/branches/dgaudet/modules/proxy
-
-
-
-
-D
-dir
-/httpd/httpd/branches/dgaudet/include
-
-
-
-
-D
-dir
-/httpd/httpd/branches/dgaudet/modules/mappers
-
-
-
-
-D
-dir
-/httpd/httpd/branches/dgaudet/modules/http
-
-
-
-
-D
-dir
-/httpd/httpd/branches/dgaudet/modules/loggers
-
-
 
 
 
