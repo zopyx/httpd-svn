@@ -68,17 +68,11 @@
                 /directivesynopsis[not(@location)]" />
 
 
-  <xsl:variable name="metafile" select="document(/*/@metafile)/metafile" /> 
+  <xsl:call-template name="section-title"/>
 
-  <xsl:text>\section{</xsl:text><xsl:apply-templates select="title"/>
-  <xsl:text>}</xsl:text>
-  <xsl:text>\label{</xsl:text>
-  <xsl:value-of select="$metafile/path"/>
-  <xsl:value-of select="$metafile/basename"/>
-  <xsl:text>}
-</xsl:text>
+  <xsl:apply-templates select="summary" />
 
-   <xsl:apply-templates select="summary" />
+  <xsl:call-template name="seealso"/>
 
   <xsl:text>\begin{itemize}
 </xsl:text>
