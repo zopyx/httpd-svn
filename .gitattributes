@@ -225,7 +225,6 @@ docs/icons/world1.gif -text svneol=unset#image/gif
 docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
-docs/man/htdbm.1 -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/custom_errordocs.png -text svneol=unset#image/png
 docs/manual/images/down.gif -text svneol=unset#image/gif
