@@ -1,6 +1,14 @@
+/.deps
+/aclocal.m4
+/buildmk.stamp
+/configure
+/generated_lists
 include/ap_config_auto.h*
 include/ap_config_path.h
 include/stamp-h*
+/install-sh
+/missing
+/mkinstalldirs
 modules/.deps
 modules/Makefile
 modules/aaa/*.def
