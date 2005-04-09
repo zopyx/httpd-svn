@@ -1,6 +1,16 @@
 * text=auto !eol
 /apachenw.mcp.zip -text
 build/win32/apache.ico -text
+docs/conf/extra/httpd-autoindex.conf.in -text
+docs/conf/extra/httpd-dav.conf.in -text
+docs/conf/extra/httpd-default.conf.in -text
+docs/conf/extra/httpd-info.conf.in -text
+docs/conf/extra/httpd-languages.conf.in -text
+docs/conf/extra/httpd-manual.conf.in -text
+docs/conf/extra/httpd-mpm.conf.in -text
+docs/conf/extra/httpd-multilang-errordoc.conf.in -text
+docs/conf/extra/httpd-userdir.conf.in -text
+docs/conf/extra/httpd-vhosts.conf.in -text
 docs/docroot/apache_pb.gif -text svneol=unset#image/gif
 docs/docroot/apache_pb.png -text svneol=unset#image/png
 docs/docroot/apache_pb2.gif -text svneol=unset#image/gif
