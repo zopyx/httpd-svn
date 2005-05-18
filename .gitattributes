@@ -254,8 +254,6 @@ docs/manual/mod/mod_dbd.html -text
 docs/manual/mod/mod_dbd.html.en -text
 docs/manual/mod/mod_dbd.xml -text
 docs/manual/mod/mod_dbd.xml.meta -text
-modules/experimental/mod_dbd.c -text
-modules/experimental/mod_dbd.h -text
 modules/mappers/mod_imagemap.dsp eol=crlf
 os/netware/apache.xdc -text
 srclib/pcre/testdata/testinput1 -text
