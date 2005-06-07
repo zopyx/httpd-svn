@@ -254,6 +254,7 @@ modules/aaa/NWGNUauthnalias -text
 modules/aaa/mod_authn_alias.c -text
 modules/mappers/mod_imagemap.dsp eol=crlf
 os/netware/apache.xdc -text
+srclib/apr-util/libaprutil.rc eol=crlf
 srclib/apr/images/ScanDocBig.jpg -text svneol=unset#image/jpeg
 srclib/apr/images/ScanDocSmall.jpg -text svneol=unset#image/jpeg
 srclib/apr/images/ball1.gif -text svneol=unset#image/gif
