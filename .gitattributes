@@ -254,6 +254,24 @@ modules/aaa/NWGNUauthnalias -text
 modules/aaa/mod_authn_alias.c -text
 modules/mappers/mod_imagemap.dsp eol=crlf
 os/netware/apache.xdc -text
+srclib/apr/images/ScanDocBig.jpg -text svneol=unset#image/jpeg
+srclib/apr/images/ScanDocSmall.jpg -text svneol=unset#image/jpeg
+srclib/apr/images/ball1.gif -text svneol=unset#image/gif
+srclib/apr/images/ball1.png -text svneol=unset#image/png
+srclib/apr/images/ball2.gif -text svneol=unset#image/gif
+srclib/apr/images/ball2.png -text svneol=unset#image/png
+srclib/apr/images/bug.gif -text svneol=unset#image/gif
+srclib/apr/images/bug.png -text svneol=unset#image/png
+srclib/apr/images/caution.gif -text svneol=unset#image/gif
+srclib/apr/images/caution.png -text svneol=unset#image/png
+srclib/apr/images/master.gif -text svneol=unset#image/gif
+srclib/apr/images/master.png -text svneol=unset#image/png
+srclib/apr/images/tip.gif -text svneol=unset#image/gif
+srclib/apr/images/tip.png -text svneol=unset#image/png
+srclib/apr/images/warning.gif -text svneol=unset#image/gif
+srclib/apr/images/warning.png -text svneol=unset#image/png
+srclib/apr/libaprnw.mcp.zip -text
+srclib/apr/misc/netware/apr.xdc -text
 srclib/pcre/testdata/testinput1 -text
 srclib/pcre/testdata/testinput2 -text
 srclib/pcre/testdata/testinput3 -text
