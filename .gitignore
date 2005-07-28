@@ -646,6 +646,7 @@ support/htdbm
 support/htdigest
 support/htpasswd
 support/httpd_monitor
+support/httxt2dbm
 support/inc2shtml
 support/log_server_status
 support/logresolve
