@@ -511,6 +511,10 @@ server/test_char.h
 /shlibtool
 srclib/.deps
 srclib/Makefile
+srclib/apr
+srclib/apr-iconv
+srclib/apr-util
+srclib/openssl
 srclib/pcre/*.dep
 srclib/pcre/*.la
 srclib/pcre/*.lo
@@ -542,6 +546,7 @@ srclib/pcre/pcre.h
 srclib/pcre/pcretest
 srclib/pcre/pgrep
 srclib/pth
+srclib/zlib
 support/*.aps
 support/*.dep
 support/*.lo
