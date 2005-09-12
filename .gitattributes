@@ -255,6 +255,8 @@ docs/manual/images/up.gif -text svneol=unset#image/gif
 modules/mappers/mod_imagemap.dsp eol=crlf
 os/netware/apache.xdc -text
 server/mpm/experimental/event/event_filters.c -text
+server/mpm/experimental/leader/io_multiplexer.c -text
+server/mpm/experimental/leader/io_multiplexer.h -text
 srclib/pcre/testdata/testinput1 -text
 srclib/pcre/testdata/testinput2 -text
 srclib/pcre/testdata/testinput3 -text
