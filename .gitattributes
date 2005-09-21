@@ -252,6 +252,8 @@ docs/manual/images/ssl_intro_fig3.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
 docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
+modules/database/Makefile.in -text
+modules/database/config.m4 -text
 modules/mappers/mod_imagemap.dsp eol=crlf
 os/netware/apache.xdc -text
 srclib/pcre/testdata/testinput1 -text
