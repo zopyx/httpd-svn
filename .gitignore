@@ -44,6 +44,7 @@ build/win32/libhttpd.rc
 /config.nice
 /config.status
 /configure
+docs/build
 docs/conf/httpd-std.conf
 docs/conf/ssl-std.conf
 docs/manual/*.aux
