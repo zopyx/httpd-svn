@@ -256,6 +256,7 @@ docs/manual/mod/mod_authn_dbd.html -text
 docs/manual/mod/mod_authn_dbd.html.en -text
 docs/manual/mod/mod_authn_dbd.xml -text
 docs/manual/mod/mod_authn_dbd.xml.meta -text
+modules/aaa/NWGNUauthndbd -text
 modules/aaa/mod_authn_dbd.c -text
 modules/mappers/mod_imagemap.dsp eol=crlf
 os/netware/apache.xdc -text
