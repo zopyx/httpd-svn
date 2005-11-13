@@ -252,9 +252,6 @@ docs/manual/images/ssl_intro_fig3.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
 docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
-docs/manual/new_features_2_4.html -text
-docs/manual/new_features_2_4.html.en -text
-docs/manual/new_features_2_4.xml.meta -text
 modules/mappers/mod_imagemap.dsp eol=crlf
 os/netware/apache.xdc -text
 srclib/pcre/testdata/testinput1 -text
