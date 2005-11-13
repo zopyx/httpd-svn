@@ -233,10 +233,12 @@ docs/manual/images/down.gif -text svneol=unset#image/gif
 docs/manual/images/favicon.ico -text
 docs/manual/images/feather.gif -text svneol=unset#image/gif
 docs/manual/images/feather.png -text svneol=unset#image/png
+docs/manual/images/filter_arch.png -text
 docs/manual/images/home.gif -text svneol=unset#image/gif
 docs/manual/images/index.gif -text svneol=unset#image/gif
 docs/manual/images/left.gif -text svneol=unset#image/gif
 docs/manual/images/mod_filter_new.gif -text svneol=unset#image/gif
+docs/manual/images/mod_filter_new.png -text
 docs/manual/images/mod_filter_old.gif -text svneol=unset#image/gif
 docs/manual/images/mod_rewrite_fig1.gif -text svneol=unset#image/gif
 docs/manual/images/mod_rewrite_fig1.png -text svneol=unset#image/png
