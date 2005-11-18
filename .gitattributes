@@ -254,10 +254,6 @@ docs/manual/images/ssl_intro_fig3.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
 docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
-docs/manual/mod/mod_authz_dbd.html -text
-docs/manual/mod/mod_authz_dbd.html.en -text
-docs/manual/mod/mod_authz_dbd.xml -text
-docs/manual/mod/mod_authz_dbd.xml.meta -text
 modules/aaa/mod_authz_dbd.c -text
 modules/aaa/mod_authz_dbd.h -text
 modules/mappers/mod_imagemap.dsp eol=crlf
