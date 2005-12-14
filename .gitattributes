@@ -3,9 +3,9 @@
 build/win32/apache.ico -text
 docs/docroot/apache_pb.gif -text svneol=unset#image/gif
 docs/docroot/apache_pb.png -text svneol=unset#image/png
-docs/docroot/apache_pb22.gif -text
-docs/docroot/apache_pb22.png -text
-docs/docroot/apache_pb22_ani.gif -text
+docs/docroot/apache_pb22.gif -text svneol=unset#image/gif
+docs/docroot/apache_pb22.png -text svneol=unset#image/png
+docs/docroot/apache_pb22_ani.gif -text svneol=unset#image/gif
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
 docs/icons/alert.black.gif -text svneol=unset#image/gif
@@ -225,10 +225,6 @@ docs/icons/world1.gif -text svneol=unset#image/gif
 docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
-docs/manual/howto/access.html -text
-docs/manual/howto/access.html.en -text
-docs/manual/howto/access.xml -text
-docs/manual/howto/access.xml.meta -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.png -text svneol=unset#image/png
@@ -237,12 +233,12 @@ docs/manual/images/down.gif -text svneol=unset#image/gif
 docs/manual/images/favicon.ico -text
 docs/manual/images/feather.gif -text svneol=unset#image/gif
 docs/manual/images/feather.png -text svneol=unset#image/png
-docs/manual/images/filter_arch.png -text
+docs/manual/images/filter_arch.png -text svneol=unset#image/png
 docs/manual/images/home.gif -text svneol=unset#image/gif
 docs/manual/images/index.gif -text svneol=unset#image/gif
 docs/manual/images/left.gif -text svneol=unset#image/gif
 docs/manual/images/mod_filter_new.gif -text svneol=unset#image/gif
-docs/manual/images/mod_filter_new.png -text
+docs/manual/images/mod_filter_new.png -text svneol=unset#image/png
 docs/manual/images/mod_filter_old.gif -text svneol=unset#image/gif
 docs/manual/images/mod_rewrite_fig1.gif -text svneol=unset#image/gif
 docs/manual/images/mod_rewrite_fig1.png -text svneol=unset#image/png
