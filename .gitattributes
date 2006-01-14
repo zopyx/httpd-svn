@@ -260,6 +260,7 @@ docs/manual/mod/mod_authz_core.xml -text
 docs/manual/mod/mod_authz_core.xml.meta -text
 modules/aaa/NWGNUauthncore -text
 modules/aaa/NWGNUauthzcore -text
+modules/aaa/mod_access_compat.c -text
 modules/aaa/mod_authn_core.c -text
 modules/aaa/mod_authz_core.c -text
 os/netware/apache.xdc -text
