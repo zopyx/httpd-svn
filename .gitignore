@@ -7,6 +7,7 @@
 /*.sto
 /*.stt
 /*.vcproj
+/*.vcproj.*
 /*.x
 /.deps
 /.libs
@@ -37,6 +38,7 @@ build/pkg/pkginfo
 build/rules.mk
 build/win32/Apache.aps
 build/win32/Apache.rc
+build/win32/httpd.rc
 build/win32/libhttpd.aps
 build/win32/libhttpd.rc
 /buildmk.stamp
@@ -117,6 +119,7 @@ modules/aaa/*.stc
 modules/aaa/*.sto
 modules/aaa/*.stt
 modules/aaa/*.vcproj
+modules/aaa/*.vcproj.*
 modules/aaa/*.x
 modules/aaa/.deps
 modules/aaa/.libs
@@ -138,6 +141,7 @@ modules/arch/win32/*.stc
 modules/arch/win32/*.sto
 modules/arch/win32/*.stt
 modules/arch/win32/*.vcproj
+modules/arch/win32/*.vcproj.*
 modules/arch/win32/.deps
 modules/arch/win32/.libs
 modules/arch/win32/BuildLog.htm
@@ -158,6 +162,7 @@ modules/cache/*.stc
 modules/cache/*.sto
 modules/cache/*.stt
 modules/cache/*.vcproj
+modules/cache/*.vcproj.*
 modules/cache/*.x
 modules/cache/.deps
 modules/cache/.libs
@@ -179,6 +184,7 @@ modules/database/*.stc
 modules/database/*.sto
 modules/database/*.stt
 modules/database/*.vcproj
+modules/database/*.vcproj.*
 modules/database/*.x
 modules/database/.deps
 modules/database/.libs
@@ -200,6 +206,7 @@ modules/dav/fs/*.stc
 modules/dav/fs/*.sto
 modules/dav/fs/*.stt
 modules/dav/fs/*.vcproj
+modules/dav/fs/*.vcproj.*
 modules/dav/fs/.deps
 modules/dav/fs/.libs
 modules/dav/fs/BuildLog.htm
@@ -240,6 +247,7 @@ modules/dav/main/*.stc
 modules/dav/main/*.sto
 modules/dav/main/*.stt
 modules/dav/main/*.vcproj
+modules/dav/main/*.vcproj.*
 modules/dav/main/.deps
 modules/dav/main/.libs
 modules/dav/main/BuildLog.htm
@@ -260,6 +268,7 @@ modules/debug/*.stc
 modules/debug/*.sto
 modules/debug/*.stt
 modules/debug/*.vcproj
+modules/debug/*.vcproj.*
 modules/debug/*.x
 modules/debug/.deps
 modules/debug/.libs
@@ -277,6 +286,8 @@ modules/echo/*.plg
 modules/echo/*.rc
 modules/echo/*.slo
 modules/echo/*.so
+modules/echo/*.vcproj
+modules/echo/*.vcproj.*
 modules/echo/.deps
 modules/echo/.libs
 modules/echo/Debug
@@ -317,6 +328,7 @@ modules/filters/*.stc
 modules/filters/*.sto
 modules/filters/*.stt
 modules/filters/*.vcproj
+modules/filters/*.vcproj.*
 modules/filters/*.x
 modules/filters/.deps
 modules/filters/.libs
@@ -338,6 +350,7 @@ modules/generators/*.stc
 modules/generators/*.sto
 modules/generators/*.stt
 modules/generators/*.vcproj
+modules/generators/*.vcproj.*
 modules/generators/*.x
 modules/generators/.deps
 modules/generators/.libs
@@ -359,6 +372,7 @@ modules/http/*.stc
 modules/http/*.sto
 modules/http/*.stt
 modules/http/*.vcproj
+modules/http/*.vcproj.*
 modules/http/.deps
 modules/http/.libs
 modules/http/BuildLog.htm
@@ -379,6 +393,7 @@ modules/ldap/*.stc
 modules/ldap/*.sto
 modules/ldap/*.stt
 modules/ldap/*.vcproj
+modules/ldap/*.vcproj.*
 modules/ldap/.deps
 modules/ldap/.libs
 modules/ldap/BuildLog.htm
@@ -399,6 +414,7 @@ modules/loggers/*.stc
 modules/loggers/*.sto
 modules/loggers/*.stt
 modules/loggers/*.vcproj
+modules/loggers/*.vcproj.*
 modules/loggers/*.x
 modules/loggers/.deps
 modules/loggers/.libs
@@ -420,6 +436,7 @@ modules/mappers/*.stc
 modules/mappers/*.sto
 modules/mappers/*.stt
 modules/mappers/*.vcproj
+modules/mappers/*.vcproj.*
 modules/mappers/*.x
 modules/mappers/.deps
 modules/mappers/.libs
@@ -441,6 +458,7 @@ modules/metadata/*.stc
 modules/metadata/*.sto
 modules/metadata/*.stt
 modules/metadata/*.vcproj
+modules/metadata/*.vcproj.*
 modules/metadata/*.x
 modules/metadata/.deps
 modules/metadata/.libs
@@ -461,6 +479,7 @@ modules/proxy/*.stc
 modules/proxy/*.sto
 modules/proxy/*.stt
 modules/proxy/*.vcproj
+modules/proxy/*.vcproj.*
 modules/proxy/*.x
 modules/proxy/.deps
 modules/proxy/.libs
@@ -481,6 +500,7 @@ modules/ssl/*.stc
 modules/ssl/*.sto
 modules/ssl/*.stt
 modules/ssl/*.vcproj
+modules/ssl/*.vcproj.*
 modules/ssl/*.x
 modules/ssl/.deps
 modules/ssl/.libs
@@ -543,6 +563,7 @@ server/*.stc
 server/*.sto
 server/*.stt
 server/*.vcproj
+server/*.vcproj.*
 server/.deps
 server/.libs
 server/ApacheCoreOS2.def
@@ -616,6 +637,7 @@ srclib/pcre/*.stc
 srclib/pcre/*.sto
 srclib/pcre/*.stt
 srclib/pcre/*.vcproj
+srclib/pcre/*.vcproj.*
 srclib/pcre/.deps
 srclib/pcre/.libs
 srclib/pcre/BuildLog.htm
@@ -650,6 +672,7 @@ support/*.stc
 support/*.sto
 support/*.stt
 support/*.vcproj
+support/*.vcproj.*
 support/.deps
 support/.libs
 support/BuildLog.htm
@@ -685,6 +708,7 @@ support/win32/*.stc
 support/win32/*.sto
 support/win32/*.stt
 support/win32/*.vcproj
+support/win32/*.vcproj.*
 support/win32/ApacheMonitorVer.rc
 support/win32/BuildLog.htm
 support/win32/Debug
