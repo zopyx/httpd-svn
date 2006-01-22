@@ -255,7 +255,6 @@ docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
 docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
 docs/manual/mod/mod_access_compat.xml -text
-docs/manual/mod/mod_access_compat.xml.meta -text
 modules/aaa/NWGNUauthncore -text
 modules/aaa/NWGNUauthzcore -text
 os/netware/apache.xdc -text
