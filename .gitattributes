@@ -258,9 +258,6 @@ docs/manual/mod/mod_access_compat.xml -text
 docs/manual/mod/mod_access_compat.xml.meta -text
 modules/aaa/NWGNUauthncore -text
 modules/aaa/NWGNUauthzcore -text
-modules/aaa/mod_access_compat.c -text
-modules/aaa/mod_authn_core.c -text
-modules/aaa/mod_authz_core.c -text
 os/netware/apache.xdc -text
 srclib/pcre/testdata/testinput1 -text
 srclib/pcre/testdata/testinput2 -text
