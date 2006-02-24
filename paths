@@ -1,41 +1,6 @@
-A
-dir
-/httpd/apreq/branches/apr-build-system/module
-
-
-
-
-A
-dir
-/httpd/apreq/branches/apr-build-system/include
-
-
-
-
-A
+M
 dir
 /httpd/apreq/branches/apr-build-system/build
-
-
-
-
-A
-dir
-/httpd/apreq/branches/apr-build-system/module/apache2
-
-
-
-
-A
-dir
-/httpd/apreq/branches/apr-build-system/library
-
-
-
-
-A
-dir
-/httpd/apreq/branches/apr-build-system
 
 
 
