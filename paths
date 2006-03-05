@@ -1,55 +1,13 @@
 A
 dir
-/httpd/apreq/branches/apr-build-system/libapreq
-
-
-
-
-D
-dir
-/httpd/apreq/branches/apr-build-system/module
-
-
-
-
-A
-dir
-/httpd/apreq/branches/apr-build-system/mod_apreq/apache2
-/httpd/apreq/branches/apr-build-system/module/apache2
-380926
+/httpd/apreq/branches/apr-build-system/libapreq/include
+/httpd/apreq/branches/apr-build-system/include
+383327
 
 
 D
 dir
-/httpd/apreq/branches/apr-build-system/build
-
-
-
-
-D
-dir
-/httpd/apreq/branches/apr-build-system/library
-
-
-
-
-A
-dir
-/httpd/apreq/branches/apr-build-system/libapreq/build
-/httpd/apreq/branches/apr-build-system/build
-380926
-
-
-A
-dir
-/httpd/apreq/branches/apr-build-system/libapreq/library
-/httpd/apreq/branches/apr-build-system/library
-380926
-
-
-A
-dir
-/httpd/apreq/branches/apr-build-system/mod_apreq
+/httpd/apreq/branches/apr-build-system/include
 
 
 
