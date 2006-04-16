@@ -225,8 +225,6 @@ docs/icons/world1.gif -text svneol=unset#image/gif
 docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
-docs/manual/handler.html.ru.koi8-r -text
-docs/manual/handler.xml.ru -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.png -text svneol=unset#image/png
@@ -256,17 +254,6 @@ docs/manual/images/ssl_intro_fig3.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
 docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
-docs/manual/invoking.html.ru.koi8-r -text
-docs/manual/invoking.xml.ru -text
-docs/manual/mod/allmodules.xml.ru -text
-docs/manual/mod/directives.html.ru.koi8-r -text
-docs/manual/mod/directives.xml.ru -text
-docs/manual/mod/quickreference.html.ru.koi8-r -text
-docs/manual/mod/quickreference.xml.ru -text
-docs/manual/programs/index.html.ru.koi8-r -text
-docs/manual/programs/index.xml.ru -text
-docs/manual/vhosts/index.html.ru.koi8-r -text
-docs/manual/vhosts/index.xml.ru -text
 os/netware/apache.xdc -text
 srclib/pcre/testdata/testinput1 -text
 srclib/pcre/testdata/testinput2 -text
