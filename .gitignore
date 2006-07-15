@@ -671,6 +671,7 @@ srclib/pth
 srclib/zlib
 support/*.aps
 support/*.dep
+support/*.exe
 support/*.lo
 support/*.mak
 support/*.plg
