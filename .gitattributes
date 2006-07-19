@@ -254,6 +254,12 @@ docs/manual/images/ssl_intro_fig3.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
 docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
+modules/mem/Makefile.in -text
+modules/mem/config5.m4 -text
+modules/mem/mod_plainmem.c -text
+modules/mem/mod_scoreboard.c -text
+modules/mem/mod_sharedmem.c -text
+modules/mem/slotmem.h -text
 os/netware/apache.xdc -text
 os/win32/Makefile.in -text
 server/mpm/winnt/Makefile.in -text
