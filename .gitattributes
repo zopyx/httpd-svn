@@ -261,6 +261,9 @@ modules/mem/mod_scoreboard.c -text
 modules/mem/mod_sharedmem.c -text
 modules/mem/sharedmem_util.c -text
 modules/mem/slotmem.h -text
+modules/proxy/health_checker_util.c -text
+modules/proxy/mod_proxy_health_checker.c -text
+modules/proxy/mod_proxy_health_checker.h -text
 os/netware/apache.xdc -text
 os/win32/Makefile.in -text
 server/mpm/winnt/Makefile.in -text
@@ -278,6 +281,7 @@ srclib/pcre/testdata/testoutput4 -text
 srclib/pcre/testdata/testoutput5 -text
 srclib/pcre/testdata/testoutput6 -text
 support/fcgistarter.c -text
+support/proxymonitor.c -text
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text
 support/win32/aprun.ico -text
