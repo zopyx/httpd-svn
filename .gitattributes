@@ -260,6 +260,7 @@ modules/mem/mod_plainmem.c -text
 modules/mem/mod_scoreboard.c -text
 modules/mem/mod_sharedmem.c -text
 modules/mem/sharedmem_util.c -text
+modules/mem/sharedmem_util.h -text
 modules/mem/slotmem.h -text
 modules/proxy/health_checker_util.c -text
 modules/proxy/mod_proxy_health_checker.c -text
