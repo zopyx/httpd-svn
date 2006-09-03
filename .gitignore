@@ -581,6 +581,7 @@ server/export_vars.h
 server/exports.c
 server/gen_test_char
 server/gen_test_char.exe
+server/gen_test_char.exe.manifest
 server/httpd.exp
 server/mpm/.deps
 server/mpm/Makefile
@@ -662,6 +663,7 @@ srclib/pcre/config.status
 srclib/pcre/configure
 srclib/pcre/dftables
 srclib/pcre/dftables.exe
+srclib/pcre/dftables.exe.manifest
 srclib/pcre/libtool
 srclib/pcre/pcre-config
 srclib/pcre/pcre.h
