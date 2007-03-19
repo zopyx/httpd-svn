@@ -258,6 +258,7 @@ docs/manual/images/up.gif -text svneol=unset#image/gif
 modules/aaa/mod_authn_core.dsp -text
 modules/experimental/NWGNUcase_flt -text
 modules/experimental/NWGNUcase_flt_in -text
+modules/experimental/NWGNUsedfilter -text
 modules/proxy/mod_proxy_fcgi.dsp eol=crlf
 os/netware/apache.xdc -text
 srclib/pcre/testdata/testinput1 -text
