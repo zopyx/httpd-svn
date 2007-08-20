@@ -256,7 +256,6 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
 docs/manual/misc/password_encryptions.html -text
 docs/manual/misc/password_encryptions.html.en -text
-docs/manual/misc/password_encryptions.xml -text
 docs/manual/misc/password_encryptions.xml.meta -text
 modules/proxy/mod_proxy_fcgi.dsp eol=crlf
 os/netware/apache.xdc -text
