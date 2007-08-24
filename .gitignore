@@ -228,6 +228,7 @@ modules/dav/lock/*.stc
 modules/dav/lock/*.sto
 modules/dav/lock/*.stt
 modules/dav/lock/*.vcproj
+modules/dav/lock/*.vcproj.*
 modules/dav/lock/.deps
 modules/dav/lock/.libs
 modules/dav/lock/BuildLog.htm
@@ -308,6 +309,7 @@ modules/experimental/*.stc
 modules/experimental/*.sto
 modules/experimental/*.stt
 modules/experimental/*.vcproj
+modules/experimental/*.vcproj.*
 modules/experimental/*.x
 modules/experimental/.deps
 modules/experimental/.libs
