@@ -160,9 +160,6 @@ XDCDATA		=
 # it twice to allow it parent NWGNUmakefile to work properly.  If another
 # submakefile is added, the extra reference to example.nlm should be removed.
 TARGET_nlm = \
-	$(OBJDIR)/example.nlm \
-	$(OBJDIR)/case_flt.nlm \
-	$(OBJDIR)/case_flt_in.nlm \
 	$(OBJDIR)/substitute.nlm \
 	$(EOLIST)
 
