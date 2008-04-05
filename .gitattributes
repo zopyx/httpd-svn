@@ -266,7 +266,10 @@ docs/manual/mod/mod_session_crypto.html -text
 docs/manual/mod/mod_session_crypto.html.en -text
 docs/manual/mod/mod_session_crypto.xml -text
 docs/manual/mod/mod_session_crypto.xml.meta -text
+docs/manual/mod/mod_session_dbd.html -text
+docs/manual/mod/mod_session_dbd.html.en -text
 docs/manual/mod/mod_session_dbd.xml -text
+docs/manual/mod/mod_session_dbd.xml.meta -text
 include/ap_expr.h -text
 include/util_cookies.h -text
 modules/proxy/mod_proxy_fcgi.dsp eol=crlf
