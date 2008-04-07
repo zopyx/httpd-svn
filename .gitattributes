@@ -278,6 +278,8 @@ docs/manual/mod/mod_session_dbd.html -text
 docs/manual/mod/mod_session_dbd.html.en -text
 docs/manual/mod/mod_session_dbd.xml -text
 docs/manual/mod/mod_session_dbd.xml.meta -text
+docs/manual/mod/mpm_common.html.tr.utf8 -text
+docs/manual/mod/mpm_common.xml.tr -text
 docs/manual/mpm.html.tr.utf8 -text
 docs/manual/mpm.xml.tr -text
 docs/manual/sections.html.tr.utf8 -text
