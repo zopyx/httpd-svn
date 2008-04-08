@@ -290,6 +290,11 @@ include/ap_expr.h -text
 include/util_cookies.h -text
 modules/cache/ap_socache.h -text
 modules/proxy/mod_proxy_fcgi.dsp eol=crlf
+modules/session/NWGNUmakefile -text
+modules/session/NWGNUsession -text
+modules/session/NWGNUsession_cookie -text
+modules/session/NWGNUsession_crypto -text
+modules/session/NWGNUsession_dbd -text
 os/netware/apache.xdc -text
 server/util_cookies.c -text
 server/util_expr.c -text
