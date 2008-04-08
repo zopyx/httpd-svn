@@ -288,6 +288,7 @@ docs/manual/stopping.html.tr.utf8 -text
 docs/manual/stopping.xml.tr -text
 include/ap_expr.h -text
 include/util_cookies.h -text
+modules/cache/ap_socache.h -text
 modules/proxy/mod_proxy_fcgi.dsp eol=crlf
 modules/session/Makefile.in -text
 modules/session/config.m4 -text
