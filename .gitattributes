@@ -290,13 +290,6 @@ include/ap_expr.h -text
 include/util_cookies.h -text
 modules/cache/ap_socache.h -text
 modules/proxy/mod_proxy_fcgi.dsp eol=crlf
-modules/session/Makefile.in -text
-modules/session/config.m4 -text
-modules/session/mod_session.c -text
-modules/session/mod_session.h -text
-modules/session/mod_session_cookie.c -text
-modules/session/mod_session_crypto.c -text
-modules/session/mod_session_dbd.c -text
 os/netware/apache.xdc -text
 server/util_cookies.c -text
 server/util_expr.c -text
