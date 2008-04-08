@@ -225,6 +225,10 @@ docs/icons/world1.gif -text svneol=unset#image/gif
 docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
+docs/manual/bind.html.tr.utf8 -text
+docs/manual/bind.xml.tr -text
+docs/manual/glossary.html.tr.utf8 -text
+docs/manual/glossary.xml.tr -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/custom_errordocs.gif -text svneol=unset#image/gif
 docs/manual/images/custom_errordocs.png -text svneol=unset#image/png
@@ -249,6 +253,20 @@ docs/manual/images/ssl_intro_fig3.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
 docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/install.html.tr.utf8 -text
+docs/manual/install.xml.tr -text
+docs/manual/invoking.html.tr.utf8 -text
+docs/manual/invoking.xml.tr -text
+docs/manual/mod/mpm_common.html.tr.utf8 -text
+docs/manual/mod/mpm_common.xml.tr -text
+docs/manual/mpm.html.tr.utf8 -text
+docs/manual/mpm.xml.tr -text
+docs/manual/programs/index.html.tr.utf8 -text
+docs/manual/programs/index.xml.tr -text
+docs/manual/sections.html.tr.utf8 -text
+docs/manual/sections.xml.tr -text
+docs/manual/stopping.html.tr.utf8 -text
+docs/manual/stopping.xml.tr -text
 os/netware/apache.xdc -text
 srclib/pcre/testdata/testinput1 -text
 srclib/pcre/testdata/testinput2 -text
