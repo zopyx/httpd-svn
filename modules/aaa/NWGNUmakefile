@@ -154,6 +154,7 @@ XDCDATA		=
 TARGET_nlm = \
 	$(OBJDIR)/authbasc.nlm \
 	$(OBJDIR)/authdigt.nlm \
+	$(OBJDIR)/authform.nlm \
 	$(OBJDIR)/authnano.nlm \
 	$(OBJDIR)/authndbd.nlm \
 	$(OBJDIR)/authndbm.nlm \
