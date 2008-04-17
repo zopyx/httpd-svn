@@ -778,6 +778,7 @@ test/.libs
 test/Makefile
 test/a.out
 test/dbu
+test/sni
 test/test-writev
 test/test_date
 test/test_select
