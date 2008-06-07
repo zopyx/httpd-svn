@@ -92,7 +92,6 @@ include/ap_config_auto.h
 include/ap_config_auto.h.in
 include/ap_config_layout.h
 include/mod_cgi.h
-include/mod_core.h
 include/mod_dav.h
 include/mod_include.h
 include/mod_proxy.h
