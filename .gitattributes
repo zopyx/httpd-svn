@@ -226,6 +226,7 @@ docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/manual/dso.xml.tr -text
+docs/manual/env.xml.tr -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/custom_errordocs.gif -text svneol=unset#image/gif
 docs/manual/images/custom_errordocs.png -text svneol=unset#image/png
@@ -250,6 +251,15 @@ docs/manual/images/ssl_intro_fig3.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
 docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/mod/mod_autoindex.xml.tr -text
+docs/manual/mod/mod_env.xml.tr -text
+docs/manual/mod/mod_setenvif.xml.tr -text
+docs/manual/mod/mod_so.xml.tr -text
+docs/manual/programs/configure.xml.tr -text
+docs/manual/rewrite/index.xml.tr -text
+docs/manual/server-wide.xml.tr -text
+docs/manual/ssl/index.xml.tr -text
+docs/manual/urlmapping.xml.tr -text
 os/netware/apache.xdc -text
 srclib/pcre/testdata/testinput1 -text
 srclib/pcre/testdata/testinput2 -text
