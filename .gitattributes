@@ -225,7 +225,9 @@ docs/icons/world1.gif -text svneol=unset#image/gif
 docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
+docs/manual/dso.html.tr.utf8 -text
 docs/manual/dso.xml.tr -text
+docs/manual/env.html.tr.utf8 -text
 docs/manual/env.xml.tr -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.gif -text svneol=unset#image/gif
@@ -259,14 +261,23 @@ docs/manual/images/ssl_intro_fig3.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
 docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/mod/mod_autoindex.html.tr.utf8 -text
 docs/manual/mod/mod_autoindex.xml.tr -text
+docs/manual/mod/mod_env.html.tr.utf8 -text
 docs/manual/mod/mod_env.xml.tr -text
+docs/manual/mod/mod_setenvif.html.tr.utf8 -text
 docs/manual/mod/mod_setenvif.xml.tr -text
+docs/manual/mod/mod_so.html.tr.utf8 -text
 docs/manual/mod/mod_so.xml.tr -text
+docs/manual/programs/configure.html.tr.utf8 -text
 docs/manual/programs/configure.xml.tr -text
+docs/manual/rewrite/index.html.tr.utf8 -text
 docs/manual/rewrite/index.xml.tr -text
+docs/manual/server-wide.html.tr.utf8 -text
 docs/manual/server-wide.xml.tr -text
+docs/manual/ssl/index.html.tr.utf8 -text
 docs/manual/ssl/index.xml.tr -text
+docs/manual/urlmapping.html.tr.utf8 -text
 docs/manual/urlmapping.xml.tr -text
 os/netware/apache.xdc -text
 srclib/pcre/testdata/testinput1 -text
