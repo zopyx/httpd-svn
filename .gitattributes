@@ -261,6 +261,7 @@ docs/manual/mod/mod_setenvif.html.tr.utf8 -text
 docs/manual/mod/mod_setenvif.xml.tr -text
 docs/manual/mod/mod_so.html.tr.utf8 -text
 docs/manual/mod/mod_so.xml.tr -text
+docs/manual/new_features_2_0.xml.tr -text
 docs/manual/programs/configure.html.tr.utf8 -text
 docs/manual/programs/configure.xml.tr -text
 docs/manual/rewrite/index.html.tr.utf8 -text
