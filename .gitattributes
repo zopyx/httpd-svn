@@ -267,6 +267,7 @@ modules/filters/sed.h -text
 modules/filters/sed0.c -text
 modules/filters/sed1.c -text
 modules/proxy/mod_proxy_fcgi.dsp eol=crlf
+modules/test/mod_dialup.c svneol=native#text/plain
 os/netware/apache.xdc -text
 srclib/pcre/testdata/testinput1 -text
 srclib/pcre/testdata/testinput2 -text
