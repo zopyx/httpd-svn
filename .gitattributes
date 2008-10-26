@@ -227,6 +227,8 @@ docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/manual/caching.xml.fr -text
 docs/manual/configuring.xml.fr -text
+docs/manual/dso.xml.fr -text
+docs/manual/glossary.xml.fr -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.png -text svneol=unset#image/png
@@ -259,6 +261,13 @@ docs/manual/images/ssl_intro_fig3.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
 docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/logs.xml.fr -text
+docs/manual/new_features_2_4.xml.fr -text
+docs/manual/sections.xml.fr -text
+docs/manual/server-wide.xml.fr -text
+docs/manual/suexec.xml.fr -text
+docs/manual/upgrading.xml.fr -text
+docs/manual/urlmapping.xml.fr -text
 modules/filters/NWGNUmod_request -text
 modules/filters/libsed.h -text
 modules/filters/mod_sed.c -text
