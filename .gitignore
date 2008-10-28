@@ -686,6 +686,9 @@ server/mpm/prefork/*.lo
 server/mpm/prefork/.deps
 server/mpm/prefork/.libs
 server/mpm/prefork/Makefile
+server/mpm/simple/.deps
+server/mpm/simple/.libs
+server/mpm/simple/Makefile
 server/mpm/winnt/.deps
 server/mpm/winnt/.libs
 server/mpm/winnt/Makefile
