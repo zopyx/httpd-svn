@@ -257,6 +257,7 @@ docs/manual/images/ssl_intro_fig3.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
 docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
+modules/arch/unix/config5.m4 -text
 modules/arch/unix/mod_unixd.c -text
 modules/filters/NWGNUmod_request -text
 modules/filters/libsed.h -text
