@@ -275,7 +275,6 @@ server/mpm/simple/config.m4 -text
 server/mpm/simple/mpm.h svneol=native#text/plain
 server/mpm/simple/mpm_default.h svneol=native#text/plain
 server/mpm/simple/simple_api.c svneol=native#text/plain
-server/mpm/simple/simple_api.h svneol=native#text/plain
 server/mpm/simple/simple_children.c svneol=native#text/plain
 server/mpm/simple/simple_children.h svneol=native#text/plain
 server/mpm/simple/simple_core.c svneol=native#text/plain
