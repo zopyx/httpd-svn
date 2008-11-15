@@ -257,6 +257,8 @@ docs/manual/images/ssl_intro_fig3.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
 docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/mod/mod_buffer.xml -text
+docs/manual/mod/mod_buffer.xml.meta -text
 docs/manual/mod/mod_privileges.xml -text
 docs/manual/mod/mod_privileges.xml.meta -text
 docs/manual/mod/mod_unixd.xml -text
@@ -266,6 +268,7 @@ modules/arch/unix/mod_privileges.c -text
 modules/arch/unix/mod_unixd.c -text
 modules/filters/NWGNUmod_request -text
 modules/filters/libsed.h -text
+modules/filters/mod_buffer.c -text
 modules/filters/mod_sed.c -text
 modules/filters/regexp.c -text
 modules/filters/regexp.h -text
