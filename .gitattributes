@@ -257,8 +257,12 @@ docs/manual/images/ssl_intro_fig3.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
 docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/mod/mod_buffer.html -text
+docs/manual/mod/mod_buffer.html.en -text
 docs/manual/mod/mod_buffer.xml -text
 docs/manual/mod/mod_buffer.xml.meta -text
+docs/manual/mod/mod_privileges.html -text
+docs/manual/mod/mod_privileges.html.en -text
 docs/manual/mod/mod_privileges.xml -text
 docs/manual/mod/mod_privileges.xml.meta -text
 docs/manual/mod/mod_unixd.xml -text
