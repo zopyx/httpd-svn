@@ -257,6 +257,7 @@ docs/manual/images/ssl_intro_fig3.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
 docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
+modules/filters/NWGNUsed -text
 modules/filters/mod_sed.dsp eol=crlf
 modules/proxy/mod_proxy_fcgi.dsp eol=crlf
 modules/test/mod_dialup.c svneol=native#text/plain
