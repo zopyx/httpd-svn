@@ -1,11 +1,6 @@
 * text=auto !eol
 /apachenw.mcp.zip -text
 build/win32/apache.ico -text
-docs/docroot/apache_pb.gif -text svneol=unset#image/gif
-docs/docroot/apache_pb.png -text svneol=unset#image/png
-docs/docroot/apache_pb2.gif -text svneol=unset#image/gif
-docs/docroot/apache_pb2.png -text svneol=unset#image/png
-docs/docroot/apache_pb2_ani.gif -text svneol=unset#image/gif
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
 docs/icons/alert.black.gif -text svneol=unset#image/gif
