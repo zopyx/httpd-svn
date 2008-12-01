@@ -252,6 +252,9 @@ docs/manual/images/ssl_intro_fig3.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
 docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
+modules/cluster/NWGNUmakefile -text
+modules/cluster/NWGNUmodheartbeat -text
+modules/cluster/NWGNUmodheartmonitor -text
 modules/cluster/README.heartbeat -text
 modules/cluster/README.heartmonitor -text
 modules/cluster/config.m4 -text
@@ -259,9 +262,11 @@ modules/cluster/mod_heartbeat.c svneol=native#text/plain
 modules/cluster/mod_heartmonitor.c svneol=native#text/plain
 modules/filters/NWGNUmodbuffer -text
 modules/filters/NWGNUmodsed -text
+modules/filters/NWGNUratelimit -text
 modules/filters/mod_ratelimit.c svneol=native#text/plain
 modules/filters/mod_ratelimit.h svneol=native#text/plain
 modules/filters/mod_sed.dsp eol=crlf
+modules/proxy/NWGNUproxyfcgi -text
 modules/proxy/mod_proxy_fcgi.dsp eol=crlf
 modules/test/mod_dialup.c svneol=native#text/plain
 os/netware/apache.xdc -text
