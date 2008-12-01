@@ -194,6 +194,11 @@ modules/cache/Debug
 modules/cache/Makefile
 modules/cache/Release
 modules/cache/modules.mk
+modules/cluster/*.slo
+modules/cluster/.deps
+modules/cluster/.libs
+modules/cluster/Makefile
+modules/cluster/modules.mk
 modules/database/*.aps
 modules/database/*.dep
 modules/database/*.la
