@@ -619,6 +619,7 @@ modules/test/Debug
 modules/test/Makefile
 modules/test/Release
 modules/test/modules.mk
+modules/wombat/*.slo
 modules/wombat/.deps
 modules/wombat/.libs
 modules/wombat/Makefile
