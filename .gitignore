@@ -619,6 +619,13 @@ modules/test/Debug
 modules/test/Makefile
 modules/test/Release
 modules/test/modules.mk
+modules/wombat/*.slo
+modules/wombat/.deps
+modules/wombat/.libs
+modules/wombat/Makefile
+modules/wombat/modules.mk
+modules/wombat/test/cycle
+modules/wombat/test/httpd.conf
 os/.deps
 os/Makefile
 os/beos/*.la
