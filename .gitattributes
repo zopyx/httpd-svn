@@ -277,6 +277,7 @@ modules/wombat/apr_lua.c -text
 modules/wombat/apr_lua.h -text
 modules/wombat/config.c -text
 modules/wombat/config.h -text
+modules/wombat/config.m4 -text
 modules/wombat/docs/README -text
 modules/wombat/docs/basic-configuration.txt -text
 modules/wombat/docs/building-from-subversion.txt -text
