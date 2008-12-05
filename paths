@@ -1,22 +1,8 @@
-A
-dir
-/httpd/httpd/branches/wombat-integration/modules/wombat/docs
-/httpd/mod_wombat/trunk/docs
-723613
-
-
-A
+M
 dir
 /httpd/httpd/branches/wombat-integration/modules/wombat
 
 
-
-
-A
-dir
-/httpd/httpd/branches/wombat-integration/modules/wombat/test
-/httpd/mod_wombat/trunk/test
-723613
 
 
 
