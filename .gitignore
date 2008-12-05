@@ -620,6 +620,7 @@ modules/test/Makefile
 modules/test/Release
 modules/test/modules.mk
 modules/wombat/.deps
+modules/wombat/.libs
 modules/wombat/Makefile
 modules/wombat/modules.mk
 modules/wombat/test/cycle
