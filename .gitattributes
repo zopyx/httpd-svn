@@ -303,6 +303,10 @@ modules/wombat/test/test_httpd.conf -text
 modules/wombat/vmprep.c -text
 modules/wombat/vmprep.h -text
 os/netware/apache.xdc -text
+server/libapreq/STATUS -text
+server/libapreq/build.conf -text
+server/libapreq/buildconf -text
+server/libapreq/config.layout -text
 server/mpm/simple/mpm.h svneol=native#text/plain
 server/mpm/simple/mpm_default.h svneol=native#text/plain
 server/mpm/simple/simple_api.c svneol=native#text/plain
