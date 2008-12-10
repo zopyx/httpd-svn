@@ -1,15 +1,8 @@
-D
+M
 dir
-/httpd/httpd/branches/apreq-integration/server/libapreq
+/httpd/httpd/branches/apreq-integration
 
 
-
-
-A
-dir
-/httpd/httpd/branches/apreq-integration/srclib/libapreq
-/httpd/httpd/branches/apreq-integration/server/libapreq
-725385
 
 
 
