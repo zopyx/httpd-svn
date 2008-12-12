@@ -272,6 +272,7 @@ modules/filters/mod_sed.dsp eol=crlf
 modules/proxy/NWGNUproxyfcgi -text
 modules/proxy/mod_proxy_fcgi.dsp eol=crlf
 modules/proxy/mod_proxy_fdpass.c svneol=native#text/plain
+modules/proxy/mod_proxy_fdpass.h svneol=native#text/plain
 modules/test/mod_dialup.c svneol=native#text/plain
 modules/wombat/README -text
 modules/wombat/apr_lua.c -text
