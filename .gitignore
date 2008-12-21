@@ -475,6 +475,13 @@ modules/loggers/Debug
 modules/loggers/Makefile
 modules/loggers/Release
 modules/loggers/modules.mk
+modules/lua/*.slo
+modules/lua/.deps
+modules/lua/.libs
+modules/lua/Makefile
+modules/lua/modules.mk
+modules/lua/test/cycle
+modules/lua/test/httpd.conf
 modules/mappers/*.aps
 modules/mappers/*.dep
 modules/mappers/*.la
@@ -619,13 +626,6 @@ modules/test/Debug
 modules/test/Makefile
 modules/test/Release
 modules/test/modules.mk
-modules/wombat/*.slo
-modules/wombat/.deps
-modules/wombat/.libs
-modules/wombat/Makefile
-modules/wombat/modules.mk
-modules/wombat/test/cycle
-modules/wombat/test/httpd.conf
 os/.deps
 os/Makefile
 os/beos/*.la
