@@ -253,6 +253,8 @@ docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
 docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
 docs/manual/mod/mod_plainmem.html.en -text
+docs/manual/mod/mod_proxy_fdpass.xml svneol=native#text/xml
+docs/manual/mod/mod_proxy_fdpass.xml.meta -text
 docs/manual/mod/mod_sharedmem.html.en -text
 docs/manual/mod/mod_slotmem.html.en -text
 include/apache_noprobes.h svneol=native#text/plain
