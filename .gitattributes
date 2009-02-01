@@ -280,6 +280,8 @@ docs/manual/mod/mod_proxy_fdpass.xml svneol=native#text/xml
 docs/manual/mod/mod_proxy_fdpass.xml.meta -text
 docs/manual/mod/mod_sharedmem.html.en -text
 docs/manual/mod/mod_slotmem.html.en -text
+docs/manual/sitemap.html.fr -text
+docs/manual/sitemap.xml.fr -text
 include/apache_noprobes.h svneol=native#text/plain
 modules/cluster/NWGNUmakefile -text
 modules/cluster/NWGNUmodheartbeat -text
