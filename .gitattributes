@@ -289,6 +289,8 @@ docs/manual/misc/index.html.fr -text
 docs/manual/misc/index.xml.fr -text
 docs/manual/misc/perf-tuning.html.fr -text
 docs/manual/misc/perf-tuning.xml.fr -text
+docs/manual/misc/security_tips.html.fr -text
+docs/manual/misc/security_tips.xml.fr -text
 docs/manual/mod/mod_plainmem.html.en -text
 docs/manual/mod/mod_proxy_fdpass.html svneol=native#text/html
 docs/manual/mod/mod_proxy_fdpass.html.en -text
