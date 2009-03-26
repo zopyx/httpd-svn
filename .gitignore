@@ -727,11 +727,6 @@ server/gen_test_char.exe.manifest
 server/httpd.exp
 server/mpm/.deps
 server/mpm/Makefile
-server/mpm/beos/*.la
-server/mpm/beos/*.lo
-server/mpm/beos/.deps
-server/mpm/beos/.libs
-server/mpm/beos/Makefile
 server/mpm/experimental/event/*.la
 server/mpm/experimental/event/*.lo
 server/mpm/experimental/event/.deps
