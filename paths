@@ -1,6 +1,6 @@
 D
 dir
-/httpd/httpd/trunk/os/beos
+/httpd/httpd/trunk/server/mpm/mpmt_os2
 
 
 
