@@ -670,11 +670,6 @@ modules/test/Release
 modules/test/modules.mk
 os/.deps
 os/Makefile
-os/beos/*.la
-os/beos/*.lo
-os/beos/.deps
-os/beos/.libs
-os/beos/Makefile
 os/bs2000/.deps
 os/bs2000/Makefile
 os/os2/*.la
