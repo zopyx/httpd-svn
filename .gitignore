@@ -715,11 +715,11 @@ server/gen_test_char.exe.manifest
 server/httpd.exp
 server/mpm/.deps
 server/mpm/Makefile
-server/mpm/experimental/event/*.la
-server/mpm/experimental/event/*.lo
-server/mpm/experimental/event/.deps
-server/mpm/experimental/event/.libs
-server/mpm/experimental/event/Makefile
+server/mpm/event/*.la
+server/mpm/event/*.lo
+server/mpm/event/.deps
+server/mpm/event/.libs
+server/mpm/event/Makefile
 server/mpm/prefork/*.la
 server/mpm/prefork/*.lo
 server/mpm/prefork/.deps
