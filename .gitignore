@@ -672,8 +672,6 @@ os/.deps
 os/Makefile
 os/bs2000/.deps
 os/bs2000/Makefile
-os/tpf/.deps
-os/tpf/Makefile
 os/unix/*.la
 os/unix/*.lo
 os/unix/.deps
