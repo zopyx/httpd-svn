@@ -320,6 +320,10 @@ modules/proxy/mod_proxy_fdpass.h svneol=native#text/plain
 modules/proxy/mod_serf.h svneol=native#text/plain
 modules/test/mod_dialup.c svneol=native#text/plain
 os/netware/apache.xdc -text
+server/mpm/config2.m4 -text
+server/mpm/event/config.m4 -text
+server/mpm/prefork/config3.m4 -text
+server/mpm/simple/config3.m4 -text
 server/mpm/simple/mpm_default.h svneol=native#text/plain
 server/mpm/simple/simple_api.c svneol=native#text/plain
 server/mpm/simple/simple_children.c svneol=native#text/plain
@@ -332,6 +336,8 @@ server/mpm/simple/simple_io.h svneol=native#text/plain
 server/mpm/simple/simple_run.c svneol=native#text/plain
 server/mpm/simple/simple_run.h svneol=native#text/plain
 server/mpm/simple/simple_types.h svneol=native#text/plain
+server/mpm/winnt/config3.m4 -text
+server/mpm/worker/config.m4 -text
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text
 support/win32/aprun.ico -text
