@@ -239,20 +239,6 @@ docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
-docs/manual/env.html.fr -text
-docs/manual/env.xml.fr -text
-docs/manual/faq/index.html.fr -text
-docs/manual/faq/index.xml.fr -text
-docs/manual/howto/auth.html.fr -text
-docs/manual/howto/auth.xml.fr -text
-docs/manual/howto/cgi.html.fr -text
-docs/manual/howto/cgi.xml.fr -text
-docs/manual/howto/htaccess.html.fr -text
-docs/manual/howto/htaccess.xml.fr -text
-docs/manual/howto/public_html.html.fr -text
-docs/manual/howto/public_html.xml.fr -text
-docs/manual/howto/ssi.html.fr -text
-docs/manual/howto/ssi.xml.fr -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.png -text svneol=unset#image/png
@@ -285,21 +271,8 @@ docs/manual/images/ssl_intro_fig3.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
 docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
-docs/manual/misc/index.html.fr -text
-docs/manual/misc/index.xml.fr -text
-docs/manual/misc/perf-tuning.html.fr -text
-docs/manual/misc/perf-tuning.xml.fr -text
-docs/manual/misc/security_tips.html.fr -text
-docs/manual/misc/security_tips.xml.fr -text
-docs/manual/mod/mod_plainmem.html.en -text
 docs/manual/mod/mod_proxy_fdpass.html svneol=native#text/html
-docs/manual/mod/mod_proxy_fdpass.html.en -text
 docs/manual/mod/mod_proxy_fdpass.xml svneol=native#text/xml
-docs/manual/mod/mod_proxy_fdpass.xml.meta -text
-docs/manual/mod/mod_sharedmem.html.en -text
-docs/manual/mod/mod_slotmem.html.en -text
-docs/manual/sitemap.html.fr -text
-docs/manual/sitemap.xml.fr -text
 include/apache_noprobes.h svneol=native#text/plain
 modules/cluster/NWGNUmakefile -text
 modules/cluster/NWGNUmodheartbeat -text
