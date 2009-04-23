@@ -285,7 +285,6 @@ modules/filters/mod_ratelimit.c svneol=native#text/plain
 modules/filters/mod_ratelimit.h svneol=native#text/plain
 modules/filters/mod_sed.dsp eol=crlf
 modules/lua/test/htdocs/find_me.txt -text
-modules/lua/test/htdocs/headers.lua -text
 modules/proxy/NWGNUproxyfcgi -text
 modules/proxy/mod_proxy_fcgi.dsp eol=crlf
 modules/proxy/mod_proxy_fdpass.c svneol=native#text/plain
