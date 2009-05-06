@@ -256,7 +256,6 @@ modules/proxy/balancers/.deps -text
 modules/proxy/balancers/mod_lbmethod_bybusyness.dsp eol=crlf
 modules/proxy/balancers/mod_lbmethod_byrequests.dsp eol=crlf
 modules/proxy/balancers/mod_lbmethod_bytraffic.dsp eol=crlf
-modules/proxy/balancers/mod_lbmethod_heartbeat.dsp eol=crlf
 modules/proxy/balancers/modules.mk -text
 modules/proxy/examples/mod_lbmethod_rr.dsp eol=crlf
 os/netware/apache.xdc -text
