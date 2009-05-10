@@ -281,10 +281,8 @@ modules/filters/NWGNUmodbuffer -text
 modules/filters/NWGNUratelimit -text
 modules/filters/mod_ratelimit.c svneol=native#text/plain
 modules/filters/mod_ratelimit.h svneol=native#text/plain
-modules/filters/mod_sed.dsp eol=crlf
 modules/lua/test/htdocs/find_me.txt -text
 modules/proxy/NWGNUproxyfcgi -text
-modules/proxy/mod_proxy_fcgi.dsp eol=crlf
 modules/proxy/mod_proxy_fdpass.c svneol=native#text/plain
 modules/proxy/mod_proxy_fdpass.h svneol=native#text/plain
 modules/proxy/mod_serf.h svneol=native#text/plain
