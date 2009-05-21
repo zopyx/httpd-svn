@@ -860,7 +860,10 @@ srclib/Makefile
 srclib/apr
 srclib/apr-iconv
 srclib/apr-util
+srclib/distcache
+srclib/lua
 srclib/openssl
+srclib/pcre
 srclib/pth
 srclib/zlib
 support/*.aps
