@@ -161,6 +161,7 @@ TARGET_nlm = \
 	$(OBJDIR)/uniqueid.nlm \
 	$(OBJDIR)/usertrk.nlm \
 	$(OBJDIR)/modversion.nlm \
+	$(OBJDIR)/remoteip.nlm \
 	$(EOLIST)
 
 #
