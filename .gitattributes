@@ -241,6 +241,8 @@ docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
 docs/manual/custom-error.html.fr -text
 docs/manual/custom-error.xml.fr -text
+docs/manual/dns-caveats.html.fr -text
+docs/manual/dns-caveats.xml.fr -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.png -text svneol=unset#image/png
