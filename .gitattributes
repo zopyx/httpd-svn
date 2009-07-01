@@ -281,6 +281,7 @@ modules/cluster/NWGNUmodheartbeat -text
 modules/cluster/NWGNUmodheartmonitor -text
 modules/cluster/mod_heartbeat.c svneol=native#text/plain
 modules/cluster/mod_heartmonitor.c svneol=native#text/plain
+modules/experimental/mod_noloris.c -text
 modules/filters/NWGNUmodbuffer -text
 modules/filters/NWGNUratelimit -text
 modules/filters/mod_ratelimit.c svneol=native#text/plain
