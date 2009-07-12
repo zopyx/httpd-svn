@@ -288,6 +288,7 @@ modules/filters/NWGNUmodbuffer -text
 modules/filters/NWGNUratelimit -text
 modules/filters/mod_ratelimit.c svneol=native#text/plain
 modules/filters/mod_ratelimit.h svneol=native#text/plain
+modules/lua/NWGNUmakefile -text
 modules/lua/test/htdocs/find_me.txt -text
 modules/metadata/NWGNUremoteip -text
 modules/proxy/NWGNUproxyfcgi -text
