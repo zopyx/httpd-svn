@@ -278,10 +278,16 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
 docs/manual/rewrite/index.html.fr -text
 docs/manual/rewrite/index.xml.fr -text
+docs/manual/rewrite/rewrite_flags.html.fr -text
+docs/manual/rewrite/rewrite_flags.xml.fr -text
 docs/manual/rewrite/rewrite_guide.html.fr -text
 docs/manual/rewrite/rewrite_guide.xml.fr -text
+docs/manual/rewrite/rewrite_guide_advanced.html.fr -text
+docs/manual/rewrite/rewrite_guide_advanced.xml.fr -text
 docs/manual/rewrite/rewrite_intro.html.fr -text
 docs/manual/rewrite/rewrite_intro.xml.fr -text
+docs/manual/rewrite/rewrite_tech.html.fr -text
+docs/manual/rewrite/rewrite_tech.xml.fr -text
 docs/manual/ssl/index.html.fr -text
 docs/manual/ssl/index.xml.fr -text
 docs/manual/ssl/ssl_intro.html.fr -text
