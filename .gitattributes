@@ -290,6 +290,12 @@ docs/manual/rewrite/rewrite_tech.html.fr -text
 docs/manual/rewrite/rewrite_tech.xml.fr -text
 docs/manual/ssl/index.html.fr -text
 docs/manual/ssl/index.xml.fr -text
+docs/manual/ssl/ssl_compat.html.fr -text
+docs/manual/ssl/ssl_compat.xml.fr -text
+docs/manual/ssl/ssl_faq.html.fr -text
+docs/manual/ssl/ssl_faq.xml.fr -text
+docs/manual/ssl/ssl_howto.html.fr -text
+docs/manual/ssl/ssl_howto.xml.fr -text
 docs/manual/ssl/ssl_intro.html.fr -text
 docs/manual/ssl/ssl_intro.xml.fr -text
 include/apache_noprobes.h svneol=native#text/plain
