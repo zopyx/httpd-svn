@@ -305,6 +305,7 @@ docs/manual/ssl/ssl_howto.xml.fr -text
 docs/manual/ssl/ssl_intro.html.fr -text
 docs/manual/ssl/ssl_intro.xml.fr -text
 include/apache_noprobes.h svneol=native#text/plain
+include/heartbeat.h -text
 modules/cluster/NWGNUmakefile -text
 modules/cluster/NWGNUmodheartbeat -text
 modules/cluster/NWGNUmodheartmonitor -text
