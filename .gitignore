@@ -837,6 +837,11 @@ server/mpm/event/*.lo
 server/mpm/event/.deps
 server/mpm/event/.libs
 server/mpm/event/Makefile
+server/mpm/mpmt_os2/*.la
+server/mpm/mpmt_os2/*.lo
+server/mpm/mpmt_os2/.deps
+server/mpm/mpmt_os2/.libs
+server/mpm/mpmt_os2/Makefile
 server/mpm/prefork/*.la
 server/mpm/prefork/*.lo
 server/mpm/prefork/.deps
