@@ -259,7 +259,6 @@ docs/manual/mod/mod_proxy_scgi.html -text
 docs/manual/mod/mod_proxy_scgi.html.en -text
 docs/manual/mod/mod_proxy_scgi.xml -text
 docs/manual/mod/mod_proxy_scgi.xml.meta -text
-modules/proxy/NWGNUproxyscgi -text
 modules/proxy/mod_proxy_scgi.c -text
 os/netware/apache.xdc -text
 srclib/pcre/testdata/testinput1 -text
