@@ -324,6 +324,7 @@ modules/lua/NWGNUmakefile -text
 modules/lua/test/htdocs/find_me.txt -text
 modules/metadata/NWGNUremoteip -text
 modules/proxy/NWGNUproxyfcgi -text
+modules/proxy/NWGNUserf -text
 modules/proxy/mod_proxy_fdpass.c svneol=native#text/plain
 modules/proxy/mod_proxy_fdpass.h svneol=native#text/plain
 modules/proxy/mod_serf.h svneol=native#text/plain
