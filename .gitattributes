@@ -283,6 +283,8 @@ docs/manual/mod/mod_dir.html.fr -text
 docs/manual/mod/mod_dir.xml.fr -text
 docs/manual/mod/mod_ldap.html.fr -text
 docs/manual/mod/mod_ldap.xml.fr -text
+docs/manual/mod/mod_proxy_http.html.fr -text
+docs/manual/mod/mod_proxy_http.xml.fr -text
 docs/manual/mod/mod_rewrite.html.fr -text
 docs/manual/mod/mod_rewrite.xml.fr -text
 docs/manual/rewrite/index.html.fr -text
