@@ -1,6 +1,5 @@
 * text=auto !eol
 /README-win32.txt -text
-/apachenw.mcp.zip -text
 build/NWGNUscripts.inc -text
 build/rpm/htcacheclean.init -text
 build/win32/apache.ico -text
