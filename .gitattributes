@@ -1,5 +1,4 @@
 * text=auto !eol
-/apachenw.mcp.zip -text
 build/NWGNUscripts.inc -text
 build/rpm/htcacheclean.init -text
 build/win32/apache.ico -text
