@@ -280,6 +280,7 @@ docs/manual/mod/mod_autoindex.xml.fr -text
 docs/manual/mod/mod_dir.html.fr -text
 docs/manual/mod/mod_ldap.html.fr -text
 docs/manual/mod/mod_proxy_http.html.fr -text
+docs/manual/mod/mod_reqtimeout.html.en -text
 docs/manual/mod/mod_rewrite.html.fr -text
 docs/manual/rewrite/index.html.fr -text
 docs/manual/rewrite/rewrite_flags.html.fr -text
