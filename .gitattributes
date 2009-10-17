@@ -291,6 +291,8 @@ docs/manual/mod/mod_autoindex.html.fr -text
 docs/manual/mod/mod_autoindex.xml.fr -text
 docs/manual/mod/mod_buffer.html.fr -text
 docs/manual/mod/mod_buffer.xml.fr -text
+docs/manual/mod/mod_cache.html.fr -text
+docs/manual/mod/mod_cache.xml.fr -text
 docs/manual/mod/mod_dir.html.fr -text
 docs/manual/mod/mod_disk_cache.html.fr -text
 docs/manual/mod/mod_disk_cache.xml.fr -text
