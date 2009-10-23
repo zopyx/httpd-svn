@@ -272,10 +272,6 @@ docs/manual/images/ssl_intro_fig3.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
 docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
-docs/manual/mod/mod_authnz_ldap.html.fr -text
-docs/manual/mod/mod_authnz_ldap.xml.fr -text
-docs/manual/mod/mod_setenvif.html.fr -text
-docs/manual/mod/mod_setenvif.xml.fr -text
 include/apache_noprobes.h svneol=native#text/plain
 include/heartbeat.h -text
 modules/cluster/NWGNUmakefile -text
