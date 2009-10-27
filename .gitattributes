@@ -296,7 +296,6 @@ modules/proxy/NWGNUproxyfcgi -text
 modules/proxy/mod_proxy_fdpass.c svneol=native#text/plain
 modules/proxy/mod_proxy_fdpass.h svneol=native#text/plain
 modules/proxy/mod_serf.h svneol=native#text/plain
-modules/ssl/ssl_util_stapling.c -text
 modules/test/mod_dialup.c svneol=native#text/plain
 os/netware/apache.xdc -text
 server/mpm/simple/mpm_default.h svneol=native#text/plain
