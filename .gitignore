@@ -839,9 +839,11 @@ server/mpm/.deps
 server/mpm/Makefile
 server/mpm/event/*.la
 server/mpm/event/*.lo
+server/mpm/event/*.slo
 server/mpm/event/.deps
 server/mpm/event/.libs
 server/mpm/event/Makefile
+server/mpm/event/modules.mk
 server/mpm/mpmt_os2/*.la
 server/mpm/mpmt_os2/*.lo
 server/mpm/mpmt_os2/.deps
@@ -849,9 +851,11 @@ server/mpm/mpmt_os2/.libs
 server/mpm/mpmt_os2/Makefile
 server/mpm/prefork/*.la
 server/mpm/prefork/*.lo
+server/mpm/prefork/*.slo
 server/mpm/prefork/.deps
 server/mpm/prefork/.libs
 server/mpm/prefork/Makefile
+server/mpm/prefork/modules.mk
 server/mpm/simple/.deps
 server/mpm/simple/.libs
 server/mpm/simple/Makefile
@@ -860,9 +864,11 @@ server/mpm/winnt/.libs
 server/mpm/winnt/Makefile
 server/mpm/worker/*.la
 server/mpm/worker/*.lo
+server/mpm/worker/*.slo
 server/mpm/worker/.deps
 server/mpm/worker/.libs
 server/mpm/worker/Makefile
+server/mpm/worker/modules.mk
 server/test_char.h
 /shlibtool
 srclib/.deps
