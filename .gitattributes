@@ -300,6 +300,10 @@ docs/manual/rewrite/access.html -text
 docs/manual/rewrite/access.html.en -text
 docs/manual/rewrite/access.xml -text
 docs/manual/rewrite/access.xml.meta -text
+docs/manual/rewrite/advanced.html -text
+docs/manual/rewrite/advanced.html.en -text
+docs/manual/rewrite/advanced.xml -text
+docs/manual/rewrite/advanced.xml.meta -text
 docs/manual/rewrite/avoid.html -text
 docs/manual/rewrite/avoid.html.en -text
 docs/manual/rewrite/avoid.xml -text
