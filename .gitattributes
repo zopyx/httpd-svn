@@ -272,6 +272,8 @@ docs/manual/images/ssl_intro_fig2.png -text svneol=unset#image/png
 docs/manual/images/ssl_intro_fig3.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
 docs/manual/images/sub.gif -text svneol=unset#image/gif
+docs/manual/images/syntax_rewritecond.png -text
+docs/manual/images/syntax_rewriterule.png -text
 docs/manual/images/up.gif -text svneol=unset#image/gif
 include/apache_noprobes.h svneol=native#text/plain
 include/heartbeat.h -text
