@@ -292,6 +292,7 @@ modules/metadata/NWGNUremoteip -text
 modules/proxy/NWGNUproxyfcgi -text
 modules/proxy/mod_proxy_fdpass.c svneol=native#text/plain
 modules/proxy/mod_proxy_fdpass.h svneol=native#text/plain
+modules/proxy/mod_serf.dsp -text
 modules/proxy/mod_serf.h svneol=native#text/plain
 modules/test/mod_dialup.c svneol=native#text/plain
 os/netware/apache.xdc -text
