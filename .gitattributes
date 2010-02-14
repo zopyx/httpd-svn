@@ -275,6 +275,7 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text
 docs/manual/images/syntax_rewriterule.png -text
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/mod/mod_reflector.xml -text
 include/apache_noprobes.h svneol=native#text/plain
 include/heartbeat.h -text
 modules/cluster/NWGNUmakefile -text
@@ -286,6 +287,7 @@ modules/experimental/NWGNUnoloris -text
 modules/experimental/mod_noloris.c -text
 modules/filters/mod_ratelimit.c svneol=native#text/plain
 modules/filters/mod_ratelimit.h svneol=native#text/plain
+modules/filters/mod_reflector.c -text
 modules/lua/NWGNUmakefile -text
 modules/lua/test/htdocs/find_me.txt -text
 modules/metadata/NWGNUremoteip -text
