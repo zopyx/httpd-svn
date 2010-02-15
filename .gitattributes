@@ -288,6 +288,7 @@ modules/cluster/mod_heartbeat.c svneol=native#text/plain
 modules/cluster/mod_heartmonitor.c svneol=native#text/plain
 modules/experimental/NWGNUnoloris -text
 modules/experimental/mod_noloris.c -text
+modules/filters/NWGNUreflector -text
 modules/filters/mod_ratelimit.c svneol=native#text/plain
 modules/filters/mod_ratelimit.h svneol=native#text/plain
 modules/filters/mod_reflector.c -text
