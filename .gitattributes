@@ -254,6 +254,7 @@ docs/manual/images/ssl_intro_fig3.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
 docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/mod/mod_reqtimeout.html.en -text
 modules/filters/mod_reqtimeout.dsp eol=crlf
 modules/proxy/mod_proxy_scgi.c -text
 os/netware/apache.xdc -text
