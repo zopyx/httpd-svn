@@ -275,6 +275,10 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text
 docs/manual/images/syntax_rewriterule.png -text
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/mod/mod_lua.html -text
+docs/manual/mod/mod_lua.html.en -text
+docs/manual/mod/mod_lua.xml -text
+docs/manual/mod/mod_lua.xml.meta -text
 include/apache_noprobes.h svneol=native#text/plain
 include/heartbeat.h -text
 modules/cluster/NWGNUmakefile -text
