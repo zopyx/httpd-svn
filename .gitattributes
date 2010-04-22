@@ -280,6 +280,9 @@ docs/manual/mod/mod_dialup.html.en -text
 docs/manual/mod/mod_dialup.xml.meta -text
 docs/manual/mod/mod_lua.html.en -text
 docs/manual/mod/mod_lua.xml.meta -text
+docs/manual/mod/mod_ratelimit.html -text
+docs/manual/mod/mod_ratelimit.html.en -text
+docs/manual/mod/mod_ratelimit.xml.meta -text
 include/apache_noprobes.h svneol=native#text/plain
 include/heartbeat.h -text
 modules/cluster/NWGNUmakefile -text
