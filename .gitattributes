@@ -290,7 +290,6 @@ docs/manual/rewrite/rewritemap.xml -text
 docs/manual/rewrite/rewritemap.xml.meta -text
 include/apache_noprobes.h svneol=native#text/plain
 include/heartbeat.h -text
-modules/aaa/mod_authn_socache.c -text
 modules/cluster/NWGNUmakefile -text
 modules/cluster/NWGNUmodheartbeat -text
 modules/cluster/NWGNUmodheartmonitor -text
