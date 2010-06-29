@@ -240,6 +240,7 @@ docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
+docs/manual/developer/new_api_2_4.xml -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.png -text svneol=unset#image/png
@@ -283,7 +284,6 @@ docs/manual/mod/mod_lua.xml.meta -text
 docs/manual/mod/mod_ratelimit.html -text
 docs/manual/mod/mod_ratelimit.html.en -text
 docs/manual/mod/mod_ratelimit.xml.meta -text
-docs/manual/new_api_2_4.xml -text
 docs/manual/rewrite/rewritemap.html -text
 docs/manual/rewrite/rewritemap.html.en -text
 docs/manual/rewrite/rewritemap.xml -text
