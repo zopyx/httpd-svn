@@ -240,6 +240,7 @@ docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
+docs/manual/developer/new_api_2_4.html.en -text
 docs/manual/developer/new_api_2_4.xml -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.gif -text svneol=unset#image/gif
@@ -276,6 +277,7 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text
 docs/manual/images/syntax_rewriterule.png -text
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/mod/mod_authn_socache.html.en -text
 docs/manual/mod/mod_dialup.html -text
 docs/manual/mod/mod_dialup.html.en -text
 docs/manual/mod/mod_dialup.xml.meta -text
