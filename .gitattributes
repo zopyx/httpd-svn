@@ -293,6 +293,7 @@ docs/manual/rewrite/rewritemap.xml.meta -text
 include/apache_noprobes.h svneol=native#text/plain
 include/heartbeat.h -text
 modules/cache/cache_storage.h -text
+modules/cache/cache_util.h -text
 modules/cluster/NWGNUmakefile -text
 modules/cluster/NWGNUmodheartbeat -text
 modules/cluster/NWGNUmodheartmonitor -text
