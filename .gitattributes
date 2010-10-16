@@ -277,6 +277,7 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text
 docs/manual/images/syntax_rewriterule.png -text
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/mod/mod_allowmethods.html.en -text
 docs/manual/mod/mod_authn_socache.html.en -text
 docs/manual/mod/mod_dialup.html -text
 docs/manual/mod/mod_dialup.html.en -text
