@@ -292,6 +292,7 @@ docs/manual/rewrite/rewritemap.html -text
 docs/manual/rewrite/rewritemap.html.en -text
 docs/manual/rewrite/rewritemap.xml -text
 docs/manual/rewrite/rewritemap.xml.meta -text
+docs/manual/upgrading.xml.fr -text
 include/apache_noprobes.h svneol=native#text/plain
 include/heartbeat.h -text
 modules/cache/cache_storage.h -text
