@@ -258,6 +258,8 @@ docs/manual/mod/mod_proxy.html.fr -text
 docs/manual/mod/mod_proxy.xml.fr -text
 docs/manual/mod/mod_proxy_http.html.fr -text
 docs/manual/mod/mod_proxy_http.xml.fr -text
+docs/manual/mod/mod_rewrite.html.fr -text
+docs/manual/mod/mod_rewrite.xml.fr -text
 modules/proxy/mod_proxy_scgi.c -text
 os/netware/apache.xdc -text
 srclib/pcre/testdata/testinput1 -text
