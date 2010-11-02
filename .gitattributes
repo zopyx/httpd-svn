@@ -224,6 +224,8 @@ docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/manual/howto/auth.html.fr -text
 docs/manual/howto/auth.xml.fr -text
+docs/manual/howto/htaccess.html.fr -text
+docs/manual/howto/htaccess.xml.fr -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.png -text svneol=unset#image/png
