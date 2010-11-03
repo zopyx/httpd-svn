@@ -262,6 +262,8 @@ docs/manual/mod/mod_auth_basic.html.fr -text
 docs/manual/mod/mod_auth_basic.xml.fr -text
 docs/manual/mod/mod_authn_alias.html.fr -text
 docs/manual/mod/mod_authn_alias.xml.fr -text
+docs/manual/mod/mod_authn_file.html.fr -text
+docs/manual/mod/mod_authn_file.xml.fr -text
 docs/manual/mod/mod_proxy.html.fr -text
 docs/manual/mod/mod_proxy.xml.fr -text
 docs/manual/mod/mod_proxy_http.html.fr -text
