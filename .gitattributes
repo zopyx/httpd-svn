@@ -258,6 +258,8 @@ docs/manual/images/ssl_intro_fig3.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
 docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/mod/core.html.fr -text
+docs/manual/mod/core.xml.fr -text
 docs/manual/mod/mod_auth_basic.html.fr -text
 docs/manual/mod/mod_auth_basic.xml.fr -text
 docs/manual/mod/mod_auth_digest.html.fr -text
