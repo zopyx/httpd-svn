@@ -331,7 +331,6 @@ server/mpm/simple/simple_io.h svneol=native#text/plain
 server/mpm/simple/simple_run.c svneol=native#text/plain
 server/mpm/simple/simple_run.h svneol=native#text/plain
 server/mpm/simple/simple_types.h svneol=native#text/plain
-server/util_regex.c -text
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text
 support/win32/aprun.ico -text
