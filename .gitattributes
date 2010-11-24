@@ -280,6 +280,8 @@ docs/manual/mod/mod_rewrite.html.fr -text
 docs/manual/mod/mod_rewrite.xml.fr -text
 docs/manual/mod/mod_suexec.html.fr -text
 docs/manual/mod/mod_suexec.xml.fr -text
+docs/manual/suexec.html.fr -text
+docs/manual/suexec.xml.fr -text
 modules/proxy/mod_proxy_scgi.c -text
 os/netware/apache.xdc -text
 srclib/pcre/testdata/testinput1 -text
