@@ -297,6 +297,7 @@ docs/manual/rewrite/rewritemap.html.en -text
 docs/manual/rewrite/rewritemap.xml -text
 docs/manual/rewrite/rewritemap.xml.meta -text
 docs/manual/upgrading.xml.fr -text
+docs/review_translations.pl -text
 include/apache_noprobes.h svneol=native#text/plain
 include/heartbeat.h -text
 modules/cluster/NWGNUmakefile -text
