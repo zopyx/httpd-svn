@@ -282,7 +282,6 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text
 docs/manual/images/syntax_rewriterule.png -text
 docs/manual/images/up.gif -text svneol=unset#image/gif
-docs/manual/mod/.translated.es -text
 docs/manual/mod/core.html.es -text
 docs/manual/mod/core.xml.es -text
 docs/manual/mod/mod_allowmethods.html.en -text
