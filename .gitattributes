@@ -1,6 +1,4 @@
 * text=auto !eol
-/README-win32.txt -text
-build/NWGNUscripts.inc -text
 build/rpm/htcacheclean.init -text
 build/win32/apache.ico -text
 docs/icons/a.gif -text svneol=unset#image/gif
@@ -282,7 +280,6 @@ docs/manual/mod/mod_suexec.html.fr -text
 docs/manual/mod/mod_suexec.xml.fr -text
 docs/manual/suexec.html.fr -text
 docs/manual/suexec.xml.fr -text
-modules/proxy/mod_proxy_scgi.c -text
 os/netware/apache.xdc -text
 srclib/pcre/testdata/testinput1 -text
 srclib/pcre/testdata/testinput2 -text
