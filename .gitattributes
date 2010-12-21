@@ -1,6 +1,5 @@
 * text=auto !eol
 build/NWGNUscripts.inc -text
-build/rpm/htcacheclean.init -text
 build/win32/apache.ico -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
@@ -240,13 +239,6 @@ docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
-docs/manual/configuring.xml.fr -text
-docs/manual/developer/new_api_2_4.html.en -text
-docs/manual/developer/new_api_2_4.xml -text
-docs/manual/expr.html -text
-docs/manual/expr.html.en -text
-docs/manual/expr.xml -text
-docs/manual/expr.xml.meta -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.png -text svneol=unset#image/png
@@ -282,31 +274,11 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text
 docs/manual/images/syntax_rewriterule.png -text
 docs/manual/images/up.gif -text svneol=unset#image/gif
-docs/manual/mod/core.html.es -text
-docs/manual/mod/core.xml.es -text
-docs/manual/mod/mod_allowmethods.html.en -text
-docs/manual/mod/mod_authn_socache.html.en -text
-docs/manual/mod/mod_dialup.html -text
-docs/manual/mod/mod_dialup.html.en -text
-docs/manual/mod/mod_dialup.xml.meta -text
-docs/manual/mod/mod_lua.html.en -text
-docs/manual/mod/mod_lua.xml.meta -text
-docs/manual/mod/mod_ratelimit.html -text
-docs/manual/mod/mod_ratelimit.html.en -text
-docs/manual/mod/mod_ratelimit.xml.meta -text
-docs/manual/rewrite/rewritemap.html -text
-docs/manual/rewrite/rewritemap.html.en -text
-docs/manual/rewrite/rewritemap.xml -text
-docs/manual/rewrite/rewritemap.xml.meta -text
-docs/manual/upgrading.xml.fr -text
 include/apache_noprobes.h svneol=native#text/plain
-include/heartbeat.h -text
 modules/cluster/mod_heartbeat.c svneol=native#text/plain
 modules/cluster/mod_heartmonitor.c svneol=native#text/plain
-modules/experimental/mod_noloris.c -text
 modules/filters/mod_ratelimit.c svneol=native#text/plain
 modules/filters/mod_ratelimit.h svneol=native#text/plain
-modules/filters/mod_reflector.c -text
 modules/lua/test/htdocs/find_me.txt -text
 modules/proxy/mod_proxy_fdpass.c svneol=native#text/plain
 modules/proxy/mod_proxy_fdpass.h svneol=native#text/plain
