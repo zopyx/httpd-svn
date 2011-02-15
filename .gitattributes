@@ -220,10 +220,15 @@ docs/icons/world1.gif -text svneol=unset#image/gif
 docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
+docs/manual/developer/documenting.xml.zh-cn -text
+docs/manual/developer/index.xml.zh-cn -text
+docs/manual/faq/index.xml.zh-cn -text
+docs/manual/handler.xml.zh-cn -text
 docs/manual/howto/auth.html.fr -text
 docs/manual/howto/auth.xml.fr -text
 docs/manual/howto/htaccess.html.fr -text
 docs/manual/howto/htaccess.xml.fr -text
+docs/manual/howto/index.xml.zh-cn -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.png -text svneol=unset#image/png
@@ -256,8 +261,12 @@ docs/manual/images/ssl_intro_fig3.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
 docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/index.xml.zh-cn -text
+docs/manual/misc/index.xml.zh-cn -text
 docs/manual/mod/core.html.fr -text
 docs/manual/mod/core.xml.fr -text
+docs/manual/mod/directives.xml.zh-cn -text
+docs/manual/mod/index.xml.zh-cn -text
 docs/manual/mod/mod_auth_basic.html.fr -text
 docs/manual/mod/mod_auth_basic.xml.fr -text
 docs/manual/mod/mod_auth_digest.html.fr -text
@@ -278,8 +287,18 @@ docs/manual/mod/mod_rewrite.html.fr -text
 docs/manual/mod/mod_rewrite.xml.fr -text
 docs/manual/mod/mod_suexec.html.fr -text
 docs/manual/mod/mod_suexec.xml.fr -text
+docs/manual/mod/quickreference.xml.zh-cn -text
+docs/manual/mpm.xml.zh-cn -text
+docs/manual/platform/index.xml.zh-cn -text
+docs/manual/programs/index.xml.zh-cn -text
+docs/manual/rewrite/index.xml.zh-cn -text
+docs/manual/sitemap.xml.zh-cn -text
+docs/manual/ssl/index.xml.zh-cn -text
+docs/manual/style/lang/zh-cn.xml -text
+docs/manual/style/manual.zh-cn.xsl -text
 docs/manual/suexec.html.fr -text
 docs/manual/suexec.xml.fr -text
+docs/manual/vhosts/index.xml.zh-cn -text
 os/netware/apache.xdc -text
 srclib/pcre/testdata/testinput1 -text
 srclib/pcre/testdata/testinput2 -text
