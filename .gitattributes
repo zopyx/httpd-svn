@@ -241,6 +241,7 @@ docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
 docs/manual/expr.html.fr -text
 docs/manual/expr.xml.fr -text
+docs/manual/howto/access.xml -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.png -text svneol=unset#image/png
