@@ -239,12 +239,17 @@ docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
+docs/manual/developer/documenting.xml.zh-cn -text
+docs/manual/developer/index.xml.zh-cn -text
 docs/manual/expr.html.fr -text
 docs/manual/expr.xml.fr -text
+docs/manual/faq/index.xml.zh-cn -text
+docs/manual/handler.xml.zh-cn -text
 docs/manual/howto/access.html -text
 docs/manual/howto/access.html.en -text
 docs/manual/howto/access.xml -text
 docs/manual/howto/access.xml.meta -text
+docs/manual/howto/index.xml.zh-cn -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.png -text svneol=unset#image/png
@@ -280,6 +285,20 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text
 docs/manual/images/syntax_rewriterule.png -text
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/index.xml.zh-cn -text
+docs/manual/misc/index.xml.zh-cn -text
+docs/manual/mod/directives.xml.zh-cn -text
+docs/manual/mod/index.xml.zh-cn -text
+docs/manual/mod/quickreference.xml.zh-cn -text
+docs/manual/mpm.xml.zh-cn -text
+docs/manual/platform/index.xml.zh-cn -text
+docs/manual/programs/index.xml.zh-cn -text
+docs/manual/rewrite/index.xml.zh-cn -text
+docs/manual/sitemap.xml.zh-cn -text
+docs/manual/ssl/index.xml.zh-cn -text
+docs/manual/style/lang/zh-cn.xml -text
+docs/manual/style/manual.zh-cn.xsl -text
+docs/manual/vhosts/index.xml.zh-cn -text
 include/apache_noprobes.h svneol=native#text/plain
 modules/cluster/mod_heartbeat.c svneol=native#text/plain
 modules/cluster/mod_heartmonitor.c svneol=native#text/plain
