@@ -311,6 +311,8 @@ docs/manual/rewrite/index.html.zh-cn -text
 docs/manual/rewrite/index.xml.zh-cn -text
 docs/manual/sitemap.html.zh-cn -text
 docs/manual/sitemap.xml.zh-cn -text
+docs/manual/socache.xml -text
+docs/manual/socache.xml.meta -text
 docs/manual/ssl/index.html.zh-cn -text
 docs/manual/ssl/index.xml.zh-cn -text
 docs/manual/style/lang/zh-cn.xml -text
