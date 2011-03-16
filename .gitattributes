@@ -239,6 +239,7 @@ docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
+docs/manual/BUILDING -text
 docs/manual/developer/documenting.html.zh-cn -text
 docs/manual/developer/documenting.xml.zh-cn -text
 docs/manual/developer/index.html.zh-cn -text
