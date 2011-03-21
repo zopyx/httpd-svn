@@ -257,6 +257,7 @@ docs/manual/images/mod_rewrite_fig1.png -text svneol=unset#image/png
 docs/manual/images/mod_rewrite_fig2.gif -text svneol=unset#image/gif
 docs/manual/images/mod_rewrite_fig2.png -text svneol=unset#image/png
 docs/manual/images/pixel.gif -text svneol=unset#image/gif
+docs/manual/images/rewrite_rule_flow.png -text
 docs/manual/images/right.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig1.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig1.png -text svneol=unset#image/png
