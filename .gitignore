@@ -878,6 +878,7 @@ server/mpm/simple/modules.mk
 server/mpm/winnt/.deps
 server/mpm/winnt/.libs
 server/mpm/winnt/Makefile
+server/mpm/winnt/modules.mk
 server/mpm/worker/*.la
 server/mpm/worker/*.lo
 server/mpm/worker/*.slo
