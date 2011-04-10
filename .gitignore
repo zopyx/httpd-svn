@@ -99,6 +99,7 @@ docs/manual/vhosts/*.aux
 docs/manual/vhosts/*.tex
 /generated_lists
 /httpd
+/httpd.exe
 /httpd.spec
 include/ap_config_auto.h
 include/ap_config_auto.h.in
