@@ -83,6 +83,7 @@ docs/manual/vhosts/*.aux
 docs/manual/vhosts/*.tex
 /generated_lists
 /httpd
+/httpd.exe
 /httpd.spec
 include/ap_config_auto.h
 include/ap_config_auto.h.in
@@ -532,6 +533,9 @@ os/win32/*.mdp
 os/win32/*.ncb
 os/win32/*.opt
 os/win32/*.plg
+os/win32/.deps
+os/win32/.libs
+os/win32/Makefile
 os/win32/mod_*D
 os/win32/mod_*R
 server/*.dep
@@ -580,6 +584,10 @@ server/mpm/prefork/*.lo
 server/mpm/prefork/.deps
 server/mpm/prefork/.libs
 server/mpm/prefork/Makefile
+server/mpm/winnt/.deps
+server/mpm/winnt/.libs
+server/mpm/winnt/Makefile
+server/mpm/winnt/modules.mk
 server/mpm/worker/*.la
 server/mpm/worker/*.lo
 server/mpm/worker/.deps
@@ -629,6 +637,7 @@ srclib/pth
 srclib/zlib
 support/*.aps
 support/*.dep
+support/*.exe
 support/*.lo
 support/*.mak
 support/*.plg
