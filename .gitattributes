@@ -373,7 +373,6 @@ docs/manual/suexec.xml.fr -text
 docs/manual/vhosts/index.html.zh-cn -text
 docs/manual/vhosts/index.xml.zh-cn -text
 os/netware/apache.xdc -text
-os/win32/Makefile.in -text
 server/mpm/winnt/Makefile.in -text
 server/mpm/winnt/config.m4 -text
 srclib/pcre/testdata/testinput1 -text
