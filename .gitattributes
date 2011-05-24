@@ -256,7 +256,6 @@ docs/manual/images/syntax_rewritecond.png -text
 docs/manual/images/syntax_rewriterule.png -text
 docs/manual/images/up.gif -text svneol=unset#image/gif
 os/netware/apache.xdc -text
-server/mpm/winnt/config.m4 -text
 srclib/pcre/testdata/testinput1 -text
 srclib/pcre/testdata/testinput2 -text
 srclib/pcre/testdata/testinput3 -text
