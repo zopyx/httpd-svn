@@ -274,6 +274,8 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text
 docs/manual/images/syntax_rewriterule.png -text
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/mod/mod_data.html -text
+docs/manual/mod/mod_data.html.en -text
 docs/manual/mod/mod_data.xml -text
 docs/manual/mod/mod_data.xml.meta -text
 docs/manual/mod/mod_proxy_express.html.en -text
