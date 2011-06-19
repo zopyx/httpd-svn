@@ -243,7 +243,7 @@ docs/manual/images/mod_rewrite_fig1.png -text svneol=unset#image/png
 docs/manual/images/mod_rewrite_fig2.gif -text svneol=unset#image/gif
 docs/manual/images/mod_rewrite_fig2.png -text svneol=unset#image/png
 docs/manual/images/pixel.gif -text svneol=unset#image/gif
-docs/manual/images/rewrite_rule_flow.png -text
+docs/manual/images/rewrite_rule_flow.png -text svneol=unset#image/png
 docs/manual/images/right.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig1.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig1.png -text svneol=unset#image/png
@@ -252,8 +252,8 @@ docs/manual/images/ssl_intro_fig2.png -text svneol=unset#image/png
 docs/manual/images/ssl_intro_fig3.gif -text svneol=unset#image/gif
 docs/manual/images/ssl_intro_fig3.png -text svneol=unset#image/png
 docs/manual/images/sub.gif -text svneol=unset#image/gif
-docs/manual/images/syntax_rewritecond.png -text
-docs/manual/images/syntax_rewriterule.png -text
+docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
+docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
 os/netware/apache.xdc -text
 srclib/pcre/testdata/testinput1 -text
