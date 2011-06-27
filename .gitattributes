@@ -280,6 +280,7 @@ modules/cluster/mod_heartmonitor.c svneol=native#text/plain
 modules/filters/mod_data.c -text
 modules/filters/mod_ratelimit.c svneol=native#text/plain
 modules/filters/mod_ratelimit.h svneol=native#text/plain
+modules/ldap/ldap_private.h -text
 modules/lua/test/htdocs/find_me.txt -text
 modules/proxy/mod_proxy_fdpass.c svneol=native#text/plain
 modules/proxy/mod_proxy_fdpass.h svneol=native#text/plain
