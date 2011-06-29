@@ -104,6 +104,7 @@ docs/manual/vhosts/*.tex
 include/ap_config_auto.h
 include/ap_config_auto.h.in
 include/ap_config_layout.h
+include/ap_ldap.h
 include/mod_cgi.h
 include/mod_dav.h
 include/mod_include.h
