@@ -154,6 +154,7 @@ XDCDATA		=
 TARGET_nlm = \
 	$(OBJDIR)/modlogio.nlm \
 	$(OBJDIR)/forensic.nlm \
+	$(OBJDIR)/logdebug.nlm \
 	$(EOLIST)
 
 #
