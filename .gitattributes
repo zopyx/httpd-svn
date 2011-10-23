@@ -275,8 +275,10 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/mod/mod_proxy_html.html.en -text
 docs/manual/mod/mod_proxy_html.xml -text
 docs/manual/mod/mod_proxy_html.xml.meta -text
+docs/manual/mod/mod_xml2enc.html.en -text
 docs/manual/mod/mod_xml2enc.xml -text
 docs/manual/mod/mod_xml2enc.xml.meta -text
 include/apache_noprobes.h svneol=native#text/plain
