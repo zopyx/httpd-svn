@@ -255,8 +255,6 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
-docs/manual/logs.html.fr -text
-docs/manual/logs.xml.fr -text
 os/netware/apache.xdc -text
 srclib/pcre/testdata/testinput1 -text
 srclib/pcre/testdata/testinput2 -text
