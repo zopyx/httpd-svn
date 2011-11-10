@@ -904,6 +904,13 @@ srclib/libapreq/.deps
 srclib/libapreq/.libs
 srclib/libapreq/Makefile
 srclib/libapreq/Makefile.in
+srclib/libapreq/build/apr_common.m4
+srclib/libapreq/build/config.guess
+srclib/libapreq/build/config.sub
+srclib/libapreq/build/find_apr.m4
+srclib/libapreq/build/find_apu.m4
+srclib/libapreq/build/install.sh
+srclib/libapreq/build/rules.mk
 srclib/lua
 srclib/openssl
 srclib/pcre
