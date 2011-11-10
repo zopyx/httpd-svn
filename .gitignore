@@ -143,6 +143,10 @@ modules/aaa/Debug
 modules/aaa/Makefile
 modules/aaa/Release
 modules/aaa/modules.mk
+modules/apreq/.deps
+modules/apreq/.libs
+modules/apreq/Makefile
+modules/apreq/Makefile.in
 modules/arch/*.aps
 modules/arch/*.dep
 modules/arch/*.la
