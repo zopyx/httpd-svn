@@ -870,13 +870,6 @@ server/mpm/prefork/.deps
 server/mpm/prefork/.libs
 server/mpm/prefork/Makefile
 server/mpm/prefork/modules.mk
-server/mpm/simple/*.la
-server/mpm/simple/*.lo
-server/mpm/simple/*.slo
-server/mpm/simple/.deps
-server/mpm/simple/.libs
-server/mpm/simple/Makefile
-server/mpm/simple/modules.mk
 server/mpm/winnt/.deps
 server/mpm/winnt/.libs
 server/mpm/winnt/Makefile
