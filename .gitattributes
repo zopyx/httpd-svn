@@ -279,6 +279,7 @@ include/apache_noprobes.h svneol=native#text/plain
 modules/cluster/mod_heartbeat.c svneol=native#text/plain
 modules/cluster/mod_heartmonitor.c svneol=native#text/plain
 modules/filters/mod_data.c -text
+modules/filters/mod_data.dsp -text
 modules/filters/mod_proxy_html.c -text
 modules/filters/mod_ratelimit.c svneol=native#text/plain
 modules/filters/mod_ratelimit.h svneol=native#text/plain
