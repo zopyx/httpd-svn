@@ -292,6 +292,7 @@ modules/lua/test/htdocs/find_me.txt -text
 modules/proxy/mod_proxy_fdpass.c svneol=native#text/plain
 modules/proxy/mod_proxy_fdpass.h svneol=native#text/plain
 modules/proxy/mod_serf.h svneol=native#text/plain
+modules/proxy/proxy_util.h -text
 modules/test/mod_dialup.c svneol=native#text/plain
 os/netware/apache.xdc -text
 server/mpm/event/equeue.c svneol=native#text/plain
