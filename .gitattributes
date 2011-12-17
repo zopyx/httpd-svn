@@ -278,6 +278,7 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/mod/mod_firehose.xml -text
 docs/manual/mod/mod_socache_dbm.html -text
 docs/manual/mod/mod_socache_dbm.html.en -text
 docs/manual/mod/mod_socache_dbm.xml -text
@@ -297,6 +298,7 @@ docs/manual/mod/mod_socache_shmcb.xml.meta -text
 include/apache_noprobes.h svneol=native#text/plain
 modules/cluster/mod_heartbeat.c svneol=native#text/plain
 modules/cluster/mod_heartmonitor.c svneol=native#text/plain
+modules/debugging/mod_firehose.c -text
 modules/filters/mod_data.c -text
 modules/filters/mod_data.dsp -text
 modules/filters/mod_proxy_html.c -text
@@ -324,6 +326,7 @@ server/mpm/simple/simple_io.h svneol=native#text/plain
 server/mpm/simple/simple_run.c svneol=native#text/plain
 server/mpm/simple/simple_run.h svneol=native#text/plain
 server/mpm/simple/simple_types.h svneol=native#text/plain
+support/firehose.c -text
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text
 support/win32/aprun.ico -text
