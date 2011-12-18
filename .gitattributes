@@ -291,7 +291,10 @@ docs/manual/mod/mod_socache_shmcb.html -text
 docs/manual/mod/mod_socache_shmcb.html.en -text
 docs/manual/mod/mod_socache_shmcb.xml -text
 docs/manual/mod/mod_socache_shmcb.xml.meta -text
+docs/manual/platform/rpm.html -text
+docs/manual/platform/rpm.html.en -text
 docs/manual/platform/rpm.xml -text
+docs/manual/platform/rpm.xml.meta -text
 include/apache_noprobes.h svneol=native#text/plain
 modules/cluster/mod_heartbeat.c svneol=native#text/plain
 modules/cluster/mod_heartmonitor.c svneol=native#text/plain
