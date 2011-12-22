@@ -245,6 +245,7 @@ docs/log-message-tags/find-messages.cocci -text
 docs/log-message-tags/next-number -text
 docs/log-message-tags/update-log-msg-tags -text
 docs/man/firehose.1 -text
+docs/man/httxt2dbm.1 -text
 docs/manual/compliance.html -text
 docs/manual/compliance.html.en -text
 docs/manual/compliance.xml -text
