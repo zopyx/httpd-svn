@@ -311,6 +311,7 @@ docs/manual/mod/mod_socache_shmcb.html -text
 docs/manual/mod/mod_socache_shmcb.html.en -text
 docs/manual/mod/mod_socache_shmcb.xml -text
 docs/manual/mod/mod_socache_shmcb.xml.meta -text
+docs/manual/mod/mod_watchdog.xml.meta -text
 docs/manual/platform/rpm.html -text
 docs/manual/platform/rpm.html.en -text
 docs/manual/platform/rpm.xml -text
