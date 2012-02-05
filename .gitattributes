@@ -1,5 +1,8 @@
 * text=auto !eol
 build/NWGNUscripts.inc -text
+build/aix/README -text
+build/aix/aixproto.ksh -text
+build/aix/buildaix.ksh -text
 build/win32/apache.ico -text
 docs/conf/extra/proxy-html.conf.in -text
 docs/icons/a.gif -text svneol=unset#image/gif
