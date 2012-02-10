@@ -4,8 +4,6 @@ build/aix/README -text
 build/aix/aixproto.ksh -text
 build/aix/buildaix.ksh -text
 build/win32/apache.ico -text
-docs/conf/extra/httpd-policy.conf.in -text
-docs/conf/extra/proxy-html.conf.in -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
 docs/icons/alert.black.gif -text svneol=unset#image/gif
@@ -244,15 +242,6 @@ docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
-docs/log-message-tags/find-messages.cocci -text
-docs/log-message-tags/next-number -text
-docs/log-message-tags/update-log-msg-tags -text
-docs/man/firehose.1 -text
-docs/man/httxt2dbm.1 -text
-docs/manual/compliance.html -text
-docs/manual/compliance.html.en -text
-docs/manual/compliance.xml -text
-docs/manual/compliance.xml.meta -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.png -text svneol=unset#image/png
@@ -290,39 +279,6 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
-docs/manual/mod/mod_firehose.html -text
-docs/manual/mod/mod_firehose.html.en -text
-docs/manual/mod/mod_firehose.xml -text
-docs/manual/mod/mod_firehose.xml.meta -text
-docs/manual/mod/mod_policy.html -text
-docs/manual/mod/mod_policy.html.en -text
-docs/manual/mod/mod_policy.xml -text
-docs/manual/mod/mod_policy.xml.meta -text
-docs/manual/mod/mod_socache_dbm.html -text
-docs/manual/mod/mod_socache_dbm.html.en -text
-docs/manual/mod/mod_socache_dbm.xml -text
-docs/manual/mod/mod_socache_dbm.xml.meta -text
-docs/manual/mod/mod_socache_dc.html -text
-docs/manual/mod/mod_socache_dc.html.en -text
-docs/manual/mod/mod_socache_dc.xml -text
-docs/manual/mod/mod_socache_dc.xml.meta -text
-docs/manual/mod/mod_socache_memcache.html -text
-docs/manual/mod/mod_socache_memcache.html.en -text
-docs/manual/mod/mod_socache_memcache.xml -text
-docs/manual/mod/mod_socache_memcache.xml.meta -text
-docs/manual/mod/mod_socache_shmcb.html -text
-docs/manual/mod/mod_socache_shmcb.html.en -text
-docs/manual/mod/mod_socache_shmcb.xml -text
-docs/manual/mod/mod_socache_shmcb.xml.meta -text
-docs/manual/mod/mod_watchdog.xml.meta -text
-docs/manual/platform/rpm.html -text
-docs/manual/platform/rpm.html.en -text
-docs/manual/platform/rpm.xml -text
-docs/manual/platform/rpm.xml.meta -text
-docs/manual/programs/firehose.html -text
-docs/manual/programs/firehose.html.en -text
-docs/manual/programs/firehose.xml -text
-docs/manual/programs/firehose.xml.meta -text
 include/apache_noprobes.h svneol=native#text/plain
 modules/cluster/mod_heartbeat.c svneol=native#text/plain
 modules/cluster/mod_heartmonitor.c svneol=native#text/plain
