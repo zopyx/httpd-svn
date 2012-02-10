@@ -4,7 +4,6 @@ build/aix/README -text
 build/aix/aixproto.ksh -text
 build/aix/buildaix.ksh -text
 build/win32/apache.ico -text
-docs/conf/extra/proxy-html.conf.in -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
 docs/icons/alert.black.gif -text svneol=unset#image/gif
@@ -243,7 +242,6 @@ docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
-docs/man/httxt2dbm.1 -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.png -text svneol=unset#image/png
@@ -279,27 +277,6 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
-docs/manual/mod/mod_socache_dbm.html -text
-docs/manual/mod/mod_socache_dbm.html.en -text
-docs/manual/mod/mod_socache_dbm.xml -text
-docs/manual/mod/mod_socache_dbm.xml.meta -text
-docs/manual/mod/mod_socache_dc.html -text
-docs/manual/mod/mod_socache_dc.html.en -text
-docs/manual/mod/mod_socache_dc.xml -text
-docs/manual/mod/mod_socache_dc.xml.meta -text
-docs/manual/mod/mod_socache_memcache.html -text
-docs/manual/mod/mod_socache_memcache.html.en -text
-docs/manual/mod/mod_socache_memcache.xml -text
-docs/manual/mod/mod_socache_memcache.xml.meta -text
-docs/manual/mod/mod_socache_shmcb.html -text
-docs/manual/mod/mod_socache_shmcb.html.en -text
-docs/manual/mod/mod_socache_shmcb.xml -text
-docs/manual/mod/mod_socache_shmcb.xml.meta -text
-docs/manual/mod/mod_watchdog.xml.meta -text
-docs/manual/platform/rpm.html -text
-docs/manual/platform/rpm.html.en -text
-docs/manual/platform/rpm.xml -text
-docs/manual/platform/rpm.xml.meta -text
 include/apache_noprobes.h svneol=native#text/plain
 modules/cluster/mod_heartbeat.c svneol=native#text/plain
 modules/cluster/mod_heartmonitor.c svneol=native#text/plain
