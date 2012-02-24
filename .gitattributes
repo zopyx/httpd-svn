@@ -300,8 +300,6 @@ modules/proxy/proxy_util.h -text
 modules/test/mod_dialup.c svneol=native#text/plain
 modules/test/mod_policy.c -text
 os/netware/apache.xdc -text
-server/mpm/event/equeue.c svneol=native#text/plain
-server/mpm/event/equeue.h svneol=native#text/plain
 server/mpm/simple/simple_api.c svneol=native#text/plain
 server/mpm/simple/simple_children.c svneol=native#text/plain
 server/mpm/simple/simple_children.h svneol=native#text/plain
