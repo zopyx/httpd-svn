@@ -244,6 +244,7 @@ docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
+docs/manual/faq/index.html.ko.euc-kr -text
 docs/manual/faq/index.xml.ko -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.gif -text svneol=unset#image/gif
