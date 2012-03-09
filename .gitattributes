@@ -281,6 +281,14 @@ docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
 docs/manual/mod/mod_lua.html.fr -text
 docs/manual/mod/mod_lua.xml.fr -text
+docs/manual/rewrite/access.html.fr -text
+docs/manual/rewrite/access.xml.fr -text
+docs/manual/rewrite/advanced.html.fr -text
+docs/manual/rewrite/advanced.xml.fr -text
+docs/manual/rewrite/avoid.html.fr -text
+docs/manual/rewrite/avoid.xml.fr -text
+docs/manual/rewrite/htaccess.html.fr -text
+docs/manual/rewrite/htaccess.xml.fr -text
 include/apache_noprobes.h svneol=native#text/plain
 modules/cluster/mod_heartbeat.c svneol=native#text/plain
 modules/cluster/mod_heartmonitor.c svneol=native#text/plain
