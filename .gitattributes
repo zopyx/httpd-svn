@@ -283,6 +283,10 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/mod/mod_cache_socache.html -text
+docs/manual/mod/mod_cache_socache.html.en -text
+docs/manual/mod/mod_cache_socache.xml -text
+docs/manual/mod/mod_cache_socache.xml.meta -text
 docs/manual/mod/mod_lua.html.fr -text
 docs/manual/mod/mod_lua.xml.fr -text
 include/apache_noprobes.h svneol=native#text/plain
