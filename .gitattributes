@@ -1,10 +1,4 @@
 * text=auto !eol
-build/NWGNUscripts.inc -text
-build/aix/README -text
-build/aix/aixinfo -text
-build/aix/aixproto.ksh -text
-build/aix/buildaix.ksh -text
-build/aix/mkinstallp.ksh -text
 build/win32/apache.ico -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
@@ -244,14 +238,12 @@ docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
-docs/manual/faq/index.html.ko.euc-kr -text
-docs/manual/faq/index.xml.ko -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.gif -text svneol=unset#image/gif
 docs/manual/images/caching_fig1.png -text svneol=unset#image/png
 docs/manual/images/caching_fig1.tr.png -text svneol=unset#image/png
-docs/manual/images/compliance-reverse-proxy.png -text
-docs/manual/images/compliance-static.png -text
+docs/manual/images/compliance-reverse-proxy.png -text svneol=unset#image/png
+docs/manual/images/compliance-static.png -text svneol=unset#image/png
 docs/manual/images/custom_errordocs.png -text svneol=unset#image/png
 docs/manual/images/down.gif -text svneol=unset#image/gif
 docs/manual/images/favicon.ico -text
@@ -283,43 +275,7 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
-docs/manual/mod/mod_cache_socache.html -text
-docs/manual/mod/mod_cache_socache.html.en -text
-docs/manual/mod/mod_cache_socache.xml -text
-docs/manual/mod/mod_cache_socache.xml.meta -text
-docs/manual/mod/mod_lua.html.fr -text
-docs/manual/mod/mod_lua.xml.fr -text
-include/apache_noprobes.h svneol=native#text/plain
-modules/cluster/mod_heartbeat.c svneol=native#text/plain
-modules/cluster/mod_heartmonitor.c svneol=native#text/plain
-modules/debugging/mod_firehose.c -text
-modules/filters/mod_data.c -text
-modules/filters/mod_data.dsp -text
-modules/filters/mod_proxy_html.c -text
-modules/filters/mod_ratelimit.c svneol=native#text/plain
-modules/filters/mod_ratelimit.h svneol=native#text/plain
-modules/filters/mod_xml2enc.c -text
-modules/filters/mod_xml2enc.h -text
-modules/lua/test/htdocs/find_me.txt -text
-modules/proxy/mod_proxy_fdpass.c svneol=native#text/plain
-modules/proxy/mod_proxy_fdpass.h svneol=native#text/plain
-modules/proxy/mod_serf.h svneol=native#text/plain
-modules/proxy/proxy_util.h -text
-modules/test/mod_dialup.c svneol=native#text/plain
-modules/test/mod_policy.c -text
 os/netware/apache.xdc -text
-server/mpm/simple/simple_api.c svneol=native#text/plain
-server/mpm/simple/simple_children.c svneol=native#text/plain
-server/mpm/simple/simple_children.h svneol=native#text/plain
-server/mpm/simple/simple_core.c svneol=native#text/plain
-server/mpm/simple/simple_event.c svneol=native#text/plain
-server/mpm/simple/simple_event.h svneol=native#text/plain
-server/mpm/simple/simple_io.c svneol=native#text/plain
-server/mpm/simple/simple_io.h svneol=native#text/plain
-server/mpm/simple/simple_run.c svneol=native#text/plain
-server/mpm/simple/simple_run.h svneol=native#text/plain
-server/mpm/simple/simple_types.h svneol=native#text/plain
-support/firehose.c -text
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text
 support/win32/aprun.ico -text
