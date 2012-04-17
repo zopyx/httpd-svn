@@ -280,6 +280,7 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/misc/perf-scaling.xml -text
 docs/manual/programs/log_server_status.html -text
 docs/manual/programs/log_server_status.html.en -text
 docs/manual/programs/log_server_status.xml -text
