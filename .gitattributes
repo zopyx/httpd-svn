@@ -238,7 +238,6 @@ docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
-docs/manual/getting-started.html.en -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/build_a_mod_2.png -text svneol=unset#image/png
 docs/manual/images/build_a_mod_3.png -text svneol=unset#image/png
@@ -281,15 +280,6 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
-docs/manual/misc/perf-scaling.html.en -text
-docs/manual/programs/log_server_status.html -text
-docs/manual/programs/log_server_status.html.en -text
-docs/manual/programs/log_server_status.xml -text
-docs/manual/programs/log_server_status.xml.meta -text
-docs/manual/programs/split-logfile.html -text
-docs/manual/programs/split-logfile.html.en -text
-docs/manual/programs/split-logfile.xml -text
-docs/manual/programs/split-logfile.xml.meta -text
 os/netware/apache.xdc -text
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text
