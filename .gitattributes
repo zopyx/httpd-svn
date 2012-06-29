@@ -280,6 +280,8 @@ docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
 docs/manual/mod/mod_dumpio.html.fr -text
 docs/manual/mod/mod_dumpio.xml.fr -text
+docs/manual/mod/mod_log_forensic.html.fr -text
+docs/manual/mod/mod_log_forensic.xml.fr -text
 docs/manual/programs/log_server_status.html -text
 docs/manual/programs/log_server_status.xml -text
 docs/manual/programs/log_server_status.xml.meta -text
