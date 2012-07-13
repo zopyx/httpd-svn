@@ -285,7 +285,6 @@ docs/manual/mod/mod_log_forensic.xml.fr -text
 docs/manual/programs/log_server_status.html -text
 docs/manual/programs/log_server_status.xml -text
 docs/manual/programs/log_server_status.xml.meta -text
-docs/manual/programs/split-logfile.html -text
 docs/manual/programs/split-logfile.xml -text
 docs/manual/programs/split-logfile.xml.meta -text
 os/netware/apache.xdc -text
