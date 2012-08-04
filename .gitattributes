@@ -238,6 +238,10 @@ docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
+docs/manual/developer/lua.html -text
+docs/manual/developer/lua.html.en -text
+docs/manual/developer/lua.xml -text
+docs/manual/developer/lua.xml.meta -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/build_a_mod_2.png -text svneol=unset#image/png
 docs/manual/images/build_a_mod_3.png -text svneol=unset#image/png
