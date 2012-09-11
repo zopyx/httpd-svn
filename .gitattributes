@@ -278,21 +278,6 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
-docs/manual/mod/mod_dumpio.html.fr -text
-docs/manual/mod/mod_dumpio.xml.fr -text
-docs/manual/mod/mod_log_forensic.html.fr -text
-docs/manual/mod/mod_log_forensic.xml.fr -text
-docs/manual/mod/mod_proxy_fcgi.html.fr -text
-docs/manual/mod/mod_proxy_fcgi.xml.fr -text
-docs/manual/mod/mod_proxy_html.html.fr -text
-docs/manual/mod/mod_proxy_html.xml.fr -text
-docs/manual/mod/mod_session.html.fr -text
-docs/manual/mod/mod_session.xml.fr -text
-docs/manual/programs/log_server_status.html -text
-docs/manual/programs/log_server_status.xml -text
-docs/manual/programs/log_server_status.xml.meta -text
-docs/manual/programs/split-logfile.xml -text
-docs/manual/programs/split-logfile.xml.meta -text
 os/netware/apache.xdc -text
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text
