@@ -886,6 +886,7 @@ server/mpm/mpmt_os2/*.lo
 server/mpm/mpmt_os2/.deps
 server/mpm/mpmt_os2/.libs
 server/mpm/mpmt_os2/Makefile
+server/mpm/mpmt_os2/modules.mk
 server/mpm/prefork/*.la
 server/mpm/prefork/*.lo
 server/mpm/prefork/*.slo
