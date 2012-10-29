@@ -282,6 +282,8 @@ docs/manual/rewrite/proxy.html.fr -text
 docs/manual/rewrite/proxy.xml.fr -text
 docs/manual/rewrite/remapping.html.fr -text
 docs/manual/rewrite/remapping.xml.fr -text
+docs/manual/rewrite/rewritemap.html.fr -text
+docs/manual/rewrite/rewritemap.xml.fr -text
 docs/manual/socache.html.fr -text
 docs/manual/socache.xml.fr -text
 os/netware/apache.xdc -text
