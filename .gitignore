@@ -53,6 +53,7 @@ docs/conf/httpd-std.conf
 docs/conf/httpd.conf
 docs/conf/ssl-std.conf
 docs/dox
+docs/log-message-tags/list
 docs/manual/*.aux
 docs/manual/*.log
 docs/manual/*.out
