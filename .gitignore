@@ -1,5 +1,6 @@
 /*.aps
 /*.dep
+/*.kdev4
 /*.mak
 /*.plg
 /*.rc
@@ -10,6 +11,7 @@
 /*.vcproj.*
 /*.x
 /.deps
+/.kdev_include_paths
 /.libs
 /Apache.ncb
 /Apache.opt
