@@ -278,12 +278,16 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/programs/apxs.html.fr -text
+docs/manual/programs/apxs.xml.fr -text
 docs/manual/rewrite/proxy.html.fr -text
 docs/manual/rewrite/proxy.xml.fr -text
 docs/manual/rewrite/remapping.html.fr -text
 docs/manual/rewrite/remapping.xml.fr -text
 docs/manual/rewrite/rewritemap.html.fr -text
 docs/manual/rewrite/rewritemap.xml.fr -text
+docs/manual/rewrite/vhosts.html.fr -text
+docs/manual/rewrite/vhosts.xml.fr -text
 docs/manual/socache.html.fr -text
 docs/manual/socache.xml.fr -text
 os/netware/apache.xdc -text
