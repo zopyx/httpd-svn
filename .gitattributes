@@ -285,6 +285,7 @@ docs/manual/mod/mod_allowhandlers.html.en -text
 docs/manual/mod/mod_allowhandlers.xml -text
 docs/manual/mod/mod_allowhandlers.xml.meta -text
 modules/aaa/mod_allowhandlers.c -text
+modules/aaa/mod_authz_owner.h -text
 modules/arch/unix/mod_systemd.c -text
 modules/cache/cache_socache_common.h -text
 os/netware/apache.xdc -text
