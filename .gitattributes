@@ -284,6 +284,14 @@ docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
 docs/manual/misc/relevant_standards.html.fr -text
 docs/manual/misc/relevant_standards.xml.fr -text
+docs/manual/mod/mod_lbmethod_bybusyness.html.fr -text
+docs/manual/mod/mod_lbmethod_bybusyness.xml.fr -text
+docs/manual/mod/mod_lbmethod_byrequests.html.fr -text
+docs/manual/mod/mod_lbmethod_byrequests.xml.fr -text
+docs/manual/mod/mod_lbmethod_bytraffic.html.fr -text
+docs/manual/mod/mod_lbmethod_bytraffic.xml.fr -text
+docs/manual/mod/mod_lbmethod_heartbeat.html.fr -text
+docs/manual/mod/mod_lbmethod_heartbeat.xml.fr -text
 docs/manual/mod/mod_proxy_balancer.html.fr -text
 docs/manual/mod/mod_proxy_balancer.xml.fr -text
 docs/manual/mod/mpm_common.html.fr -text
