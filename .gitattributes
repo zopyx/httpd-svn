@@ -302,6 +302,8 @@ docs/manual/mod/mod_ratelimit.html.fr -text
 docs/manual/mod/mod_ratelimit.xml.fr -text
 docs/manual/mod/mod_request.html.fr -text
 docs/manual/mod/mod_request.xml.fr -text
+docs/manual/mod/mod_xml2enc.html.fr -text
+docs/manual/mod/mod_xml2enc.xml.fr -text
 docs/manual/mod/mpm_common.html.fr -text
 docs/manual/mod/mpm_common.xml.fr -text
 docs/manual/mod/prefork.html.fr -text
