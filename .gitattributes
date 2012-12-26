@@ -294,6 +294,8 @@ docs/manual/mod/mod_lbmethod_heartbeat.html.fr -text
 docs/manual/mod/mod_lbmethod_heartbeat.xml.fr -text
 docs/manual/mod/mod_nw_ssl.html.fr -text
 docs/manual/mod/mod_nw_ssl.xml.fr -text
+docs/manual/mod/mod_privileges.html.fr -text
+docs/manual/mod/mod_privileges.xml.fr -text
 docs/manual/mod/mod_proxy_balancer.html.fr -text
 docs/manual/mod/mod_proxy_balancer.xml.fr -text
 docs/manual/mod/mod_ratelimit.html.fr -text
