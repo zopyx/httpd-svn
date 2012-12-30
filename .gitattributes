@@ -288,6 +288,8 @@ docs/manual/misc/relevant_standards.html.fr -text
 docs/manual/misc/relevant_standards.xml.fr -text
 docs/manual/mod/mod_dbd.html.fr -text
 docs/manual/mod/mod_dbd.xml.fr -text
+docs/manual/mod/mod_isapi.html.fr -text
+docs/manual/mod/mod_isapi.xml.fr -text
 docs/manual/mod/mod_lbmethod_bybusyness.html.fr -text
 docs/manual/mod/mod_lbmethod_bybusyness.xml.fr -text
 docs/manual/mod/mod_lbmethod_byrequests.html.fr -text
