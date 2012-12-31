@@ -292,6 +292,8 @@ docs/manual/mod/mod_authn_anon.html.fr -text
 docs/manual/mod/mod_authn_anon.xml.fr -text
 docs/manual/mod/mod_authn_dbd.html.fr -text
 docs/manual/mod/mod_authn_dbd.xml.fr -text
+docs/manual/mod/mod_authn_dbm.html.fr -text
+docs/manual/mod/mod_authn_dbm.xml.fr -text
 docs/manual/mod/mod_dbd.html.fr -text
 docs/manual/mod/mod_dbd.xml.fr -text
 docs/manual/mod/mod_dialup.html.fr -text
