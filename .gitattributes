@@ -288,6 +288,8 @@ modules/aaa/mod_allowhandlers.c -text
 modules/aaa/mod_authz_owner.h -text
 modules/arch/unix/mod_systemd.c -text
 modules/cache/cache_socache_common.h -text
+modules/lua/lua_dbd.c -text
+modules/lua/lua_dbd.h -text
 os/netware/apache.xdc -text
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text
