@@ -300,6 +300,7 @@ modules/core/Debug
 modules/core/Makefile
 modules/core/Release
 modules/core/modules.mk
+modules/core/test/out
 modules/database/*.aps
 modules/database/*.dep
 modules/database/*.la
