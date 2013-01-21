@@ -291,6 +291,7 @@ modules/aaa/mod_authz_owner.h -text
 modules/arch/unix/mod_systemd.c -text
 modules/cache/cache_socache_common.h -text
 modules/core/mod_macro.c svneol=native#text/x-c
+modules/core/mod_macro.dsp -text
 modules/core/test/Makefile svneol=native#text/x-make
 modules/core/test/conf/inc63_1.conf svneol=native#text/x-httpd
 modules/core/test/conf/inc63_2.conf svneol=native#text/x-httpd
