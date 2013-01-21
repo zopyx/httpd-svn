@@ -286,6 +286,7 @@ docs/manual/mod/mod_allowhandlers.xml -text
 docs/manual/mod/mod_allowhandlers.xml.meta -text
 docs/manual/mod/mod_macro.html -text
 docs/manual/mod/mod_macro.html.en -text
+docs/manual/mod/mod_macro.html.fr -text svneol=unset#application/xml
 docs/manual/mod/mod_macro.xml svneol=native#text/xml
 docs/manual/mod/mod_macro.xml.fr svneol=native#text/xml
 docs/manual/mod/mod_macro.xml.meta -text
