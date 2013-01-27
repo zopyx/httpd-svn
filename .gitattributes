@@ -278,6 +278,18 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/mod/mod_cgi.html.fr -text
+docs/manual/mod/mod_cgi.xml.fr -text
+docs/manual/mod/mod_cgid.html.fr -text
+docs/manual/mod/mod_cgid.xml.fr -text
+docs/manual/mod/mod_charset_lite.html.fr -text
+docs/manual/mod/mod_charset_lite.xml.fr -text
+docs/manual/mod/mod_data.html.fr -text
+docs/manual/mod/mod_data.xml.fr -text
+docs/manual/mod/mod_ext_filter.html.fr -text
+docs/manual/mod/mod_ext_filter.xml.fr -text
+docs/manual/mod/mod_file_cache.html.fr -text
+docs/manual/mod/mod_file_cache.xml.fr -text
 os/netware/apache.xdc -text
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text
