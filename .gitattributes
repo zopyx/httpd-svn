@@ -363,7 +363,7 @@ modules/core/test/conf/test68.conf svneol=native#text/x-httpd
 modules/core/test/conf/test69.conf svneol=native#text/x-httpd
 modules/lua/lua_dbd.c -text
 modules/lua/lua_dbd.h -text
-modules/proxy/mod_proxy_websocket.dsp -text
+modules/proxy/mod_proxy_tunnel.dsp eol=crlf
 os/netware/apache.xdc -text
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text
