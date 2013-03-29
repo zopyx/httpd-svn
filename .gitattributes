@@ -304,6 +304,7 @@ docs/manual/mod/mod_log_debug.html.fr -text
 docs/manual/mod/mod_log_debug.xml.fr -text
 docs/manual/mod/mod_macro.html -text
 docs/manual/mod/mod_macro.html.en -text
+docs/manual/mod/mod_macro.html.fr -text
 docs/manual/mod/mod_macro.xml svneol=native#text/xml
 docs/manual/mod/mod_macro.xml.fr svneol=native#text/xml
 docs/manual/mod/mod_macro.xml.meta -text
