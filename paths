@@ -1,5 +1,12 @@
 M
 dir
+/httpd/httpd/branches/2.4.x/docs/manual/rewrite
+
+
+
+
+M
+dir
 /httpd/httpd/branches/2.4.x/docs/manual
 
 
@@ -7,7 +14,21 @@ dir
 
 M
 dir
+/httpd/httpd/branches/2.4.x/docs/manual/mod
+
+
+
+
+M
+dir
 /httpd/httpd/branches/2.4.x
+
+
+
+
+M
+dir
+/httpd/httpd/branches/2.4.x/docs/manual/howto
 
 
 
