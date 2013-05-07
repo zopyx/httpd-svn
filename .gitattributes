@@ -364,6 +364,8 @@ docs/manual/platform/perf-hp.html.fr -text
 docs/manual/platform/perf-hp.xml.fr -text
 docs/manual/platform/win_compiling.html.fr -text
 docs/manual/platform/win_compiling.xml.fr -text
+docs/manual/platform/windows.html.fr -text
+docs/manual/platform/windows.xml.fr -text
 modules/cache/NWGNUcach_socache -text
 modules/cache/cache_socache_common.h -text
 modules/cache/mod_cache_socache.c -text
