@@ -369,7 +369,6 @@ docs/manual/platform/windows.xml.fr -text
 modules/cache/NWGNUcach_socache -text
 modules/cache/cache_socache_common.h -text
 modules/cache/mod_cache_socache.c -text
-modules/cache/mod_cache_socache.dsp -text
 modules/core/mod_macro.c svneol=native#text/x-c
 modules/core/mod_macro.dsp -text
 modules/core/test/Makefile svneol=native#text/x-make
