@@ -280,9 +280,6 @@ docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
 docs/manual/mod/mod_macro.xml svneol=native#text/xml
 docs/manual/mod/mod_macro.xml.fr svneol=native#text/xml
-modules/cache/NWGNUcach_socache -text
-modules/cache/cache_socache_common.h -text
-modules/cache/mod_cache_socache.c -text
 modules/core/mod_macro.c svneol=native#text/x-c
 modules/core/mod_macro.dsp -text
 modules/core/test/Makefile svneol=native#text/x-make
@@ -357,8 +354,6 @@ modules/core/test/conf/test66.conf svneol=native#text/x-httpd
 modules/core/test/conf/test67.conf svneol=native#text/x-httpd
 modules/core/test/conf/test68.conf svneol=native#text/x-httpd
 modules/core/test/conf/test69.conf svneol=native#text/x-httpd
-modules/lua/lua_dbd.c -text
-modules/lua/lua_dbd.h -text
 os/netware/apache.xdc -text
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text
