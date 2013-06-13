@@ -280,6 +280,7 @@ docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
 docs/manual/mod/mod_macro.xml svneol=native#text/xml
 docs/manual/mod/mod_macro.xml.fr svneol=native#text/xml
+docs/manual/mod/mod_proxy_wstunnel.xml svneol=native#text/xml
 modules/core/mod_macro.c svneol=native#text/x-c
 modules/core/mod_macro.dsp -text
 modules/core/test/Makefile svneol=native#text/x-make
