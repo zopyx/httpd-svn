@@ -354,6 +354,8 @@ modules/core/test/conf/test66.conf svneol=native#text/x-httpd
 modules/core/test/conf/test67.conf svneol=native#text/x-httpd
 modules/core/test/conf/test68.conf svneol=native#text/x-httpd
 modules/core/test/conf/test69.conf svneol=native#text/x-httpd
+modules/proxy/NWGNUproxywstunnel -text
+modules/proxy/mod_proxy_wstunnel.dsp eol=crlf
 os/netware/apache.xdc -text
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text
