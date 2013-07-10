@@ -1,4 +1,5 @@
 * text=auto !eol
+/THIS_BRANCH_IS_CLOSED_TO_DEVELOPMENT_AND_MAINTENANCE -text
 /apachenw.mcp.zip -text
 build/win32/apache.ico -text
 docs/docroot/apache_pb.gif -text svneol=unset#image/gif
