@@ -280,11 +280,13 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/mod/mod_authnz_fcgi.xml -text
 docs/manual/mod/mod_macro.xml svneol=native#text/xml
 docs/manual/mod/mod_macro.xml.fr svneol=native#text/xml
 docs/manual/mod/mod_proxy_wstunnel.xml svneol=native#text/xml
 docs/manual/mod/mod_proxy_wstunnel.xml.meta -text svneol=native#application/xml
 include/util_fcgi.h -text
+modules/aaa/mod_authnz_fcgi.c -text
 modules/core/mod_macro.c svneol=native#text/x-c
 modules/core/test/Makefile svneol=native#text/x-make
 modules/core/test/conf/inc63_1.conf svneol=native#text/x-httpd
