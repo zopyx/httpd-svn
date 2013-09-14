@@ -279,6 +279,7 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
+include/ap_skiplist.h -text
 modules/core/mod_macro.c svneol=native#text/x-c
 modules/core/test/Makefile svneol=native#text/x-make
 modules/core/test/conf/inc63_1.conf svneol=native#text/x-httpd
@@ -354,6 +355,7 @@ modules/core/test/conf/test68.conf svneol=native#text/x-httpd
 modules/core/test/conf/test69.conf svneol=native#text/x-httpd
 modules/proxy/mod_proxy_wstunnel.dsp eol=crlf
 os/netware/apache.xdc -text
+server/skiplist.c -text
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text
 support/win32/aprun.ico -text
