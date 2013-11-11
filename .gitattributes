@@ -238,6 +238,8 @@ docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
+docs/manual/howto/access.html.fr -text
+docs/manual/howto/access.xml.fr -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/build_a_mod_2.png -text svneol=unset#image/png
 docs/manual/images/build_a_mod_3.png -text svneol=unset#image/png
