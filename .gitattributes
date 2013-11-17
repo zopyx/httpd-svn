@@ -240,6 +240,8 @@ docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
 docs/manual/compliance.html.fr -text
 docs/manual/compliance.xml.fr -text
+docs/manual/getting-started.html.fr -text
+docs/manual/getting-started.xml.fr -text
 docs/manual/howto/access.html.fr -text
 docs/manual/howto/access.xml.fr -text
 docs/manual/howto/index.html.fr -text
