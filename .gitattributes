@@ -296,6 +296,8 @@ docs/manual/mod/directive-dict.html.fr -text
 docs/manual/mod/directive-dict.xml.fr -text
 docs/manual/mod/directives.html.fr -text
 docs/manual/mod/directives.xml.fr -text
+docs/manual/mod/mod_allowmethods.html.fr -text
+docs/manual/mod/mod_allowmethods.xml.fr -text
 docs/manual/mod/mod_auth_form.html.fr -text
 docs/manual/mod/mod_auth_form.xml.fr -text
 docs/manual/socache.html.fr -text
