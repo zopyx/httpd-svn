@@ -238,14 +238,6 @@ docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
-docs/manual/compliance.html.fr -text
-docs/manual/compliance.xml.fr -text
-docs/manual/getting-started.html.fr -text
-docs/manual/getting-started.xml.fr -text
-docs/manual/howto/access.html.fr -text
-docs/manual/howto/access.xml.fr -text
-docs/manual/howto/index.html.fr -text
-docs/manual/howto/index.xml.fr -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/build_a_mod_2.png -text svneol=unset#image/png
 docs/manual/images/build_a_mod_3.png -text svneol=unset#image/png
@@ -288,36 +280,6 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
-docs/manual/misc/password_encryptions.html.fr -text
-docs/manual/misc/password_encryptions.xml.fr -text
-docs/manual/misc/relevant_standards.html.fr -text
-docs/manual/misc/relevant_standards.xml.fr -text
-docs/manual/mod/directive-dict.html.fr -text
-docs/manual/mod/directive-dict.xml.fr -text
-docs/manual/mod/directives.html.fr -text
-docs/manual/mod/directives.xml.fr -text
-docs/manual/mod/mod_allowmethods.html.fr -text
-docs/manual/mod/mod_allowmethods.xml.fr -text
-docs/manual/mod/mod_auth_form.html.fr -text
-docs/manual/mod/mod_auth_form.xml.fr -text
-docs/manual/mod/mod_authn_anon.html.fr -text
-docs/manual/mod/mod_authn_anon.xml.fr -text
-docs/manual/mod/mod_authn_dbd.html.fr -text
-docs/manual/mod/mod_authn_dbd.xml.fr -text
-docs/manual/mod/mod_authn_dbm.html.fr -text
-docs/manual/mod/mod_authn_dbm.xml.fr -text
-docs/manual/mod/mod_authn_socache.html.fr -text svneol=unset#application/xml
-docs/manual/mod/mod_authn_socache.xml.fr -text svneol=unset#application/xml
-docs/manual/mod/mod_authz_core.html.fr -text svneol=unset#application/xml
-docs/manual/mod/mod_authz_core.xml.fr -text svneol=unset#application/xml
-docs/manual/mod/mod_authz_dbd.html.fr -text svneol=unset#application/xml
-docs/manual/mod/mod_authz_dbd.xml.fr -text svneol=unset#application/xml
-docs/manual/mod/mod_authz_dbm.html.fr -text svneol=unset#application/xml
-docs/manual/mod/mod_authz_dbm.xml.fr -text svneol=unset#application/xml
-docs/manual/mod/mod_authz_groupfile.html.fr -text svneol=unset#application/xml
-docs/manual/mod/mod_authz_groupfile.xml.fr -text svneol=unset#application/xml
-docs/manual/socache.html.fr -text
-docs/manual/socache.xml.fr -text
 include/util_fcgi.h -text
 modules/core/mod_macro.c svneol=native#text/x-c
 modules/core/test/Makefile svneol=native#text/x-make
