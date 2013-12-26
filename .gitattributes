@@ -308,6 +308,8 @@ docs/manual/mod/mod_authn_dbm.html.fr -text
 docs/manual/mod/mod_authn_dbm.xml.fr -text
 docs/manual/mod/mod_authn_socache.html.fr -text svneol=unset#application/xml
 docs/manual/mod/mod_authn_socache.xml.fr -text svneol=unset#application/xml
+docs/manual/mod/mod_authz_core.html.fr -text svneol=unset#application/xml
+docs/manual/mod/mod_authz_core.xml.fr -text svneol=unset#application/xml
 docs/manual/socache.html.fr -text
 docs/manual/socache.xml.fr -text
 include/util_fcgi.h -text
