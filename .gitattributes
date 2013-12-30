@@ -289,7 +289,6 @@ docs/manual/mod/mod_cgi.xml.fr -text svneol=unset#application/xml
 docs/manual/mod/mod_cgid.html.fr -text svneol=unset#application/xml
 docs/manual/mod/mod_cgid.xml.fr -text svneol=unset#application/xml
 docs/manual/mod/mod_charset_lite.html.fr -text svneol=unset#application/xml
-docs/manual/mod/mod_charset_lite.xml.fr -text svneol=unset#application/xml
 docs/manual/mod/mod_data.html.fr -text svneol=unset#application/xml
 docs/manual/mod/mod_data.xml.fr -text svneol=unset#application/xml
 docs/manual/mod/mod_dav.html.fr -text svneol=unset#application/xml
