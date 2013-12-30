@@ -292,8 +292,12 @@ docs/manual/mod/mod_charset_lite.html.fr -text svneol=unset#application/xml
 docs/manual/mod/mod_charset_lite.xml.fr -text svneol=unset#application/xml
 docs/manual/mod/mod_data.html.fr -text svneol=unset#application/xml
 docs/manual/mod/mod_data.xml.fr -text svneol=unset#application/xml
+docs/manual/mod/mod_dav.html.fr -text svneol=unset#application/xml
+docs/manual/mod/mod_dav.xml.fr -text svneol=unset#application/xml
 docs/manual/mod/mod_dav_fs.html.fr -text svneol=unset#application/xml
 docs/manual/mod/mod_dav_fs.xml.fr -text svneol=unset#application/xml
+docs/manual/mod/mod_dav_lock.html.fr -text svneol=unset#application/xml
+docs/manual/mod/mod_dav_lock.xml.fr -text svneol=unset#application/xml
 include/util_fcgi.h -text
 modules/core/mod_macro.c svneol=native#text/x-c
 modules/core/test/Makefile svneol=native#text/x-make
