@@ -284,6 +284,8 @@ docs/manual/mod/mod_cache_socache.html.fr -text svneol=unset#application/xml
 docs/manual/mod/mod_cache_socache.xml.fr -text svneol=unset#application/xml
 docs/manual/mod/mod_cern_meta.html.fr -text svneol=unset#application/xml
 docs/manual/mod/mod_cern_meta.xml.fr -text svneol=unset#application/xml
+docs/manual/mod/mod_cgi.html.fr -text svneol=unset#application/xml
+docs/manual/mod/mod_cgi.xml.fr -text svneol=unset#application/xml
 docs/manual/mod/mod_cgid.html.fr -text svneol=unset#application/xml
 docs/manual/mod/mod_cgid.xml.fr -text svneol=unset#application/xml
 include/util_fcgi.h -text
