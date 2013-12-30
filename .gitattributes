@@ -290,6 +290,8 @@ docs/manual/mod/mod_cgid.html.fr -text svneol=unset#application/xml
 docs/manual/mod/mod_cgid.xml.fr -text svneol=unset#application/xml
 docs/manual/mod/mod_charset_lite.html.fr -text svneol=unset#application/xml
 docs/manual/mod/mod_charset_lite.xml.fr -text svneol=unset#application/xml
+docs/manual/mod/mod_data.html.fr -text svneol=unset#application/xml
+docs/manual/mod/mod_data.xml.fr -text svneol=unset#application/xml
 include/util_fcgi.h -text
 modules/core/mod_macro.c svneol=native#text/x-c
 modules/core/test/Makefile svneol=native#text/x-make
