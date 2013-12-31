@@ -299,6 +299,8 @@ docs/manual/mod/mod_dav_lock.html.fr -text svneol=unset#application/xml
 docs/manual/mod/mod_dav_lock.xml.fr -text svneol=unset#application/xml
 docs/manual/mod/mod_dbd.html.fr -text svneol=unset#application/xml
 docs/manual/mod/mod_dbd.xml.fr -text svneol=unset#application/xml
+docs/manual/mod/mod_dialup.html.fr -text svneol=unset#application/xml
+docs/manual/mod/mod_dialup.xml.fr -text svneol=unset#application/xml
 include/util_fcgi.h -text
 modules/core/mod_macro.c svneol=native#text/x-c
 modules/core/test/Makefile svneol=native#text/x-make
