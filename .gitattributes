@@ -301,6 +301,12 @@ docs/manual/mod/mod_dbd.html.fr -text
 docs/manual/mod/mod_dbd.xml.fr -text
 docs/manual/mod/mod_dialup.html.fr -text
 docs/manual/mod/mod_dialup.xml.fr -text
+docs/manual/mod/mod_example.html.fr -text
+docs/manual/mod/mod_example.xml.fr -text
+docs/manual/mod/mod_ext_filter.html.fr -text
+docs/manual/mod/mod_ext_filter.xml.fr -text
+docs/manual/mod/mod_file_cache.html.fr -text
+docs/manual/mod/mod_file_cache.xml.fr -text
 include/util_fcgi.h -text
 modules/core/mod_macro.c svneol=native#text/x-c
 modules/core/test/Makefile svneol=native#text/x-make
