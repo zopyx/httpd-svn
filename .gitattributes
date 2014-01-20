@@ -280,33 +280,6 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
-docs/manual/mod/mod_cache_socache.html.fr -text
-docs/manual/mod/mod_cache_socache.xml.fr -text
-docs/manual/mod/mod_cern_meta.html.fr -text
-docs/manual/mod/mod_cern_meta.xml.fr -text
-docs/manual/mod/mod_cgi.html.fr -text
-docs/manual/mod/mod_cgi.xml.fr -text
-docs/manual/mod/mod_cgid.html.fr -text
-docs/manual/mod/mod_cgid.xml.fr -text
-docs/manual/mod/mod_charset_lite.html.fr -text
-docs/manual/mod/mod_data.html.fr -text
-docs/manual/mod/mod_data.xml.fr -text
-docs/manual/mod/mod_dav.html.fr -text
-docs/manual/mod/mod_dav.xml.fr -text
-docs/manual/mod/mod_dav_fs.html.fr -text
-docs/manual/mod/mod_dav_fs.xml.fr -text
-docs/manual/mod/mod_dav_lock.html.fr -text
-docs/manual/mod/mod_dav_lock.xml.fr -text
-docs/manual/mod/mod_dbd.html.fr -text
-docs/manual/mod/mod_dbd.xml.fr -text
-docs/manual/mod/mod_dialup.html.fr -text
-docs/manual/mod/mod_dialup.xml.fr -text
-docs/manual/mod/mod_example.html.fr -text
-docs/manual/mod/mod_example.xml.fr -text
-docs/manual/mod/mod_ext_filter.html.fr -text
-docs/manual/mod/mod_ext_filter.xml.fr -text
-docs/manual/mod/mod_file_cache.html.fr -text
-docs/manual/mod/mod_file_cache.xml.fr -text
 include/util_fcgi.h -text
 modules/core/mod_macro.c svneol=native#text/x-c
 modules/core/test/Makefile svneol=native#text/x-make
