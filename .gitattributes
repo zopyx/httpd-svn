@@ -259,6 +259,7 @@ docs/manual/images/mod_filter_new.gif -text svneol=unset#image/gif
 docs/manual/images/mod_filter_new.png -text svneol=unset#image/png
 docs/manual/images/mod_filter_new.tr.png -text svneol=unset#image/png
 docs/manual/images/mod_filter_old.gif -text svneol=unset#image/gif
+docs/manual/images/mod_filter_old.png -text svneol=unset#image/png
 docs/manual/images/mod_rewrite_fig1.gif -text svneol=unset#image/gif
 docs/manual/images/mod_rewrite_fig1.png -text svneol=unset#image/png
 docs/manual/images/mod_rewrite_fig2.gif -text svneol=unset#image/gif
