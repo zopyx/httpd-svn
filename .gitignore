@@ -73,6 +73,8 @@ docs/manual/platform/*.aux
 docs/manual/platform/*.tex
 docs/manual/programs/*.aux
 docs/manual/programs/*.tex
+docs/manual/rewrite/*.aux
+docs/manual/rewrite/*.tex
 docs/manual/ssl/*.aux
 docs/manual/ssl/*.tex
 docs/manual/style/_generated
