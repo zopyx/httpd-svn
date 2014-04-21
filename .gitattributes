@@ -358,7 +358,14 @@ modules/core/test/conf/test68.conf svneol=native#text/x-httpd
 modules/core/test/conf/test69.conf svneol=native#text/x-httpd
 modules/loggers/mod_syslog.c -text
 modules/proxy/mod_proxy_wstunnel.dsp eol=crlf
+modules/ssl/mod_ssl_ct.c -text
 modules/ssl/mod_ssl_openssl.h -text
+modules/ssl/ssl_ct_log_config.c -text
+modules/ssl/ssl_ct_log_config.h -text
+modules/ssl/ssl_ct_sct.c -text
+modules/ssl/ssl_ct_sct.h -text
+modules/ssl/ssl_ct_util.c -text
+modules/ssl/ssl_ct_util.h -text
 os/netware/apache.xdc -text
 server/util_fcgi.c -text
 support/win32/ApacheMonitor.ico -text
