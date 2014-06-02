@@ -10,9 +10,11 @@
 /*.vcproj
 /*.vcproj.*
 /*.x
+/.cproject
 /.deps
 /.kdev_include_paths
 /.libs
+/.project
 /Apache.ncb
 /Apache.opt
 /Apache.sln
