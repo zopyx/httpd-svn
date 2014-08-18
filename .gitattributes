@@ -285,6 +285,7 @@ docs/manual/mod/mod_dumpio.html.fr -text
 docs/manual/mod/mod_dumpio.xml.fr -text
 docs/manual/mod/mod_journald.html.en -text
 docs/manual/mod/mod_journald.xml -text
+docs/manual/mod/mod_systemd.xml -text svneol=unset#application/xml
 include/util_fcgi.h -text
 modules/aaa/mod_authnz_fcgi.dsp -text
 modules/core/mod_macro.c svneol=native#text/x-c
