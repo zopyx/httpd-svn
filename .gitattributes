@@ -281,11 +281,8 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
-docs/manual/mod/mod_dumpio.html.fr -text
-docs/manual/mod/mod_dumpio.xml.fr -text
-docs/manual/mod/mod_journald.html.en -text
-docs/manual/mod/mod_journald.xml -text
-docs/manual/mod/mod_systemd.xml -text
+docs/manual/mod/mod_systemd.html.en -text
+docs/manual/mod/mod_systemd.xml.meta -text
 include/util_fcgi.h -text
 modules/aaa/mod_authnz_fcgi.dsp -text
 modules/core/mod_macro.c svneol=native#text/x-c
