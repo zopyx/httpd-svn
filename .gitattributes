@@ -368,6 +368,13 @@ modules/ssl/ssl_ct_sct.h -text
 modules/ssl/ssl_ct_util.c -text
 modules/ssl/ssl_ct_util.h -text
 os/netware/apache.xdc -text
+server/mpm/motorz/MOTORZ.README -text
+server/mpm/motorz/Makefile.in -text
+server/mpm/motorz/config.m4 -text
+server/mpm/motorz/config3.m4 -text
+server/mpm/motorz/modules.mk -text
+server/mpm/motorz/motorz.c -text
+server/mpm/motorz/mpm_default.h -text
 server/util_fcgi.c -text
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text

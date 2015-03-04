@@ -887,13 +887,6 @@ server/mpm/event/.deps
 server/mpm/event/.libs
 server/mpm/event/Makefile
 server/mpm/event/modules.mk
-server/mpm/eventopt/*.la
-server/mpm/eventopt/*.lo
-server/mpm/eventopt/*.slo
-server/mpm/eventopt/.deps
-server/mpm/eventopt/.libs
-server/mpm/eventopt/Makefile
-server/mpm/eventopt/modules.mk
 server/mpm/mpmt_os2/*.la
 server/mpm/mpmt_os2/*.lo
 server/mpm/mpmt_os2/.deps
