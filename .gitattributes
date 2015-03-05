@@ -372,7 +372,6 @@ server/mpm/motorz/MOTORZ.README -text
 server/mpm/motorz/Makefile.in -text
 server/mpm/motorz/config.m4 -text
 server/mpm/motorz/config3.m4 -text
-server/mpm/motorz/modules.mk -text
 server/mpm/motorz/motorz.c -text
 server/mpm/motorz/mpm_default.h -text
 server/util_fcgi.c -text
