@@ -282,7 +282,6 @@ docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
 include/util_fcgi.h -text
-modules/aaa/mod_authnz_fcgi.dsp -text
 modules/core/mod_macro.c svneol=native#text/x-c
 modules/core/test/Makefile svneol=native#text/x-make
 modules/core/test/conf/inc63_1.conf svneol=native#text/x-httpd
@@ -358,7 +357,6 @@ modules/core/test/conf/test68.conf svneol=native#text/x-httpd
 modules/core/test/conf/test69.conf svneol=native#text/x-httpd
 modules/loggers/mod_journald.c -text
 modules/loggers/mod_syslog.c -text
-modules/proxy/mod_proxy_wstunnel.dsp eol=crlf
 modules/ssl/mod_ssl_ct.c -text
 modules/ssl/mod_ssl_openssl.h -text
 modules/ssl/ssl_ct_log_config.c -text
