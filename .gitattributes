@@ -280,6 +280,7 @@ docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
 include/util_fcgi.h -text
+modules/aaa/mod_authz_owner.h -text
 modules/core/mod_macro.c svneol=native#text/x-c
 modules/core/test/Makefile svneol=native#text/x-make
 modules/core/test/conf/inc63_1.conf svneol=native#text/x-httpd
