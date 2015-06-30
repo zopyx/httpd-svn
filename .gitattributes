@@ -355,6 +355,351 @@ modules/core/test/conf/test66.conf svneol=native#text/x-httpd
 modules/core/test/conf/test67.conf svneol=native#text/x-httpd
 modules/core/test/conf/test68.conf svneol=native#text/x-httpd
 modules/core/test/conf/test69.conf svneol=native#text/x-httpd
+modules/http2/AUTHORS -text
+modules/http2/COPYING -text
+modules/http2/ChangeLog -text
+modules/http2/DISCUSS -text
+modules/http2/INSTALL -text
+modules/http2/LICENSE -text
+modules/http2/Makefile.am -text
+modules/http2/NEWS -text
+modules/http2/README -text
+modules/http2/README.md -text
+modules/http2/configure.ac -text
+modules/http2/m4/ax_check_compile_flag.m4 -text
+modules/http2/m4/h2.m4 -text
+modules/http2/mod-h2.xcodeproj/project.pbxproj -text
+modules/http2/mod-h2.xcodeproj/project.xcworkspace/contents.xcworkspacedata -text svneol=unset#application/xml
+modules/http2/mod-h2.xcodeproj/project.xcworkspace/xcshareddata/mod-h2.xccheckout -text svneol=unset#application/xml
+modules/http2/mod-h2.xcodeproj/xcuserdata/sei.xcuserdatad/xcschemes/mod_h2[!!-~]make.xcscheme -text svneol=unset#application/xml
+modules/http2/mod-h2.xcodeproj/xcuserdata/sei.xcuserdatad/xcschemes/xcschememanagement.plist -text svneol=unset#application/xml
+modules/http2/mod_h2/Makefile.am -text
+modules/http2/mod_h2/h2_alpn.c -text
+modules/http2/mod_h2/h2_alpn.h -text
+modules/http2/mod_h2/h2_alt_svc.c -text
+modules/http2/mod_h2/h2_alt_svc.h -text
+modules/http2/mod_h2/h2_config.c -text
+modules/http2/mod_h2/h2_config.h -text
+modules/http2/mod_h2/h2_conn.c -text
+modules/http2/mod_h2/h2_conn.h -text
+modules/http2/mod_h2/h2_conn_io.c -text
+modules/http2/mod_h2/h2_conn_io.h -text
+modules/http2/mod_h2/h2_ctx.c -text
+modules/http2/mod_h2/h2_ctx.h -text
+modules/http2/mod_h2/h2_from_h1.c -text
+modules/http2/mod_h2/h2_from_h1.h -text
+modules/http2/mod_h2/h2_h2.c -text
+modules/http2/mod_h2/h2_h2.h -text
+modules/http2/mod_h2/h2_io.c -text
+modules/http2/mod_h2/h2_io.h -text
+modules/http2/mod_h2/h2_io_set.c -text
+modules/http2/mod_h2/h2_io_set.h -text
+modules/http2/mod_h2/h2_mplx.c -text
+modules/http2/mod_h2/h2_mplx.h -text
+modules/http2/mod_h2/h2_private.h -text
+modules/http2/mod_h2/h2_request.c -text
+modules/http2/mod_h2/h2_request.h -text
+modules/http2/mod_h2/h2_response.c -text
+modules/http2/mod_h2/h2_response.h -text
+modules/http2/mod_h2/h2_session.c -text
+modules/http2/mod_h2/h2_session.h -text
+modules/http2/mod_h2/h2_stream.c -text
+modules/http2/mod_h2/h2_stream.h -text
+modules/http2/mod_h2/h2_stream_set.c -text
+modules/http2/mod_h2/h2_stream_set.h -text
+modules/http2/mod_h2/h2_task.c -text
+modules/http2/mod_h2/h2_task.h -text
+modules/http2/mod_h2/h2_task_input.c -text
+modules/http2/mod_h2/h2_task_input.h -text
+modules/http2/mod_h2/h2_task_output.c -text
+modules/http2/mod_h2/h2_task_output.h -text
+modules/http2/mod_h2/h2_task_queue.c -text
+modules/http2/mod_h2/h2_task_queue.h -text
+modules/http2/mod_h2/h2_to_h1.c -text
+modules/http2/mod_h2/h2_to_h1.h -text
+modules/http2/mod_h2/h2_upgrade.c -text
+modules/http2/mod_h2/h2_upgrade.h -text
+modules/http2/mod_h2/h2_util.c -text
+modules/http2/mod_h2/h2_util.h -text
+modules/http2/mod_h2/h2_version.h.in -text
+modules/http2/mod_h2/h2_worker.c -text
+modules/http2/mod_h2/h2_worker.h -text
+modules/http2/mod_h2/h2_workers.c -text
+modules/http2/mod_h2/h2_workers.h -text
+modules/http2/mod_h2/m4/h2.m4 -text
+modules/http2/mod_h2/mod_h2.c -text
+modules/http2/mod_h2/mod_h2.h -text
+modules/http2/sandbox/Makefile.am -text
+modules/http2/sandbox/httpd/Makefile -text
+modules/http2/sandbox/httpd/get-openssl-latest.sh -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/Makefile -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/Makefile.in -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/NWGNUmakefile -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/README -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/README.dsov.fig -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/README.dsov.ps -text svneol=unset#application/postscript
+modules/http2/sandbox/httpd/mod_ssl-alpn/config.m4 -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/mod_ssl.c -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/mod_ssl.dsp -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/mod_ssl.h -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/modules.mk -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/ssl_engine_config.c -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/ssl_engine_init.c -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/ssl_engine_io.c -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/ssl_engine_kernel.c -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/ssl_engine_log.c -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/ssl_engine_mutex.c -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/ssl_engine_ocsp.c -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/ssl_engine_pphrase.c -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/ssl_engine_rand.c -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/ssl_engine_vars.c -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/ssl_private.h -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/ssl_scache.c -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/ssl_util.c -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/ssl_util_ocsp.c -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/ssl_util_ssl.c -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/ssl_util_ssl.h -text
+modules/http2/sandbox/httpd/mod_ssl-alpn/ssl_util_stapling.c -text
+modules/http2/sandbox/httpd/packages/pcre-8.36.tar.gz -text svneol=unset#application/x-gzip
+modules/http2/sandbox/httpd/patches/httpd-2.4.12-alpn-v5.patch -text
+modules/http2/sandbox/httpd/patches/httpd-2.4.x-alpn-v4.patch -text
+modules/http2/sandbox/httpd/patches/httpd-alpn-v4-v5.patch -text
+modules/http2/sandbox/httpd/patches/httpd-npn.unified.diff.patch -text
+modules/http2/sandbox/httpd/patches/openssl-1.0.2-alpn.patch -text
+modules/http2/sandbox/httpd/patches/sni_misdirect.patch -text
+modules/http2/sandbox/nghttp2/Makefile -text
+modules/http2/sandbox/test/Makefile -text
+modules/http2/sandbox/test/bin/php-wrapper -text
+modules/http2/sandbox/test/bin/testrun -text
+modules/http2/sandbox/test/clients/Makefile -text
+modules/http2/sandbox/test/conf/httpd.conf -text
+modules/http2/sandbox/test/conf/mods-available/mpm_event.load -text
+modules/http2/sandbox/test/conf/mods-available/mpm_prefork.load -text
+modules/http2/sandbox/test/conf/mods-available/mpm_worker.load -text
+modules/http2/sandbox/test/conf/modules.conf -text
+modules/http2/sandbox/test/conf/sites/aaa-noh2.example.org.conf -text
+modules/http2/sandbox/test/conf/sites/test-ser.example.org.conf -text
+modules/http2/sandbox/test/conf/sites/test.example.org.conf -text
+modules/http2/sandbox/test/conf/ssl/ca.pem -text
+modules/http2/sandbox/test/conf/ssl/cacerts.pem -text
+modules/http2/sandbox/test/conf/ssl/extensions.conf -text
+modules/http2/sandbox/test/conf/ssl/mod-h2.greenbytes.de.pem -text
+modules/http2/sandbox/test/conf/ssl/noh2.example.org.x509.input -text
+modules/http2/sandbox/test/conf/ssl/test-ser.example.org.x509.input -text
+modules/http2/sandbox/test/conf/ssl/test.example.org.x509.input -text
+modules/http2/sandbox/test/htdocs/test.example.org/001.html -text
+modules/http2/sandbox/test/htdocs/test.example.org/002.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/003.html -text
+modules/http2/sandbox/test/htdocs/test.example.org/003/003_img.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004.html -text
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_002.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_003.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_004.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_005.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_006.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_007.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_008.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_009.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_010.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_011.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_012.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_013.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_014.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_015.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_016.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_017.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_018.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_019.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_020.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_021.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_022.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_023.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_024.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_025.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_026.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_027.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_028.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_029.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_030.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_031.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_032.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_033.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_034.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_035.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_036.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_037.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_038.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_039.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_040.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_041.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_042.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_043.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_044.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_045.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_046.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_047.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_048.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_049.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_050.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_051.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_052.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_053.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_054.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_055.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_056.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_057.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_058.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_059.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_060.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_061.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_062.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_063.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_064.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_065.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_066.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_067.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_068.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_069.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_070.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_071.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_072.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_073.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_074.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_075.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_076.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_077.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_078.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_079.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_080.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_081.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_082.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_083.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_084.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_085.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_086.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_087.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_088.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_089.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_090.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_091.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_092.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_093.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_094.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_095.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_096.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_097.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_098.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_099.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_100.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_101.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_102.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_103.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_104.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_105.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_106.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_107.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_108.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_109.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_110.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_111.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_112.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_113.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_114.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_115.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_116.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_117.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_118.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_119.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_120.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_121.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_122.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_123.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_124.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_125.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_126.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_127.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_128.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_129.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_130.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_131.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_132.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_133.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_134.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_135.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_136.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_137.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_138.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_139.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_140.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_141.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_142.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_143.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_144.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_145.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_146.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_147.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_148.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_149.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_150.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_151.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_152.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_153.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_154.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_155.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_156.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_157.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_158.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_159.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_160.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_161.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_162.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_163.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_164.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_165.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_166.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_167.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_168.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_169.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_170.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_171.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_172.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_173.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_174.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_175.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_176.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_177.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_178.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_179.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/004/gophertiles_180.jpg -text svneol=unset#image/jpeg
+modules/http2/sandbox/test/htdocs/test.example.org/005.txt -text
+modules/http2/sandbox/test/htdocs/test.example.org/006.html -text
+modules/http2/sandbox/test/htdocs/test.example.org/006/006.css -text
+modules/http2/sandbox/test/htdocs/test.example.org/006/006.js -text
+modules/http2/sandbox/test/htdocs/test.example.org/007.html -text
+modules/http2/sandbox/test/htdocs/test.example.org/007/007.py -text
+modules/http2/sandbox/test/htdocs/test.example.org/009.py -text
+modules/http2/sandbox/test/htdocs/test.example.org/files/empty.txt -text
+modules/http2/sandbox/test/htdocs/test.example.org/funky.png -text svneol=unset#image/png
+modules/http2/sandbox/test/htdocs/test.example.org/hello.py -text
+modules/http2/sandbox/test/htdocs/test.example.org/index.html -text
+modules/http2/sandbox/test/htdocs/test.example.org/info.php -text
+modules/http2/sandbox/test/htdocs/test.example.org/necho.py -text
+modules/http2/sandbox/test/htdocs/test.example.org/sei.png -text svneol=unset#image/png
+modules/http2/sandbox/test/htdocs/test.example.org/upload.py -text
+modules/http2/sandbox/test/htdocs/test.example.org/xxx-1.0.2a.tar.gz -text svneol=unset#application/x-gzip
+modules/http2/sandbox/test/load-urls-1.txt -text
+modules/http2/sandbox/test/test_alt_host.sh -text
+modules/http2/sandbox/test/test_common.sh -text
+modules/http2/sandbox/test/test_curl_altsvc.sh -text
+modules/http2/sandbox/test/test_curl_get.sh -text
+modules/http2/sandbox/test/test_curl_post.sh -text
+modules/http2/sandbox/test/test_nghttp_get.sh -text
+modules/http2/sandbox/test/test_nghttp_post.sh -text
+modules/http2/setup/Makefile.am -text
+modules/http2/setup/h2.conf -text
+modules/http2/setup/h2.load -text
+modules/http2/setup/install-config.sh -text
 modules/loggers/mod_journald.c -text
 modules/loggers/mod_syslog.c -text
 modules/ssl/mod_ssl_ct.c -text
