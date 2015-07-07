@@ -356,7 +356,6 @@ modules/core/test/conf/test67.conf svneol=native#text/x-httpd
 modules/core/test/conf/test68.conf svneol=native#text/x-httpd
 modules/core/test/conf/test69.conf svneol=native#text/x-httpd
 modules/http2/AUTHORS -text
-modules/http2/COPYING -text
 modules/http2/ChangeLog -text
 modules/http2/DISCUSS -text
 modules/http2/INSTALL -text
