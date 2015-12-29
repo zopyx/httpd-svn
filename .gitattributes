@@ -290,6 +290,7 @@ modules/http2/h2_filter.h -text
 modules/http2/h2_push.c -text
 modules/http2/h2_push.h -text
 modules/http2/mod_http2.h -text
+modules/proxy/mod_proxy_hcheck.c -text
 os/netware/apache.xdc -text
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text
