@@ -281,7 +281,10 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/mod/mod_proxy_hcheck.html -text
+docs/manual/mod/mod_proxy_hcheck.html.en -text svneol=unset#application/xml
 docs/manual/mod/mod_proxy_hcheck.xml -text svneol=unset#application/xml
+docs/manual/mod/mod_proxy_hcheck.xml.meta -text svneol=unset#application/xml
 modules/http2/h2_bucket_eoc.c -text
 modules/http2/h2_bucket_eoc.h -text
 modules/http2/h2_bucket_eos.c -text
