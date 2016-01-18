@@ -283,8 +283,11 @@ modules/http2/h2_bucket_eoc.c -text
 modules/http2/h2_bucket_eoc.h -text
 modules/http2/h2_bucket_eos.c -text
 modules/http2/h2_bucket_eos.h -text
+modules/http2/h2_filter.c -text
+modules/http2/h2_filter.h -text
 modules/http2/h2_push.c -text
 modules/http2/h2_push.h -text
+modules/http2/mod_http2.h -text
 os/netware/apache.xdc -text
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text
