@@ -256,6 +256,7 @@ docs/manual/images/down.gif -text svneol=unset#image/gif
 docs/manual/images/favicon.ico -text
 docs/manual/images/feather.gif -text svneol=unset#image/gif
 docs/manual/images/feather.png -text svneol=unset#image/png
+docs/manual/images/feather_old.gif -text svneol=unset#image/gif
 docs/manual/images/feather_old.png -text svneol=unset#image/png
 docs/manual/images/filter_arch.png -text svneol=unset#image/png
 docs/manual/images/filter_arch.tr.png -text svneol=unset#image/png
