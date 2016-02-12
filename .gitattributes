@@ -290,6 +290,7 @@ docs/manual/mod/mod_proxy_hcheck.html -text
 docs/manual/mod/mod_proxy_hcheck.html.en -text svneol=unset#application/xml
 docs/manual/mod/mod_proxy_hcheck.xml -text
 docs/manual/mod/mod_proxy_hcheck.xml.meta -text svneol=unset#application/xml
+modules/http2/NWGNUmod_http2 -text
 modules/http2/h2.h -text
 modules/http2/h2_bucket_eoc.c -text
 modules/http2/h2_bucket_eoc.h -text
