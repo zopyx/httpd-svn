@@ -300,6 +300,8 @@ modules/http2/h2_bucket_eos.c -text
 modules/http2/h2_bucket_eos.h -text
 modules/http2/h2_filter.c -text
 modules/http2/h2_filter.h -text
+modules/http2/h2_int_queue.c -text
+modules/http2/h2_int_queue.h -text
 modules/http2/h2_proxy_session.c -text
 modules/http2/h2_proxy_session.h -text
 modules/http2/h2_push.c -text
