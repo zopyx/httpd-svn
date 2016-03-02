@@ -290,7 +290,6 @@ docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
 docs/manual/mod/mod_proxy_hcheck.html.en -text
 docs/manual/mod/mod_proxy_hcheck.xml.meta -text
-modules/http2/NWGNUmod_http2 -text
 modules/http2/h2.h -text
 modules/http2/h2_bucket_eoc.c -text
 modules/http2/h2_bucket_eoc.h -text
