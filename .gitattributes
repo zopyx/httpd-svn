@@ -238,9 +238,6 @@ docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
-docs/manual/howto/reverse_proxy.html.en -text
-docs/manual/howto/reverse_proxy.xml -text
-docs/manual/howto/reverse_proxy.xml.meta -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/bal-man-b.png -text svneol=unset#image/png
 docs/manual/images/bal-man-w.png -text svneol=unset#image/png
