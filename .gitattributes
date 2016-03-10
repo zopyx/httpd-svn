@@ -294,6 +294,8 @@ modules/http2/h2_filter.c -text
 modules/http2/h2_filter.h -text
 modules/http2/h2_int_queue.c -text
 modules/http2/h2_int_queue.h -text
+modules/http2/h2_ngn_shed.c -text
+modules/http2/h2_ngn_shed.h -text
 modules/http2/h2_push.c -text
 modules/http2/h2_push.h -text
 modules/http2/mod_http2.h -text
