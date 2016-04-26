@@ -287,7 +287,6 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
-modules/http2/NWGNUproxyht2 -text
 modules/http2/h2.h -text
 modules/http2/h2_bucket_beam.c -text
 modules/http2/h2_bucket_beam.h -text
