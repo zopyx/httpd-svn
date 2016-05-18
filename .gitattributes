@@ -290,6 +290,8 @@ docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
 docs/manual/index.html.es -text
+docs/manual/new_features_2_2.html.es -text
+docs/manual/new_features_2_2.xml.es -text
 docs/manual/new_features_2_4.html.es -text
 docs/manual/new_features_2_4.xml.es -text
 docs/manual/programs/index.html.es -text
