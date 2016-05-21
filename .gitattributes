@@ -287,6 +287,10 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/mod/mod_proxy_hcheck.html -text
+docs/manual/mod/mod_proxy_hcheck.html.en -text
+docs/manual/mod/mod_proxy_hcheck.xml -text
+docs/manual/mod/mod_proxy_hcheck.xml.meta -text
 docs/manual/mod/mod_proxy_http2.xml -text
 modules/http2/NWGNUmod_http2 -text
 modules/http2/NWGNUproxyht2 -text
@@ -309,6 +313,7 @@ modules/http2/h2_push.h -text
 modules/http2/mod_http2.h -text
 modules/http2/mod_proxy_http2.c -text
 modules/http2/mod_proxy_http2.h -text
+modules/proxy/mod_proxy_hcheck.c -text
 modules/ssl/mod_ssl_openssl.h -text
 os/netware/apache.xdc -text
 support/win32/ApacheMonitor.ico -text
