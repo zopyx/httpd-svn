@@ -296,6 +296,7 @@ docs/manual/mod/quickreference.html.es -text
 docs/manual/new_features_2_2.html.es -text
 docs/manual/new_features_2_2.xml.es -text
 docs/manual/new_features_2_4.xml.es -text
+docs/manual/stopping.html.es -text
 os/netware/apache.xdc -text
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text
