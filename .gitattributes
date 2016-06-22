@@ -293,7 +293,10 @@ docs/manual/mod/mod_proxy_hcheck.html -text
 docs/manual/mod/mod_proxy_hcheck.html.en -text
 docs/manual/mod/mod_proxy_hcheck.xml -text
 docs/manual/mod/mod_proxy_hcheck.xml.meta -text
+docs/manual/mod/mod_proxy_http2.html -text
+docs/manual/mod/mod_proxy_http2.html.en -text
 docs/manual/mod/mod_proxy_http2.xml -text
+docs/manual/mod/mod_proxy_http2.xml.meta -text
 modules/http2/NWGNUmod_http2 -text
 modules/http2/NWGNUproxyht2 -text
 modules/http2/config2.m4 -text
