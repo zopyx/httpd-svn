@@ -238,11 +238,6 @@ docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
-docs/manual/faq/index.xml.es -text
-docs/manual/handler.html.es -text
-docs/manual/howto/access.html.en -text
-docs/manual/howto/access.html.es -text
-docs/manual/howto/access.xml.es -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/bal-man-b.png -text svneol=unset#image/png
 docs/manual/images/bal-man-w.png -text svneol=unset#image/png
@@ -292,14 +287,6 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
-docs/manual/invoking.html.es -text
-docs/manual/mod/core.html.es -text
-docs/manual/mod/index.html.es -text
-docs/manual/mod/quickreference.html.es -text
-docs/manual/new_features_2_2.html.es -text
-docs/manual/new_features_2_2.xml.es -text
-docs/manual/new_features_2_4.xml.es -text
-docs/manual/stopping.html.es -text
 modules/http2/h2_proxy_util.c -text
 modules/http2/h2_proxy_util.h -text
 os/netware/apache.xdc -text
