@@ -289,6 +289,7 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/index.html.en -text
 docs/manual/install.html.es -text
 os/netware/apache.xdc -text
 support/win32/ApacheMonitor.ico -text
