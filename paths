@@ -1,20 +1,20 @@
 M
 dir
-/httpd/httpd/trunk/modules/lua
+/httpd/httpd/branches/trunk-test-integration/docs
 
 
 
 
 M
 dir
-/httpd/httpd/trunk/docs
+/httpd/httpd/branches/trunk-test-integration
 
 
 
 
 M
 dir
-/httpd/httpd/trunk
+/httpd/httpd/branches/trunk-test-integration/modules/lua
 
 
 
