@@ -406,6 +406,8 @@ docs/manual/mod/quickreference.html.fr -text
 docs/manual/mod/quickreference.xml.fr -text
 docs/manual/mod/worker.html.fr -text
 docs/manual/mod/worker.xml.fr -text
+docs/manual/ssl/index.html.es -text
+docs/manual/ssl/index.xml.es -text
 modules/cache/mod_socache_redis.c -text
 modules/cache/mod_socache_redis.dsp -text
 os/netware/apache.xdc -text
