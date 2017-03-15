@@ -412,6 +412,9 @@ docs/manual/ssl/index.html.es -text
 docs/manual/ssl/index.xml.es -text
 docs/manual/ssl/ssl_compat.html.es -text
 docs/manual/ssl/ssl_compat.xml.es -text
+docs/server-status/README.md -text
+docs/server-status/feather.png -text
+docs/server-status/server-status.lua -text
 modules/cache/mod_socache_redis.c -text
 modules/cache/mod_socache_redis.dsp -text
 os/netware/apache.xdc -text
