@@ -252,6 +252,7 @@ docs/manual/howto/http2.xml.es -text
 docs/manual/howto/http2.xml.fr -text
 docs/manual/howto/index.html.es -text
 docs/manual/howto/index.xml.es -text
+docs/manual/howto/public_html.html.es -text
 docs/manual/howto/public_html.xml.es -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/bal-man-b.png -text svneol=unset#image/png
