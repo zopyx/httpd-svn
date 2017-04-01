@@ -238,8 +238,20 @@ docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
+docs/manual/howto/access.html.es -text
+docs/manual/howto/access.xml.es -text
+docs/manual/howto/auth.html.es -text
+docs/manual/howto/auth.xml.es -text
+docs/manual/howto/cgi.html.es -text
+docs/manual/howto/cgi.xml.es -text
+docs/manual/howto/htaccess.html.es -text
+docs/manual/howto/htaccess.xml.es -text
+docs/manual/howto/http2.html.es -text
 docs/manual/howto/http2.html.fr -text
+docs/manual/howto/http2.xml.es -text
 docs/manual/howto/http2.xml.fr -text
+docs/manual/howto/index.xml.es -text
+docs/manual/howto/public_html.xml.es -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/bal-man-b.png -text svneol=unset#image/png
 docs/manual/images/bal-man-w.png -text svneol=unset#image/png
