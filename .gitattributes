@@ -301,7 +301,10 @@ docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
 docs/manual/mod/directive-dict.html.es -text
 docs/manual/mod/directive-dict.xml.es -text
+docs/manual/mod/mod_brotli.html -text
+docs/manual/mod/mod_brotli.html.en -text
 docs/manual/mod/mod_brotli.xml -text
+docs/manual/mod/mod_brotli.xml.meta -text
 docs/server-status/README.md -text
 docs/server-status/feather.png -text
 docs/server-status/server-status.lua -text
