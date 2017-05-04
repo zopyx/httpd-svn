@@ -402,6 +402,7 @@ docs/manual/mod/mpm_winnt.html.fr -text
 docs/manual/mod/mpm_winnt.xml.fr -text
 docs/manual/mod/mpmt_os2.html.fr -text
 docs/manual/mod/mpmt_os2.xml.fr -text
+docs/manual/mod/overrides.html.en -text
 docs/manual/mod/prefork.html.fr -text
 docs/manual/mod/prefork.xml.fr -text
 docs/manual/mod/quickreference.html.fr -text
