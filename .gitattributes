@@ -292,6 +292,8 @@ docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
 docs/manual/misc/password_encryptions.html.es -text
 docs/manual/misc/password_encryptions.xml.es -text
+docs/manual/misc/perf-scaling.html.es -text
+docs/manual/misc/perf-scaling.xml.es -text
 docs/manual/misc/security_tips.html.es -text
 docs/manual/misc/security_tips.xml.es -text
 docs/manual/mod/mod_access_compat.html.es -text
