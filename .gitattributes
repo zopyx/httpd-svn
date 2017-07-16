@@ -290,6 +290,8 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/misc/index.html.es -text
+docs/manual/misc/index.xml.es -text
 docs/manual/misc/password_encryptions.html.es -text
 docs/manual/misc/password_encryptions.xml.es -text
 docs/manual/misc/perf-scaling.html.es -text
