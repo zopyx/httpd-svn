@@ -334,8 +334,6 @@ modules/md/md_cmd_reg.c -text
 modules/md/md_cmd_reg.h -text
 modules/md/md_cmd_store.c -text
 modules/md/md_cmd_store.h -text
-modules/md/md_config.c -text
-modules/md/md_config.h -text
 modules/md/md_core.c -text
 modules/md/md_crypt.c -text
 modules/md/md_crypt.h -text
@@ -349,8 +347,6 @@ modules/md/md_jws.c -text
 modules/md/md_jws.h -text
 modules/md/md_log.c -text
 modules/md/md_log.h -text
-modules/md/md_os.c -text
-modules/md/md_os.h -text
 modules/md/md_reg.c -text
 modules/md/md_reg.h -text
 modules/md/md_store.c -text
@@ -362,6 +358,11 @@ modules/md/md_util.h -text
 modules/md/md_version.h -text
 modules/md/mod_md.c -text
 modules/md/mod_md.h -text
+modules/md/mod_md_config.c -text
+modules/md/mod_md_config.h -text
+modules/md/mod_md_os.c -text
+modules/md/mod_md_os.h -text
+modules/md/mod_md_private.h -text
 os/netware/apache.xdc -text
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text
