@@ -326,6 +326,14 @@ modules/md/md_acme_acct.h -text
 modules/md/md_acme_authz.c -text
 modules/md/md_acme_authz.h -text
 modules/md/md_acme_drive.c -text
+modules/md/md_cmd.h -text
+modules/md/md_cmd_acme.c -text
+modules/md/md_cmd_acme.h -text
+modules/md/md_cmd_main.c -text
+modules/md/md_cmd_reg.c -text
+modules/md/md_cmd_reg.h -text
+modules/md/md_cmd_store.c -text
+modules/md/md_cmd_store.h -text
 modules/md/md_config.c -text
 modules/md/md_config.h -text
 modules/md/md_core.c -text

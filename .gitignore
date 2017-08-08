@@ -698,6 +698,7 @@ modules/md/BuildLog.htm
 modules/md/Debug
 modules/md/Makefile
 modules/md/Release
+modules/md/a2md
 modules/md/modules.mk
 modules/metadata/*.aps
 modules/metadata/*.dep
