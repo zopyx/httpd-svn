@@ -239,6 +239,7 @@ docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
+docs/manual/howto/encrypt.xml -text
 docs/manual/howto/ssi.html.es -text
 docs/manual/howto/ssi.xml.es -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
