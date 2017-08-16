@@ -1046,6 +1046,8 @@ test/.libs
 test/Makefile
 test/a.out
 test/dbu
+test/httpdunit
+test/httpdunit.cases
 test/sni
 test/test-writev
 test/test_date
@@ -1056,4 +1058,5 @@ test/time-PTHREAD
 test/time-SYSVSEM
 test/time-SYSVSEM2
 test/time-USLOCK
+test/unit/*.tests
 test/zb
