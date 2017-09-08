@@ -1,4 +1,5 @@
 * text=auto !eol
+build/PrintPath -text
 build/win32/apache.ico -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
