@@ -372,6 +372,9 @@ modules/md/mod_md_config.h -text
 modules/md/mod_md_os.c -text
 modules/md/mod_md_os.h -text
 modules/md/mod_md_private.h -text
+modules/ssl/ssl_policies.h -text
+modules/ssl/ssl_policies.h.in -text
+modules/ssl/update_policies.py -text
 os/netware/apache.xdc -text
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text
