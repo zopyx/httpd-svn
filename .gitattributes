@@ -284,8 +284,6 @@ docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
 docs/server-status/feather.png -text svneol=unset#image/png
-modules/filters/mod_brotli.c -text
-modules/proxy/NWGNUproxyhcheck -text
 os/netware/apache.xdc -text
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text
