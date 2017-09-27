@@ -239,12 +239,6 @@ docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
-docs/manual/howto/encrypt.html -text
-docs/manual/howto/encrypt.html.en -text
-docs/manual/howto/encrypt.xml -text
-docs/manual/howto/encrypt.xml.meta -text
-docs/manual/howto/ssi.html.es -text
-docs/manual/howto/ssi.xml.es -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/bal-man-b.png -text svneol=unset#image/png
 docs/manual/images/bal-man-w.png -text svneol=unset#image/png
@@ -294,34 +288,6 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
-docs/manual/misc/index.html.es -text
-docs/manual/misc/index.xml.es -text
-docs/manual/misc/password_encryptions.html.es -text
-docs/manual/misc/password_encryptions.xml.es -text
-docs/manual/misc/perf-scaling.html.es -text
-docs/manual/misc/perf-scaling.xml.es -text
-docs/manual/misc/security_tips.html.es -text
-docs/manual/misc/security_tips.xml.es -text
-docs/manual/mod/event.html.es -text
-docs/manual/mod/event.xml.es -text
-docs/manual/mod/mod_access_compat.html.es -text
-docs/manual/mod/mod_access_compat.xml.es -text
-docs/manual/mod/mod_actions.html.es -text
-docs/manual/mod/mod_actions.xml.es -text
-docs/manual/mod/mod_alias.html.es -text
-docs/manual/mod/mod_alias.xml.es -text
-docs/manual/mod/mod_allowhandlers.html.es -text
-docs/manual/mod/mod_allowhandlers.xml.es -text
-docs/manual/mod/mod_allowmethods.html.es -text
-docs/manual/mod/mod_allowmethods.xml.es -text
-docs/manual/mod/mod_asis.html.es -text
-docs/manual/mod/mod_asis.xml.es -text
-docs/manual/mod/mod_auth_basic.html.es -text
-docs/manual/mod/mod_auth_basic.xml.es -text
-docs/manual/mod/mod_md.html -text
-docs/manual/mod/mod_md.html.en -text
-docs/manual/mod/mod_md.xml -text
-docs/manual/mod/mod_md.xml.meta -text
 docs/server-status/feather.png -text svneol=unset#image/png
 modules/cache/mod_socache_redis.c -text
 modules/cache/mod_socache_redis.dsp -text
