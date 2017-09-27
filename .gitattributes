@@ -284,9 +284,6 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
-docs/manual/mod/overrides.html -text
-docs/manual/mod/overrides.html.en -text
-docs/manual/mod/overrides.xml.meta -text
 docs/server-status/feather.png -text svneol=unset#image/png
 modules/filters/mod_brotli.c -text
 modules/proxy/NWGNUproxyhcheck -text
