@@ -288,6 +288,8 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/mod/mod_proxy_uwsgi.xml -text
+docs/manual/mod/mod_proxy_uwsgi.xml.meta -text
 docs/server-status/feather.png -text svneol=unset#image/png
 modules/cache/mod_socache_redis.c -text
 modules/cache/mod_socache_redis.dsp -text
@@ -338,6 +340,8 @@ modules/md/mod_md_config.h -text
 modules/md/mod_md_os.c -text
 modules/md/mod_md_os.h -text
 modules/md/mod_md_private.h -text
+modules/proxy/mod_proxy_uwsgi.c -text
+modules/proxy/mod_proxy_uwsgi.dsp -text
 modules/ssl/ssl_policies.h -text
 modules/ssl/ssl_policies.h.in -text
 modules/ssl/update_policies.py -text
