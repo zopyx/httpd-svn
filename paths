@@ -1,13 +1,6 @@
-A
+D
 dir
-/httpd/httpd/patches/2.4.x
-
-
-
-
-A
-dir
-/httpd/httpd/patches/trunk
+/httpd/httpd/branches/2.4.x/patches
 
 
 
