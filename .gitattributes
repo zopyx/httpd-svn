@@ -292,6 +292,7 @@ docs/server-status/feather.png -text svneol=unset#image/png
 modules/cache/mod_socache_redis.c -text
 modules/cache/mod_socache_redis.dsp -text
 modules/md/Makefile.in -text
+modules/md/a2md.dsp -text
 modules/md/config2.m4 -text
 modules/md/md.h -text
 modules/md/md_acme.c -text
@@ -332,6 +333,7 @@ modules/md/md_util.c -text
 modules/md/md_util.h -text
 modules/md/md_version.h -text
 modules/md/mod_md.c -text
+modules/md/mod_md.dsp -text
 modules/md/mod_md.h -text
 modules/md/mod_md_config.c -text
 modules/md/mod_md_config.h -text
