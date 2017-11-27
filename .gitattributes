@@ -284,7 +284,6 @@ docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
 docs/server-status/feather.png -text svneol=unset#image/png
-modules/md/Makefile -text
 modules/md/Makefile.in -text
 modules/md/config2.m4 -text
 modules/md/md.h -text
