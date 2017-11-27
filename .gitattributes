@@ -284,6 +284,47 @@ docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
 docs/server-status/feather.png -text svneol=unset#image/png
+modules/md/Makefile -text
+modules/md/Makefile.in -text
+modules/md/config2.m4 -text
+modules/md/md.h -text
+modules/md/md_acme.c -text
+modules/md/md_acme.h -text
+modules/md/md_acme_acct.c -text
+modules/md/md_acme_acct.h -text
+modules/md/md_acme_authz.c -text
+modules/md/md_acme_authz.h -text
+modules/md/md_acme_drive.c -text
+modules/md/md_core.c -text
+modules/md/md_crypt.c -text
+modules/md/md_crypt.h -text
+modules/md/md_curl.c -text
+modules/md/md_curl.h -text
+modules/md/md_http.c -text
+modules/md/md_http.h -text
+modules/md/md_json.c -text
+modules/md/md_json.h -text
+modules/md/md_jws.c -text
+modules/md/md_jws.h -text
+modules/md/md_log.c -text
+modules/md/md_log.h -text
+modules/md/md_reg.c -text
+modules/md/md_reg.h -text
+modules/md/md_store.c -text
+modules/md/md_store.h -text
+modules/md/md_store_fs.c -text
+modules/md/md_store_fs.h -text
+modules/md/md_util.c -text
+modules/md/md_util.h -text
+modules/md/md_version.h -text
+modules/md/mod_md.c -text
+modules/md/mod_md.dsp -text
+modules/md/mod_md.h -text
+modules/md/mod_md_config.c -text
+modules/md/mod_md_config.h -text
+modules/md/mod_md_os.c -text
+modules/md/mod_md_os.h -text
+modules/md/mod_md_private.h -text
 os/netware/apache.xdc -text
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text
