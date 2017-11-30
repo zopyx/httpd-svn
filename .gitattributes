@@ -317,8 +317,10 @@ modules/md/md_util.c -text
 modules/md/md_util.h -text
 modules/md/md_version.h -text
 modules/md/mod_md.c -text
+modules/md/mod_md.dep -text
 modules/md/mod_md.dsp -text
 modules/md/mod_md.h -text
+modules/md/mod_md.mak -text
 modules/md/mod_md_config.c -text
 modules/md/mod_md_config.h -text
 modules/md/mod_md_os.c -text
