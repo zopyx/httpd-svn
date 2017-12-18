@@ -290,6 +290,7 @@ docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
 docs/manual/misc/perf-scaling.xml.fr -text
+docs/manual/mod/mod_allowhandlers.xml.fr -text
 docs/manual/mod/mod_authnz_fcgi.xml.fr -text
 docs/manual/mod/mod_brotli.xml.fr -text
 docs/server-status/feather.png -text svneol=unset#image/png
