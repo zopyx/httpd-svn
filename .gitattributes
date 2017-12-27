@@ -300,6 +300,8 @@ docs/manual/mod/mod_journald.xml.fr -text
 docs/manual/mod/mod_policy.xml.fr -text
 docs/manual/mod/mod_proxy_hcheck.xml.fr -text
 docs/manual/mod/mod_proxy_http2.xml.fr -text
+docs/manual/mod/mod_proxy_uwsgi.html -text
+docs/manual/mod/mod_proxy_uwsgi.html.en -text
 docs/manual/mod/mod_proxy_wstunnel.xml.fr -text
 docs/manual/mod/mod_ssl_ct.xml.fr -text
 docs/manual/mod/mod_syslog.xml.fr -text
