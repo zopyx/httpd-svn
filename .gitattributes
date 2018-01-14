@@ -283,6 +283,8 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/mod/mod_md.html -text
+docs/manual/mod/mod_md.html.en -text
 docs/server-status/feather.png -text svneol=unset#image/png
 modules/md/Makefile.in -text
 modules/md/config2.m4 -text
