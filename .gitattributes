@@ -288,11 +288,14 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/mod/mod_authnz_fcgi.html.fr -text
+docs/manual/mod/mod_filter.html.fr -text
 docs/manual/mod/mod_filter.xml.fr -text
 docs/manual/mod/mod_ssl.html.es -text
 docs/manual/mod/mod_ssl.xml.es -text
 docs/manual/mod/mod_status.html.es -text
 docs/manual/mod/mod_status.xml.es -text
+docs/manual/mod/module-dict.html.fr -text
 docs/manual/mod/module-dict.xml.fr -text
 docs/server-status/feather.png -text svneol=unset#image/png
 modules/cache/mod_socache_redis.c -text
