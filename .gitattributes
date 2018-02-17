@@ -346,6 +346,7 @@ modules/ssl/ssl_policies.h -text
 modules/ssl/ssl_policies.h.in -text
 modules/ssl/update_policies.py -text
 os/netware/apache.xdc -text
+server/core.h -text
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text
 support/win32/aprun.ico -text
