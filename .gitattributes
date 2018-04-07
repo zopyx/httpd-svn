@@ -288,6 +288,7 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/style/xsl/list_for_prettify.xsl -text
 docs/manual/style/xsl/util/para.xml -text
 docs/server-status/feather.png -text svneol=unset#image/png
 /libapreq.dsp -text
