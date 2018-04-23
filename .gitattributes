@@ -296,6 +296,7 @@ docs/server-status/feather.png -text svneol=unset#image/png
 /libapreq.dsp -text
 modules/cache/mod_socache_redis.c -text
 modules/cache/mod_socache_redis.dsp -text
+modules/loggers/mod_log_json.c -text
 modules/md/Makefile.in -text
 modules/md/config2.m4 -text
 modules/md/md.h -text
