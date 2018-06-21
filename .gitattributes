@@ -289,6 +289,8 @@ docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
 docs/manual/install.html.es -text
+docs/manual/mod/mod_proxy_uwsgi.html -text
+docs/manual/mod/mod_proxy_uwsgi.html.en -text
 docs/manual/mod/mod_socache_redis.html -text
 docs/manual/mod/mod_socache_redis.html.en -text
 docs/manual/mod/mod_socache_redis.xml -text
