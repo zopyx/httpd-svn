@@ -301,6 +301,7 @@ docs/manual/platform/netware.xml.fr -text
 docs/manual/platform/perf-hp.xml.fr -text
 docs/manual/platform/rpm.xml.fr -text
 docs/manual/platform/win_compiling.xml.fr -text
+docs/manual/platform/windows.html.fr -text
 docs/manual/platform/windows.xml.fr -text
 docs/manual/programs/ab.xml.fr -text
 docs/manual/programs/apachectl.xml.fr -text
