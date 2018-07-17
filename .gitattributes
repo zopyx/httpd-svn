@@ -238,6 +238,7 @@ docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
+docs/manual/howto/reverse_proxy.html.fr -text
 docs/manual/howto/reverse_proxy.xml.fr -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
 docs/manual/images/bal-man-b.png -text svneol=unset#image/png
@@ -284,18 +285,29 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/mod/mod_authnz_fcgi.html.fr -text
 docs/manual/mod/mod_authnz_fcgi.xml.fr -text
+docs/manual/mod/mod_brotli.html.fr -text
 docs/manual/mod/mod_brotli.xml.fr -text
+docs/manual/mod/mod_http2.html.fr -text
 docs/manual/mod/mod_http2.xml.fr -text
+docs/manual/mod/mod_proxy_hcheck.html.fr -text
 docs/manual/mod/mod_proxy_hcheck.xml.fr -text
+docs/manual/mod/mod_proxy_http2.html.fr -text
 docs/manual/mod/mod_proxy_http2.xml.fr -text
+docs/manual/mod/mod_proxy_wstunnel.html.fr -text
 docs/manual/mod/mod_proxy_wstunnel.xml.fr -text
+docs/manual/mod/mod_version.html.fr -text
 docs/manual/mod/mod_version.xml.fr -text
+docs/manual/mod/mod_watchdog.html.fr -text
 docs/manual/mod/mod_watchdog.xml.fr -text
 docs/manual/platform/rpm.html.fr -text
 docs/manual/platform/rpm.xml.fr -text
+docs/manual/programs/log_server_status.html.fr -text
 docs/manual/programs/log_server_status.xml.fr -text
+docs/manual/programs/split-logfile.html.fr -text
 docs/manual/programs/split-logfile.xml.fr -text
+docs/manual/programs/suexec.html.fr -text
 docs/manual/programs/suexec.xml.fr -text
 docs/server-status/feather.png -text svneol=unset#image/png
 modules/md/Makefile.in -text
