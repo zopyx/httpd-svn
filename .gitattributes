@@ -283,6 +283,7 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/platform/rpm.html.fr -text
 docs/manual/platform/rpm.xml.fr -text
 docs/server-status/feather.png -text svneol=unset#image/png
 modules/md/Makefile.in -text
