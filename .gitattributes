@@ -293,6 +293,8 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/misc/index.html.es -text
+docs/manual/misc/index.xml.es -text
 docs/manual/mod/mod_authnz_fcgi.html.fr -text
 docs/manual/mod/mod_authnz_fcgi.xml.fr -text
 docs/manual/mod/mod_brotli.html.fr -text
