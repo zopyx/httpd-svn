@@ -239,6 +239,7 @@ docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
+docs/log-message-tags/intended-duplicates -text
 docs/manual/howto/encrypt.html.fr.utf8 -text
 docs/manual/howto/encrypt.xml.fr -text
 docs/manual/images/apache_header.gif -text svneol=unset#image/gif
