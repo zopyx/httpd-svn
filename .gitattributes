@@ -330,6 +330,8 @@ modules/md/md_jws.c -text
 modules/md/md_jws.h -text
 modules/md/md_log.c -text
 modules/md/md_log.h -text
+modules/md/md_ocsp.c -text
+modules/md/md_ocsp.h -text
 modules/md/md_reg.c -text
 modules/md/md_reg.h -text
 modules/md/md_result.c -text
@@ -354,6 +356,8 @@ modules/md/mod_md_config.c -text
 modules/md/mod_md_config.h -text
 modules/md/mod_md_drive.c -text
 modules/md/mod_md_drive.h -text
+modules/md/mod_md_ocsp.c -text
+modules/md/mod_md_ocsp.h -text
 modules/md/mod_md_os.c -text
 modules/md/mod_md_os.h -text
 modules/md/mod_md_private.h -text
