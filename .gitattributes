@@ -1,4 +1,5 @@
 * text=auto !eol
+/.travis.yml -text
 build/win32/apache.ico -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
@@ -372,3 +373,6 @@ support/win32/aprun.ico -text
 support/win32/apstop.ico -text
 support/win32/srun.bmp svneol=native#unset
 support/win32/sstop.bmp svneol=native#unset
+test/README.travis -text
+test/travis_before_linux.sh -text
+test/travis_run_linux.sh -text
