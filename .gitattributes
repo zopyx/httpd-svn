@@ -377,6 +377,5 @@ support/win32/apstop.ico -text
 support/win32/srun.bmp svneol=native#unset
 support/win32/sstop.bmp svneol=native#unset
 test/README.travis -text
-test/test.txt -text
 test/travis_before_linux.sh -text
 test/travis_run_linux.sh -text
