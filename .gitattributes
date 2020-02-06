@@ -296,6 +296,8 @@ docs/manual/mod/mod_proxy_uwsgi.html.fr.utf8 -text
 docs/manual/mod/mod_proxy_uwsgi.xml.fr -text
 docs/manual/mod/mod_socache_redis.html.fr.utf8 -text
 docs/manual/mod/mod_socache_redis.xml.fr -text
+docs/manual/mod/mod_systemd.xml -text
+docs/manual/mod/mod_systemd.xml.fr -text
 docs/manual/mod/quickreference.html.fr.utf8 -text
 docs/manual/style/xsl/list_for_prettify.xsl -text
 docs/server-status/feather.png -text svneol=unset#image/png
