@@ -239,6 +239,7 @@ docs/icons/world1.png -text svneol=unset#image/png
 docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
+docs/manual/getting-started.html.ru.utf8 -text
 docs/manual/getting-started.xml.ru -text
 docs/manual/howto/access.html eol=lf
 docs/manual/howto/access.html.en eol=lf
@@ -291,6 +292,7 @@ docs/manual/images/sub.gif -text svneol=unset#image/gif
 docs/manual/images/syntax_rewritecond.png -text svneol=unset#image/png
 docs/manual/images/syntax_rewriterule.png -text svneol=unset#image/png
 docs/manual/images/up.gif -text svneol=unset#image/gif
+docs/manual/index.html.ru.utf8 -text
 docs/manual/index.xml.ru -text
 docs/manual/mod/mod_md.html.fr.utf8 -text
 docs/manual/mod/mod_md.xml.fr -text
