@@ -5,6 +5,7 @@ build/win32/apache.ico -text
 changes-entries/event_abort_socket_no_reset.txt -text
 changes-entries/event_keepalive_above_limit.txt -text
 changes-entries/pr37355.txt -text
+changes-entries/pr57044.txt -text
 changes-entries/pr64413.txt -text
 changes-entries/pr64785.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
