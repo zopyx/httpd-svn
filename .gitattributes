@@ -2,9 +2,6 @@
 /.travis.yml -text
 build/PrintPath -text
 build/win32/apache.ico -text
-changes-entries/pr64339.txt -text
-changes-entries/proxy_wstunnel_to_http.txt -text
-changes-entries/ssl-proxy-chain-certs.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
 docs/icons/alert.black.gif -text svneol=unset#image/gif
