@@ -2,6 +2,7 @@
 /.travis.yml -text
 build/PrintPath -text
 build/win32/apache.ico -text
+changes-entries/core_ssl_functions.txt -text
 changes-entries/http2_logio.txt -text
 changes-entries/http2_output_buffering.txt -text
 changes-entries/proxy_hcheck_concurrent.txt -text
