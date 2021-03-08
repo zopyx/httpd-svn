@@ -326,8 +326,6 @@ modules/md/md_acme_drive.c -text
 modules/md/md_acme_drive.h -text
 modules/md/md_acme_order.c -text
 modules/md/md_acme_order.h -text
-modules/md/md_acmev1_drive.c -text
-modules/md/md_acmev1_drive.h -text
 modules/md/md_acmev2_drive.c -text
 modules/md/md_acmev2_drive.h -text
 modules/md/md_core.c -text
@@ -335,6 +333,8 @@ modules/md/md_crypt.c -text
 modules/md/md_crypt.h -text
 modules/md/md_curl.c -text
 modules/md/md_curl.h -text
+modules/md/md_event.c -text
+modules/md/md_event.h -text
 modules/md/md_http.c -text
 modules/md/md_http.h -text
 modules/md/md_json.c -text
