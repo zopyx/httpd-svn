@@ -5,6 +5,7 @@ build/win32/apache.ico -text
 changes-entries/mod_md-missing-resources.txt -text
 changes-entries/mod_unique_id.txt -text
 changes-entries/pr63074.txt -text
+changes-entries/pr65169.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
 docs/icons/alert.black.gif -text svneol=unset#image/gif
