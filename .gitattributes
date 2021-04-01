@@ -6,6 +6,7 @@ changes-entries/core_httpd_ssl.txt -text
 changes-entries/h2_close_race.txt -text
 changes-entries/mod_md-missing-resources.txt -text
 changes-entries/mod_unique_id.txt -text
+changes-entries/pr59798.txt -text
 changes-entries/pr63074.txt -text
 changes-entries/pr65169.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
