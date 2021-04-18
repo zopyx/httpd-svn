@@ -1,8 +1,6 @@
 * text=auto !eol
 /.travis.yml -text
 build/win32/apache.ico -text
-changes-entries/h2_close_race.txt -text
-changes-entries/pr64413.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
 docs/icons/alert.black.gif -text svneol=unset#image/gif
