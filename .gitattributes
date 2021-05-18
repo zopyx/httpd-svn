@@ -2,6 +2,7 @@
 /.travis.yml -text
 build/PrintPath -text
 build/win32/apache.ico -text
+changes-entries/ssl_log_handler_move.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
 docs/icons/alert.black.gif -text svneol=unset#image/gif
