@@ -4,6 +4,7 @@ build/PrintPath -text
 build/win32/apache.ico -text
 changes-entries/h2_dont_strip_304.txt -text
 changes-entries/prefork_child_init_sigmask.txt -text
+changes-entries/proxy_define_matchable_worker.txt -text
 changes-entries/ssl_alpn_outgoing.txt -text
 changes-entries/ssl_log_handler_move.txt -text
 changes-entries/ssl_proxy.txt -text
