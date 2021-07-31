@@ -3,6 +3,7 @@
 build/PrintPath -text
 build/win32/apache.ico -text
 changes-entries/ap_proxy_sync_balancer.txt -text
+changes-entries/core_child_stopping.txt -text
 changes-entries/h2_workers_dynamic.txt -text
 changes-entries/md_2_4_4_fixes.txt -text
 changes-entries/md_fix_potential_nullpointer.txt -text
