@@ -393,6 +393,98 @@ support/win32/apstop.ico -text
 support/win32/srun.bmp svneol=native#unset
 support/win32/sstop.bmp svneol=native#unset
 test/README.travis -text
+test/modules/http2/Makefile.in -text
+test/modules/http2/conf/httpd.conf.template -text
+test/modules/http2/conf/mime.types -text
+test/modules/http2/conf/modules.conf.template -text
+test/modules/http2/conf/test.conf -text
+test/modules/http2/config.ini.in -text
+test/modules/http2/conftest.py -text
+test/modules/http2/data/nghttp-output-100k-1.txt -text
+test/modules/http2/data/nghttp-output-10k-1.txt -text
+test/modules/http2/data/nghttp-output-1k-1.txt -text
+test/modules/http2/h2_certs.py -text
+test/modules/http2/h2_conf.py -text
+test/modules/http2/h2_env.py -text
+test/modules/http2/h2_nghttp.py -text
+test/modules/http2/h2_result.py -text
+test/modules/http2/htdocs/alive.json -text
+test/modules/http2/htdocs/cgi/echo.py -text
+test/modules/http2/htdocs/cgi/echohd.py -text
+test/modules/http2/htdocs/cgi/env.py -text
+test/modules/http2/htdocs/cgi/files/empty.txt -text
+test/modules/http2/htdocs/cgi/hecho.py -text
+test/modules/http2/htdocs/cgi/hello.py -text
+test/modules/http2/htdocs/cgi/mnot164.py -text
+test/modules/http2/htdocs/cgi/necho.py -text
+test/modules/http2/htdocs/cgi/upload.py -text
+test/modules/http2/htdocs/forbidden.html -text
+test/modules/http2/htdocs/index.html -text
+test/modules/http2/htdocs/noh2/alive.json -text
+test/modules/http2/htdocs/noh2/index.html -text
+test/modules/http2/htdocs/test1/001.html -text
+test/modules/http2/htdocs/test1/002.jpg -text svneol=unset#unset
+test/modules/http2/htdocs/test1/003.html -text
+test/modules/http2/htdocs/test1/003/003_img.jpg -text svneol=unset#unset
+test/modules/http2/htdocs/test1/004.html -text
+test/modules/http2/htdocs/test1/004/gophertiles.jpg -text svneol=unset#unset
+test/modules/http2/htdocs/test1/006.html -text
+test/modules/http2/htdocs/test1/006/006.css -text
+test/modules/http2/htdocs/test1/006/006.js -text
+test/modules/http2/htdocs/test1/006/header.html -text
+test/modules/http2/htdocs/test1/007.html -text
+test/modules/http2/htdocs/test1/007/007.py -text
+test/modules/http2/htdocs/test1/009.py -text
+test/modules/http2/htdocs/test1/alive.json -text
+test/modules/http2/htdocs/test1/apache.org-files/ant.jpg -text svneol=unset#unset
+test/modules/http2/htdocs/test1/apache.org-files/asf_logo.png -text svneol=unset#unset
+test/modules/http2/htdocs/test1/apache.org-files/async-ads.js -text
+test/modules/http2/htdocs/test1/apache.org-files/async-ads.js.br -text svneol=unset#unset
+test/modules/http2/htdocs/test1/apache.org-files/cse.js -text
+test/modules/http2/htdocs/test1/apache.org-files/css.css -text
+test/modules/http2/htdocs/test1/apache.org-files/default.css -text
+test/modules/http2/htdocs/test1/apache.org-files/defaulten.css -text
+test/modules/http2/htdocs/test1/apache.org-files/defaulten.js -text
+test/modules/http2/htdocs/test1/apache.org-files/jquery-2.js -text
+test/modules/http2/htdocs/test1/apache.org-files/jsapi.js -text
+test/modules/http2/htdocs/test1/apache.org-files/min.css -text
+test/modules/http2/htdocs/test1/apache.org-files/min.css.br -text svneol=unset#unset
+test/modules/http2/htdocs/test1/apache.org-files/mrunit.jpg -text svneol=unset#unset
+test/modules/http2/htdocs/test1/apache.org-files/search_box_icon.png -text svneol=unset#unset
+test/modules/http2/htdocs/test1/apache.org-files/small-logo.png -text svneol=unset#unset
+test/modules/http2/htdocs/test1/apache.org-files/styles.css -text
+test/modules/http2/htdocs/test1/apache.org-files/synapse.jpg -text svneol=unset#unset
+test/modules/http2/htdocs/test1/apache.org.html -text
+test/modules/http2/htdocs/test1/index.html -text
+test/modules/http2/htdocs/test2/alive.json -text
+test/modules/http2/mod_h2test/mod_h2test.c -text
+test/modules/http2/mod_h2test/mod_h2test.h -text
+test/modules/http2/test_000_infra.py -text
+test/modules/http2/test_001_httpd_alive.py -text
+test/modules/http2/test_002_curl_basics.py -text
+test/modules/http2/test_003_get.py -text
+test/modules/http2/test_004_post.py -text
+test/modules/http2/test_005_status.py -text
+test/modules/http2/test_006_assets.py -text
+test/modules/http2/test_100_conn_reuse.py -text
+test/modules/http2/test_101_ssl_reneg.py -text
+test/modules/http2/test_102_require.py -text
+test/modules/http2/test_103_upgrade.py -text
+test/modules/http2/test_104_padding.py -text
+test/modules/http2/test_105_timeout.py -text
+test/modules/http2/test_106_shutdown.py -text
+test/modules/http2/test_200_header_invalid.py -text
+test/modules/http2/test_201_header_conditional.py -text
+test/modules/http2/test_202_trailer.py -text
+test/modules/http2/test_300_interim.py -text
+test/modules/http2/test_400_push.py -text
+test/modules/http2/test_401_early_hints.py -text
+test/modules/http2/test_500_proxy.py -text
+test/modules/http2/test_600_h2proxy.py -text
+test/modules/http2/test_700_load_get.py -text
+test/modules/http2/test_710_load_post_static.py -text
+test/modules/http2/test_711_load_post_cgi.py -text
+test/modules/http2/test_712_buffering.py -text
 test/travis_Dockerfile_slapd -text
 test/travis_Dockerfile_slapd.centos7 -text
 test/travis_before_linux.sh -text
