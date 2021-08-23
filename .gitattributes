@@ -396,7 +396,6 @@ test/README.travis -text
 test/modules/http2/Makefile.in -text
 test/modules/http2/conf/httpd.conf.template -text
 test/modules/http2/conf/mime.types -text
-test/modules/http2/conf/modules.conf.template -text
 test/modules/http2/conf/test.conf -text
 test/modules/http2/config.ini.in -text
 test/modules/http2/conftest.py -text
