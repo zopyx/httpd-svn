@@ -1,13 +1,13 @@
 M
 dir
-/httpd/httpd/trunk/test
+/httpd/httpd/branches/2.4.x
 
 
 
 
 M
 dir
-/httpd/httpd/trunk
+/httpd/httpd/branches/2.4.x/test
 
 
 
