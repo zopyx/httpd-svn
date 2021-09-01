@@ -12,9 +12,11 @@
 /*.x
 /.cproject
 /.deps
+/.idea
 /.kdev_include_paths
 /.libs
 /.project
+/.pytest_cache
 /Apache.ncb
 /Apache.opt
 /Apache.sln
@@ -1056,6 +1058,7 @@ test/modules/http2/__pycache__
 test/modules/http2/config.ini
 test/modules/http2/gen
 test/modules/http2/mod_h2test/*.slo
+test/perl-framework
 test/sni
 test/test-writev
 test/test_date
