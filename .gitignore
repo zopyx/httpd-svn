@@ -1,5 +1,6 @@
 /*.aps
 /*.dep
+/*.kdev4
 /*.mak
 /*.plg
 /*.rc
@@ -9,8 +10,13 @@
 /*.vcproj
 /*.vcproj.*
 /*.x
+/.cproject
 /.deps
+/.idea
+/.kdev_include_paths
 /.libs
+/.project
+/.pytest_cache
 /Apache.ncb
 /Apache.opt
 /Apache.sln
@@ -977,9 +983,13 @@ support/win32/wintty.rc
 test/*.lo
 test/.deps
 test/.libs
+test/.pytest_cache
 test/Makefile
 test/a.out
 test/dbu
+test/httpdunit
+test/httpdunit.cases
+test/perl-framework
 test/sni
 test/test-writev
 test/test_date
