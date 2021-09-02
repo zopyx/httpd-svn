@@ -4,6 +4,7 @@ build/PrintPath -text
 build/win32/apache.ico -text
 changes-entries/ap_proxy_tunnel_run.txt -text
 changes-entries/md_check_keys.txt -text
+changes-entries/uwsgi_path_info.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
 docs/icons/alert.black.gif -text svneol=unset#image/gif
