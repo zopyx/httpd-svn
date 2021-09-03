@@ -482,6 +482,7 @@ test/modules/http2/test_700_load_get.py -text
 test/modules/http2/test_710_load_post_static.py -text
 test/modules/http2/test_711_load_post_cgi.py -text
 test/modules/http2/test_712_buffering.py -text
+test/test_travis_conditions.sh -text
 test/travis_Dockerfile_slapd -text
 test/travis_Dockerfile_slapd.centos7 -text
 test/travis_before_linux.sh -text
