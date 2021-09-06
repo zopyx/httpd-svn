@@ -1,6 +1,7 @@
 * text=auto !eol
 /.travis.yml -text
 build/win32/apache.ico -text
+changes-entries/Reduce_time_window_for_duplicate_in_uniqueid.txt -text
 changes-entries/ap_proxy_tunnel_run.txt -text
 changes-entries/prefork_child_init_sigmask.txt -text
 changes-entries/revert_r887244_and_r887245.txt -text
