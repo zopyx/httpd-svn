@@ -4,6 +4,7 @@ build/PrintPath -text
 build/win32/apache.ico -text
 changes-entries/Reduce_time_window_for_duplicate_in_uniqueid.txt -text
 changes-entries/event_maintenance_spawn_limit.txt -text
+changes-entries/init_request_on_read_failure.txt -text
 changes-entries/proxy_nocanon_interpolate.txt -text
 changes-entries/revert_r887244_and_r887245.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
