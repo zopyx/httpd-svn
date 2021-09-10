@@ -3,6 +3,7 @@
 build/PrintPath -text
 build/win32/apache.ico -text
 changes-entries/ap_create_connection.txt -text
+changes-entries/http2_graceful.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
 docs/icons/alert.black.gif -text svneol=unset#image/gif
