@@ -990,7 +990,13 @@ test/a.out
 test/dbu
 test/httpdunit
 test/httpdunit.cases
-test/perl-framework
+test/modules/http2/.deps
+test/modules/http2/.pytest_cache
+test/modules/http2/Makefile
+test/modules/http2/__pycache__
+test/modules/http2/config.ini
+test/modules/http2/gen
+test/modules/http2/mod_h2test/*.slo
 test/sni
 test/test-writev
 test/test_date
