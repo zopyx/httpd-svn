@@ -993,6 +993,7 @@ test/httpdunit.cases
 test/modules/http2/.deps
 test/modules/http2/Makefile
 test/modules/http2/config.ini
+test/modules/http2/gen
 test/perl-framework
 test/sni
 test/test-writev
