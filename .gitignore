@@ -990,6 +990,9 @@ test/a.out
 test/dbu
 test/httpdunit
 test/httpdunit.cases
+test/modules/http2/.deps
+test/modules/http2/Makefile
+test/modules/http2/config.ini
 test/perl-framework
 test/sni
 test/test-writev
