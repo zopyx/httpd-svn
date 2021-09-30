@@ -1,10 +1,6 @@
 * text=auto !eol
 /.travis.yml -text
 build/win32/apache.ico -text
-changes-entries/md_ocsp_multi_update.txt -text
-changes-entries/md_pkeys_challenge_setup.txt -text
-changes-entries/rewrite_uds.txt -text
-changes-entries/uds_empty_hostname.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
 docs/icons/alert.black.gif -text svneol=unset#image/gif
