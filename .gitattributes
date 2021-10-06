@@ -400,6 +400,7 @@ test/modules/http2/data/nghttp-output-10k-1.txt -text
 test/modules/http2/data/nghttp-output-1k-1.txt -text
 test/modules/http2/h2_certs.py -text
 test/modules/http2/h2_conf.py -text
+test/modules/http2/h2_curl.py -text
 test/modules/http2/h2_env.py -text
 test/modules/http2/h2_nghttp.py -text
 test/modules/http2/h2_result.py -text
@@ -451,6 +452,7 @@ test/modules/http2/htdocs/test1/apache.org-files/styles.css -text
 test/modules/http2/htdocs/test1/apache.org-files/synapse.jpg -text svneol=unset#unset
 test/modules/http2/htdocs/test1/apache.org.html -text
 test/modules/http2/htdocs/test1/index.html -text
+test/modules/http2/htdocs/test2/006/006.css -text
 test/modules/http2/htdocs/test2/alive.json -text
 test/modules/http2/mod_h2test/mod_h2test.c -text
 test/modules/http2/mod_h2test/mod_h2test.h -text
@@ -459,7 +461,7 @@ test/modules/http2/test_001_httpd_alive.py -text
 test/modules/http2/test_002_curl_basics.py -text
 test/modules/http2/test_003_get.py -text
 test/modules/http2/test_004_post.py -text
-test/modules/http2/test_005_status.py -text
+test/modules/http2/test_005_files.py -text
 test/modules/http2/test_006_assets.py -text
 test/modules/http2/test_100_conn_reuse.py -text
 test/modules/http2/test_101_ssl_reneg.py -text
@@ -471,6 +473,7 @@ test/modules/http2/test_106_shutdown.py -text
 test/modules/http2/test_200_header_invalid.py -text
 test/modules/http2/test_201_header_conditional.py -text
 test/modules/http2/test_202_trailer.py -text
+test/modules/http2/test_203_encoding.py -text
 test/modules/http2/test_300_interim.py -text
 test/modules/http2/test_400_push.py -text
 test/modules/http2/test_401_early_hints.py -text
