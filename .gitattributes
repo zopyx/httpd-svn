@@ -453,6 +453,7 @@ test/modules/http2/htdocs/test1/apache.org-files/synapse.jpg -text svneol=unset#
 test/modules/http2/htdocs/test1/apache.org.html -text
 test/modules/http2/htdocs/test1/index.html -text
 test/modules/http2/htdocs/test2/006/006.css -text
+test/modules/http2/htdocs/test2/10%abnormal.txt -text
 test/modules/http2/htdocs/test2/alive.json -text
 test/modules/http2/htdocs/test2/x%2f.test -text
 test/modules/http2/mod_h2test/mod_h2test.c -text
