@@ -2,6 +2,7 @@
 /.travis.yml -text
 build/PrintPath -text
 build/win32/apache.ico -text
+changes-entries/http2_additions.txt -text
 changes-entries/uwsgi-path_info.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
@@ -310,6 +311,18 @@ include/http_ssl.h -text
 /libapreq.dsp -text
 modules/cache/mod_socache_redis.c -text
 modules/cache/mod_socache_redis.dsp -text
+modules/http2/h2_c1.c -text
+modules/http2/h2_c1.h -text
+modules/http2/h2_c1_io.c -text
+modules/http2/h2_c1_io.h -text
+modules/http2/h2_c2.c -text
+modules/http2/h2_c2.h -text
+modules/http2/h2_c2_filter.c -text
+modules/http2/h2_c2_filter.h -text
+modules/http2/h2_conn_ctx.c -text
+modules/http2/h2_conn_ctx.h -text
+modules/http2/h2_protocol.c -text
+modules/http2/h2_protocol.h -text
 modules/loggers/mod_log_json.c -text
 modules/loggers/mod_log_json.dsp -text
 modules/md/Makefile.in -text
