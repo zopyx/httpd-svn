@@ -2,6 +2,7 @@
 /.travis.yml -text
 build/PrintPath -text
 build/win32/apache.ico -text
+changes-entries/ap_lingering_close-NULL.txt -text
 changes-entries/http2_additions.txt -text
 changes-entries/uwsgi-path_info.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
