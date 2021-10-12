@@ -409,9 +409,6 @@ test/modules/core/env.py -text
 test/modules/core/test_001_encoding.py -text
 test/modules/http2/__init__.py -text
 test/modules/http2/conftest.py -text
-test/modules/http2/data/nghttp-output-100k-1.txt -text
-test/modules/http2/data/nghttp-output-10k-1.txt -text
-test/modules/http2/data/nghttp-output-1k-1.txt -text
 test/modules/http2/env.py -text
 test/modules/http2/mod_h2test/mod_h2test.c -text
 test/modules/http2/mod_h2test/mod_h2test.h -text
