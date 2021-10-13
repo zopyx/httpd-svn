@@ -432,6 +432,7 @@ test/modules/http2/test_300_interim.py -text
 test/modules/http2/test_400_push.py -text
 test/modules/http2/test_401_early_hints.py -text
 test/modules/http2/test_500_proxy.py -text
+test/modules/http2/test_501_proxy_serverheader.py -text
 test/modules/http2/test_600_h2proxy.py -text
 test/modules/http2/test_700_load_get.py -text
 test/modules/http2/test_710_load_post_static.py -text
