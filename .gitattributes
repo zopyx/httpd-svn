@@ -2,6 +2,7 @@
 /.travis.yml -text
 build/PrintPath -text
 build/win32/apache.ico -text
+changes-entries/DirectorySlashNotFound.txt -text
 changes-entries/IndexForbiddenReturn404.txt -text
 changes-entries/ap_lingering_close-NULL.txt -text
 changes-entries/event-kill_at_total_daemons_limit.txt -text
