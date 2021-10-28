@@ -1053,6 +1053,8 @@ test/dbu
 test/gen
 test/httpdunit
 test/httpdunit.cases
+test/modules/.pytest_cache
+test/modules/core/.pytest_cache
 test/modules/http2/.deps
 test/modules/http2/.pytest_cache
 test/modules/http2/Makefile
