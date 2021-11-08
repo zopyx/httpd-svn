@@ -1042,6 +1042,7 @@ support/win32/Debug
 support/win32/Release
 support/win32/wintty.rc
 /tags
+test/*.bak
 test/*.lo
 test/.deps
 test/.libs
