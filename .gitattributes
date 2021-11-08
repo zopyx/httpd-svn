@@ -411,11 +411,21 @@ test/README.travis -text
 test/conftest.py -text
 test/modules/core/__init__.py -text
 test/modules/core/conftest.py -text
-test/modules/core/env.py -text
 test/modules/core/test_001_encoding.py -text
 test/modules/http2/__init__.py -text
 test/modules/http2/conftest.py -text
 test/modules/http2/env.py -text
+test/modules/http2/htdocs/cgi/echo.py -text
+test/modules/http2/htdocs/cgi/echohd.py -text
+test/modules/http2/htdocs/cgi/env.py -text
+test/modules/http2/htdocs/cgi/files/empty.txt -text
+test/modules/http2/htdocs/cgi/hecho.py -text
+test/modules/http2/htdocs/cgi/hello.py -text
+test/modules/http2/htdocs/cgi/mnot164.py -text
+test/modules/http2/htdocs/cgi/necho.py -text
+test/modules/http2/htdocs/cgi/upload.py -text
+test/modules/http2/htdocs/noh2/alive.json -text
+test/modules/http2/htdocs/noh2/index.html -text
 test/modules/http2/mod_h2test/mod_h2test.c -text
 test/modules/http2/mod_h2test/mod_h2test.h -text
 test/modules/http2/test_001_httpd_alive.py -text
@@ -507,19 +517,8 @@ test/pyhttpd/config.ini.in -text
 test/pyhttpd/curl.py -text
 test/pyhttpd/env.py -text
 test/pyhttpd/htdocs/alive.json -text
-test/pyhttpd/htdocs/cgi/echo.py -text
-test/pyhttpd/htdocs/cgi/echohd.py -text
-test/pyhttpd/htdocs/cgi/env.py -text
-test/pyhttpd/htdocs/cgi/files/empty.txt -text
-test/pyhttpd/htdocs/cgi/hecho.py -text
-test/pyhttpd/htdocs/cgi/hello.py -text
-test/pyhttpd/htdocs/cgi/mnot164.py -text
-test/pyhttpd/htdocs/cgi/necho.py -text
-test/pyhttpd/htdocs/cgi/upload.py -text
 test/pyhttpd/htdocs/forbidden.html -text
 test/pyhttpd/htdocs/index.html -text
-test/pyhttpd/htdocs/noh2/alive.json -text
-test/pyhttpd/htdocs/noh2/index.html -text
 test/pyhttpd/htdocs/test1/001.html -text
 test/pyhttpd/htdocs/test1/002.jpg -text svneol=unset#unset
 test/pyhttpd/htdocs/test1/003.html -text
@@ -534,25 +533,6 @@ test/pyhttpd/htdocs/test1/007.html -text
 test/pyhttpd/htdocs/test1/007/007.py -text
 test/pyhttpd/htdocs/test1/009.py -text
 test/pyhttpd/htdocs/test1/alive.json -text
-test/pyhttpd/htdocs/test1/apache.org-files/ant.jpg -text svneol=unset#unset
-test/pyhttpd/htdocs/test1/apache.org-files/asf_logo.png -text svneol=unset#unset
-test/pyhttpd/htdocs/test1/apache.org-files/async-ads.js -text
-test/pyhttpd/htdocs/test1/apache.org-files/async-ads.js.br -text svneol=unset#unset
-test/pyhttpd/htdocs/test1/apache.org-files/cse.js -text
-test/pyhttpd/htdocs/test1/apache.org-files/css.css -text
-test/pyhttpd/htdocs/test1/apache.org-files/default.css -text
-test/pyhttpd/htdocs/test1/apache.org-files/defaulten.css -text
-test/pyhttpd/htdocs/test1/apache.org-files/defaulten.js -text
-test/pyhttpd/htdocs/test1/apache.org-files/jquery-2.js -text
-test/pyhttpd/htdocs/test1/apache.org-files/jsapi.js -text
-test/pyhttpd/htdocs/test1/apache.org-files/min.css -text
-test/pyhttpd/htdocs/test1/apache.org-files/min.css.br -text svneol=unset#unset
-test/pyhttpd/htdocs/test1/apache.org-files/mrunit.jpg -text svneol=unset#unset
-test/pyhttpd/htdocs/test1/apache.org-files/search_box_icon.png -text svneol=unset#unset
-test/pyhttpd/htdocs/test1/apache.org-files/small-logo.png -text svneol=unset#unset
-test/pyhttpd/htdocs/test1/apache.org-files/styles.css -text
-test/pyhttpd/htdocs/test1/apache.org-files/synapse.jpg -text svneol=unset#unset
-test/pyhttpd/htdocs/test1/apache.org.html -text
 test/pyhttpd/htdocs/test1/index.html -text
 test/pyhttpd/htdocs/test2/006/006.css -text
 test/pyhttpd/htdocs/test2/10%abnormal.txt -text
