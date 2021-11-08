@@ -1,57 +1,8 @@
-D
+M
 dir
-/httpd/httpd/trunk/test/modules/http2/data
+/httpd/httpd/trunk/test
 
 
-
-
-D
-dir
-/httpd/httpd/trunk/test/pyhttpd/htdocs/noh2
-
-
-
-
-A
-dir
-/httpd/httpd/trunk/test/modules/http2/htdocs/cgi
-/httpd/httpd/trunk/test/pyhttpd/htdocs/cgi
-1894831
-
-
-D
-dir
-/httpd/httpd/trunk/test/pyhttpd/htdocs/test1/apache.org-files
-
-
-
-
-A
-dir
-/httpd/httpd/trunk/test/modules/http2/htdocs
-
-
-
-
-D
-dir
-/httpd/httpd/trunk/test/pyhttpd/htdocs/cgi
-
-
-
-
-D
-dir
-/httpd/httpd/trunk/test/pyhttpd/htdocs/ssl
-
-
-
-
-A
-dir
-/httpd/httpd/trunk/test/modules/http2/htdocs/noh2
-/httpd/httpd/trunk/test/pyhttpd/htdocs/noh2
-1894831
 
 
 
