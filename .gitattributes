@@ -513,6 +513,7 @@ test/pyhttpd/certs.py -text
 test/pyhttpd/conf.py -text
 test/pyhttpd/conf/httpd.conf.template -text
 test/pyhttpd/conf/mime.types -text
+test/pyhttpd/conf/stop.conf.template -text
 test/pyhttpd/conf/test.conf -text
 test/pyhttpd/config.ini.in -text
 test/pyhttpd/curl.py -text
