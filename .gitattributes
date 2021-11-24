@@ -9,6 +9,7 @@ changes-entries/event-kill_at_total_daemons_limit.txt -text
 changes-entries/h2_graceful_stall.txt -text
 changes-entries/http2_additions.txt -text
 changes-entries/md_2.4.8.txt -text
+changes-entries/md_2.4.9.txt -text
 changes-entries/proxy_connect_timeout.txt -text
 changes-entries/uwsgi-path_info.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
