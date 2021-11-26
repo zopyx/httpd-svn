@@ -6,6 +6,7 @@ changes-entries/DirectorySlashNotFound.txt -text
 changes-entries/IndexForbiddenReturn404.txt -text
 changes-entries/ap_lingering_close-NULL.txt -text
 changes-entries/event-kill_at_total_daemons_limit.txt -text
+changes-entries/h2_apr16_pollset.txt -text
 changes-entries/h2_graceful_stall.txt -text
 changes-entries/http2_additions.txt -text
 changes-entries/md_2.4.8.txt -text
