@@ -13,6 +13,7 @@ changes-entries/md_2.4.8.txt -text
 changes-entries/md_2.4.9.txt -text
 changes-entries/proxy_connect_timeout.txt -text
 changes-entries/proxy_half_close.txt -text
+changes-entries/tls_added.txt -text
 changes-entries/uwsgi-path_info.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
@@ -401,6 +402,30 @@ modules/proxy/mod_proxy_uwsgi.dsp -text
 modules/ssl/ssl_policies.h -text
 modules/ssl/ssl_policies.h.in -text
 modules/ssl/update_policies.py -text
+modules/tls/Makefile.in -text
+modules/tls/config2.m4 -text
+modules/tls/mod_tls.c -text
+modules/tls/mod_tls.h -text
+modules/tls/modules.mk -text
+modules/tls/tls_cache.c -text
+modules/tls/tls_cache.h -text
+modules/tls/tls_cert.c -text
+modules/tls/tls_cert.h -text
+modules/tls/tls_conf.c -text
+modules/tls/tls_conf.h -text
+modules/tls/tls_core.c -text
+modules/tls/tls_core.h -text
+modules/tls/tls_filter.c -text
+modules/tls/tls_filter.h -text
+modules/tls/tls_ocsp.c -text
+modules/tls/tls_ocsp.h -text
+modules/tls/tls_proto.c -text
+modules/tls/tls_proto.h -text
+modules/tls/tls_util.c -text
+modules/tls/tls_util.h -text
+modules/tls/tls_var.c -text
+modules/tls/tls_var.h -text
+modules/tls/tls_version.h -text
 os/netware/apache.xdc -text
 server/core.h -text
 server/ssl.c -text
