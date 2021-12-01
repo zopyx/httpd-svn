@@ -548,7 +548,6 @@ test/modules/tls/htdocs/b.mod-tls.test/resp-jitter.py -text
 test/modules/tls/htdocs/b.mod-tls.test/vars.py -text
 test/modules/tls/htdocs/index.html -text
 test/modules/tls/htdocs/index.json -text
-test/modules/tls/load_test.py -text
 test/modules/tls/test_01_apache.py -text
 test/modules/tls/test_02_conf.py -text
 test/modules/tls/test_03_sni.py -text
