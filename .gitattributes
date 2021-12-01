@@ -406,7 +406,6 @@ modules/tls/Makefile.in -text
 modules/tls/config2.m4 -text
 modules/tls/mod_tls.c -text
 modules/tls/mod_tls.h -text
-modules/tls/modules.mk -text
 modules/tls/tls_cache.c -text
 modules/tls/tls_cache.h -text
 modules/tls/tls_cert.c -text
