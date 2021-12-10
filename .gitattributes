@@ -1,6 +1,7 @@
 * text=auto !eol
 /.travis.yml -text
 build/win32/apache.ico -text
+changes-entries/tls_added.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
 docs/icons/alert.black.gif -text svneol=unset#image/gif
@@ -306,6 +307,7 @@ docs/manual/mod/mod_systemd.html.fr.utf8 -text
 docs/manual/mod/mod_systemd.xml -text
 docs/manual/mod/mod_systemd.xml.fr -text
 docs/manual/mod/mod_systemd.xml.meta -text
+docs/manual/mod/mod_tls.xml -text
 docs/manual/mod/quickreference.html.fr.utf8 -text
 docs/manual/style/xsl/list_for_prettify.xsl -text
 docs/server-status/feather.png -text svneol=unset#image/png
@@ -378,6 +380,29 @@ modules/md/mod_md_status.c -text
 modules/md/mod_md_status.h -text
 modules/proxy/mod_proxy_uwsgi.c -text
 modules/proxy/mod_proxy_uwsgi.dsp -text
+modules/tls/Makefile.in -text
+modules/tls/config2.m4 -text
+modules/tls/mod_tls.c -text
+modules/tls/mod_tls.h -text
+modules/tls/tls_cache.c -text
+modules/tls/tls_cache.h -text
+modules/tls/tls_cert.c -text
+modules/tls/tls_cert.h -text
+modules/tls/tls_conf.c -text
+modules/tls/tls_conf.h -text
+modules/tls/tls_core.c -text
+modules/tls/tls_core.h -text
+modules/tls/tls_filter.c -text
+modules/tls/tls_filter.h -text
+modules/tls/tls_ocsp.c -text
+modules/tls/tls_ocsp.h -text
+modules/tls/tls_proto.c -text
+modules/tls/tls_proto.h -text
+modules/tls/tls_util.c -text
+modules/tls/tls_util.h -text
+modules/tls/tls_var.c -text
+modules/tls/tls_var.h -text
+modules/tls/tls_version.h -text
 os/netware/apache.xdc -text
 server/ssl.c -text
 support/win32/ApacheMonitor.ico -text
