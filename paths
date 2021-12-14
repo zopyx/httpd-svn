@@ -1,34 +1,6 @@
 A
 dir
-/httpd/httpd/branches/2.4.x/test/modules/tls/htdocs/a.mod-tls.test
-
-
-
-
-A
-dir
-/httpd/httpd/branches/2.4.x/test/modules/tls/htdocs
-
-
-
-
-A
-dir
-/httpd/httpd/branches/2.4.x/test/modules/tls
-
-
-
-
-A
-dir
-/httpd/httpd/branches/2.4.x/test/modules/tls/htdocs/b.mod-tls.test/dir1
-
-
-
-
-A
-dir
-/httpd/httpd/branches/2.4.x/test/modules/tls/htdocs/b.mod-tls.test
+/httpd/httpd/branches/2.4.x/test/modules/core
 
 
 
