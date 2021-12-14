@@ -1007,6 +1007,7 @@ test/.pytest_cache
 test/Makefile
 test/a.out
 test/dbu
+test/gen
 test/httpdunit
 test/httpdunit.cases
 test/modules/http2/.deps
