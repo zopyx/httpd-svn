@@ -526,6 +526,11 @@ test/modules/md/test_900_notify.py -text
 test/modules/md/test_901_message.py -text
 test/modules/md/test_910_cleanups.py -text
 test/modules/md/test_920_status.py -text
+test/modules/proxy/__init__.py -text
+test/modules/proxy/conftest.py -text
+test/modules/proxy/env.py -text
+test/modules/proxy/test_01_http.py -text
+test/modules/proxy/test_02_unix.py -text
 test/modules/tls/__init__.py -text
 test/modules/tls/conf.py -text
 test/modules/tls/conftest.py -text
