@@ -306,7 +306,10 @@ docs/manual/mod/mod_systemd.html.fr.utf8 -text
 docs/manual/mod/mod_systemd.xml -text
 docs/manual/mod/mod_systemd.xml.fr -text
 docs/manual/mod/mod_systemd.xml.meta -text
+docs/manual/mod/mod_tls.html -text
+docs/manual/mod/mod_tls.html.en -text
 docs/manual/mod/mod_tls.xml -text
+docs/manual/mod/mod_tls.xml.meta -text
 docs/manual/mod/quickreference.html.fr.utf8 -text
 docs/manual/style/xsl/list_for_prettify.xsl -text
 docs/server-status/feather.png -text svneol=unset#image/png
