@@ -2,6 +2,7 @@
 /.travis.yml -text
 build/PrintPath -text
 build/win32/apache.ico -text
+changes-entries/CoreDumpDirectory-freebsd11.txt -text
 changes-entries/ap_regex_thread_local.txt -text
 changes-entries/bz_65769.txt -text
 changes-entries/mod_tls_link_issue_with_rust_1_56.txt -text
