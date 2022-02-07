@@ -5,6 +5,7 @@ build/win32/apache.ico -text
 changes-entries/CoreDumpDirectory-freebsd11.txt -text
 changes-entries/ap_regex_thread_local.txt -text
 changes-entries/bz_65769.txt -text
+changes-entries/mod_md_status_memory.txt -text
 changes-entries/mod_tls_link_issue_with_rust_1_56.txt -text
 changes-entries/reqtimeout_mode_init.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
