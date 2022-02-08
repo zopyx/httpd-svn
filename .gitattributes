@@ -3,6 +3,7 @@
 build/PrintPath -text
 build/win32/apache.ico -text
 changes-entries/ab-ssl-sense-fix.txt -text
+changes-entries/md_ignore_http_challenges.txt -text
 changes-entries/proxy_worker_name_384.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
