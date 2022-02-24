@@ -7,6 +7,7 @@ changes-entries/ab-rampdelay.txt -text
 changes-entries/ab-ssl-sense-fix.txt -text
 changes-entries/http2_request_scheme.txt -text
 changes-entries/md_ignore_http_challenges.txt -text
+changes-entries/mpm_child_stopped.txt -text
 changes-entries/pr65881.txt -text
 changes-entries/proxy_worker_name_384.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
