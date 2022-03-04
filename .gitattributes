@@ -1,6 +1,7 @@
 * text=auto !eol
 /.travis.yml -text
 build/win32/apache.ico -text
+changes-entries/pr65881.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
 docs/icons/alert.black.gif -text svneol=unset#image/gif
@@ -457,6 +458,7 @@ test/modules/http2/test_400_push.py -text
 test/modules/http2/test_401_early_hints.py -text
 test/modules/http2/test_500_proxy.py -text
 test/modules/http2/test_501_proxy_serverheader.py -text
+test/modules/http2/test_502_proxy_port.py -text
 test/modules/http2/test_600_h2proxy.py -text
 test/modules/http2/test_700_load_get.py -text
 test/modules/http2/test_710_load_post_static.py -text
