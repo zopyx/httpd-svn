@@ -2,6 +2,7 @@
 /.travis.yml -text
 build/PrintPath -text
 build/win32/apache.ico -text
+changes-entries/AP_MAX_LIMIT_XML_BODY.diff -text
 changes-entries/ab-keepalivefix.txt -text
 changes-entries/ab-rampdelay.txt -text
 changes-entries/ab-ssl-sense-fix.txt -text
