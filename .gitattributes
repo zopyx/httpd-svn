@@ -5,6 +5,7 @@ build/win32/apache.ico -text
 changes-entries/ab-keepalivefix.txt -text
 changes-entries/ab-rampdelay.txt -text
 changes-entries/ab-ssl-sense-fix.txt -text
+changes-entries/discard_body.diff -text
 changes-entries/http2_request_scheme.txt -text
 changes-entries/md_ignore_http_challenges.txt -text
 changes-entries/mpm_child_stopped.txt -text
