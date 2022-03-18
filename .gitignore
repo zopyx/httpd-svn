@@ -36,6 +36,7 @@ build/apr_common.m4
 build/config.guess
 build/config.sub
 build/config_vars.mk
+build/config_vars.out
 build/config_vars.sh
 build/find_apr.m4
 build/find_apu.m4
@@ -49,6 +50,8 @@ build/win32/httpd.rc
 build/win32/libhttpd.aps
 build/win32/libhttpd.rc
 /buildmk.stamp
+/check
+/clog
 /config.cache
 /config.log
 /config.nice
