@@ -419,6 +419,7 @@ modules/tls/tls_var.h -text
 modules/tls/tls_version.h -text
 os/netware/apache.xdc -text
 server/core.h -text
+server/headers_bucket.c -text
 server/ssl.c -text
 support/win32/ApacheMonitor.ico -text
 support/win32/apache_header.bmp -text
