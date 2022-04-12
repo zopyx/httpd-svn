@@ -5,6 +5,7 @@ build/win32/apache.ico -text
 changes-entries/core_ap_escape_quotes.txt -text
 changes-entries/core_response_buckets.txt -text
 changes-entries/core_secondary_conn.txt -text
+changes-entries/event_note_child_stopped.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
 docs/icons/alert.black.gif -text svneol=unset#image/gif
