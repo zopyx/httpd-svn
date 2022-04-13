@@ -3,6 +3,7 @@
 build/PrintPath -text
 build/win32/apache.ico -text
 changes-entries/core_ap_escape_quotes.txt -text
+changes-entries/core_request_buckets.txt -text
 changes-entries/core_response_buckets.txt -text
 changes-entries/core_secondary_conn.txt -text
 changes-entries/event_note_child_stopped.txt -text
