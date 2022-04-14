@@ -437,7 +437,10 @@ test/README.travis -text
 test/conftest.py -text
 test/modules/core/__init__.py -text
 test/modules/core/conftest.py -text
+test/modules/core/env.py -text
+test/modules/core/htdocs/cgi/delay.py -text
 test/modules/core/test_001_encoding.py -text
+test/modules/core/test_002_restarts.py -text
 test/modules/http1/__init__.py -text
 test/modules/http1/conftest.py -text
 test/modules/http1/env.py -text
