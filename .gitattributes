@@ -2,6 +2,7 @@
 /.travis.yml -text
 build/PrintPath -text
 build/win32/apache.ico -text
+changes-entries/ab_tls13.txt -text
 changes-entries/core_ap_escape_quotes.txt -text
 changes-entries/core_request_buckets.txt -text
 changes-entries/core_response_buckets.txt -text
