@@ -1,6 +1,9 @@
 * text=auto !eol
 /.travis.yml -text
 build/win32/apache.ico -text
+changes-entries/md_auto_status.txt -text
+changes-entries/md_tailscale.txt -text
+changes-entries/md_timeperiod_null.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
 docs/icons/alert.black.gif -text svneol=unset#image/gif
@@ -359,6 +362,8 @@ modules/md/md_store.c -text
 modules/md/md_store.h -text
 modules/md/md_store_fs.c -text
 modules/md/md_store_fs.h -text
+modules/md/md_tailscale.c -text
+modules/md/md_tailscale.h -text
 modules/md/md_time.c -text
 modules/md/md_time.h -text
 modules/md/md_util.c -text
@@ -509,6 +514,7 @@ test/modules/md/test_741_setup_errors.py -text
 test/modules/md/test_750_eab.py -text
 test/modules/md/test_751_sectigo.py -text
 test/modules/md/test_752_zerossl.py -text
+test/modules/md/test_780_tailscale.py -text
 test/modules/md/test_800_must_staple.py -text
 test/modules/md/test_801_stapling.py -text
 test/modules/md/test_810_ec.py -text
