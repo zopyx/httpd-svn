@@ -11,6 +11,7 @@ changes-entries/core_secondary_conn.txt -text
 changes-entries/event_note_child_stopped.txt -text
 changes-entries/h2_request_buckets.txt -text
 changes-entries/md_auto_status.txt -text
+changes-entries/md_ocsp_update.txt -text
 changes-entries/md_tailscale.txt -text
 changes-entries/md_timeperiod_null.txt -text
 changes-entries/mod_heartmonitor-HeartbeatMaxServers.diff -text
