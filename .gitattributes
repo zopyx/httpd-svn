@@ -1,11 +1,6 @@
 * text=auto !eol
 /.travis.yml -text
 build/win32/apache.ico -text
-changes-entries/md_auto_status.txt -text
-changes-entries/md_ocsp_update.txt -text
-changes-entries/md_tailscale.txt -text
-changes-entries/md_timeperiod_null.txt -text
-changes-entries/mod_heartmonitor-HeartbeatMaxServers.diff -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
 docs/icons/alert.black.gif -text svneol=unset#image/gif
