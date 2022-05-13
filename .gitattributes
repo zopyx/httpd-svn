@@ -10,6 +10,7 @@ changes-entries/core_response_buckets.txt -text
 changes-entries/core_secondary_conn.txt -text
 changes-entries/event_note_child_stopped.txt -text
 changes-entries/h2_request_buckets.txt -text
+changes-entries/md_acme_failover.txt -text
 changes-entries/md_auto_status.txt -text
 changes-entries/md_ocsp_update.txt -text
 changes-entries/md_tailscale.txt -text
@@ -556,6 +557,7 @@ test/modules/md/test_750_eab.py -text
 test/modules/md/test_751_sectigo.py -text
 test/modules/md/test_752_zerossl.py -text
 test/modules/md/test_780_tailscale.py -text
+test/modules/md/test_790_failover.py -text
 test/modules/md/test_800_must_staple.py -text
 test/modules/md/test_801_stapling.py -text
 test/modules/md/test_810_ec.py -text
