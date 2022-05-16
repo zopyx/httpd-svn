@@ -1,6 +1,7 @@
 * text=auto !eol
 /.travis.yml -text
 build/win32/apache.ico -text
+changes-entries/md_acme_failover.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
 docs/icons/alert.black.gif -text svneol=unset#image/gif
@@ -512,6 +513,7 @@ test/modules/md/test_750_eab.py -text
 test/modules/md/test_751_sectigo.py -text
 test/modules/md/test_752_zerossl.py -text
 test/modules/md/test_780_tailscale.py -text
+test/modules/md/test_790_failover.py -text
 test/modules/md/test_800_must_staple.py -text
 test/modules/md/test_801_stapling.py -text
 test/modules/md/test_810_ec.py -text
