@@ -8,6 +8,7 @@ changes-entries/core_ap_escape_quotes.txt -text
 changes-entries/core_request_buckets.txt -text
 changes-entries/core_response_buckets.txt -text
 changes-entries/core_secondary_conn.txt -text
+changes-entries/event_early_killed_children.txt -text
 changes-entries/event_note_child_stopped.txt -text
 changes-entries/h2_request_buckets.txt -text
 changes-entries/md_acme_failover.txt -text
