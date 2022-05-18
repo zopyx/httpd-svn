@@ -2,23 +2,6 @@
 /.travis.yml -text
 build/PrintPath -text
 build/win32/apache.ico -text
-changes-entries/ab_tls13.txt -text
-changes-entries/ab_workers.txt -text
-changes-entries/core_ap_escape_quotes.txt -text
-changes-entries/core_request_buckets.txt -text
-changes-entries/core_response_buckets.txt -text
-changes-entries/core_secondary_conn.txt -text
-changes-entries/event_early_killed_children.txt -text
-changes-entries/event_note_child_stopped.txt -text
-changes-entries/h2_request_buckets.txt -text
-changes-entries/md_acme_failover.txt -text
-changes-entries/md_auto_status.txt -text
-changes-entries/md_ocsp_update.txt -text
-changes-entries/md_tailscale.txt -text
-changes-entries/md_timeperiod_null.txt -text
-changes-entries/mod_heartmonitor-HeartbeatMaxServers.diff -text
-changes-entries/osx_nopush.txt -text
-changes-entries/pr66037.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
 docs/icons/alert.black.gif -text svneol=unset#image/gif
