@@ -17,6 +17,7 @@
 /.libs
 /.project
 /.pytest_cache
+/.vs
 /Apache.ncb
 /Apache.opt
 /Apache.sln
