@@ -3,6 +3,7 @@
 build/PrintPath -text
 build/win32/apache.ico -text
 changes-entries/h2_trailers.txt -text
+changes-entries/md_locks_and_fix.txt -text
 changes-entries/ssl_proxy_bind.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
@@ -547,6 +548,7 @@ test/modules/md/test_790_failover.py -text
 test/modules/md/test_800_must_staple.py -text
 test/modules/md/test_801_stapling.py -text
 test/modules/md/test_810_ec.py -text
+test/modules/md/test_820_locks.py -text
 test/modules/md/test_900_notify.py -text
 test/modules/md/test_901_message.py -text
 test/modules/md/test_910_cleanups.py -text
