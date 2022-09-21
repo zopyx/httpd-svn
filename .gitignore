@@ -1089,6 +1089,7 @@ test/modules/http2/mod_h2test/*.slo
 test/modules/md/.pytest_cache
 test/perl-framework
 test/pyhttpd/config.ini
+test/pyhttpd/mod_aptest/*.slo
 test/sni
 test/test-writev
 test/test_date

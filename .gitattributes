@@ -621,6 +621,7 @@ test/pyhttpd/htdocs/test2/10%abnormal.txt -text
 test/pyhttpd/htdocs/test2/alive.json -text
 test/pyhttpd/htdocs/test2/x%2f.test -text
 test/pyhttpd/log.py -text
+test/pyhttpd/mod_aptest/mod_aptest.c -text
 test/pyhttpd/nghttp.py -text
 test/pyhttpd/result.py -text
 test/test_travis_conditions.sh -text
