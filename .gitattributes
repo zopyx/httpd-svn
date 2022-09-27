@@ -328,6 +328,8 @@ modules/http2/h2_c2_filter.c -text
 modules/http2/h2_c2_filter.h -text
 modules/http2/h2_conn_ctx.c -text
 modules/http2/h2_conn_ctx.h -text
+modules/http2/h2_headers.c -text
+modules/http2/h2_headers.h -text
 modules/http2/h2_protocol.c -text
 modules/http2/h2_protocol.h -text
 modules/loggers/mod_log_json.c -text
