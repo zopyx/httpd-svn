@@ -462,6 +462,7 @@ test/modules/http1/test_007_strict.py -text
 test/modules/http2/__init__.py -text
 test/modules/http2/conftest.py -text
 test/modules/http2/env.py -text
+test/modules/http2/htdocs/cgi/alive.json -text
 test/modules/http2/htdocs/cgi/echo.py -text
 test/modules/http2/htdocs/cgi/echohd.py -text
 test/modules/http2/htdocs/cgi/env.py -text
@@ -491,6 +492,7 @@ test/modules/http2/test_106_shutdown.py -text
 test/modules/http2/test_200_header_invalid.py -text
 test/modules/http2/test_201_header_conditional.py -text
 test/modules/http2/test_202_trailer.py -text
+test/modules/http2/test_203_rfc9113.py -text
 test/modules/http2/test_300_interim.py -text
 test/modules/http2/test_400_push.py -text
 test/modules/http2/test_401_early_hints.py -text
