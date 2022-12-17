@@ -6,6 +6,7 @@ changes-entries/DAVLockDiscovery.txt -text
 changes-entries/DAVReadOnly_in_dav_method_propfind.txt -text
 changes-entries/enablereuse.txt -text
 changes-entries/h2_header_strictness.txt -text
+changes-entries/h2_proxy_content_type.txt -text
 changes-entries/h2_proxy_host.txt -text
 changes-entries/h2_trailers.txt -text
 changes-entries/md_locks_and_fix.txt -text
