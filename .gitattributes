@@ -2,6 +2,7 @@
 /.travis.yml -text
 build/win32/apache.ico -text
 changes-entries/DAVReadOnly_in_dav_method_propfind.txt -text
+changes-entries/h2_proxy_content_type.txt -text
 changes-entries/http2_v2.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
