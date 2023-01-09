@@ -1,4 +1,5 @@
 * text=auto !eol
+.github/workflows/linux.yml -text
 /.travis.yml -text
 build/PrintPath -text
 build/win32/apache.ico -text
