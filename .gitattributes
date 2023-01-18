@@ -6,6 +6,7 @@ build/win32/apache.ico -text
 changes-entries/DAVLockDiscovery.txt -text
 changes-entries/DAVReadOnly_in_dav_method_propfind.txt -text
 changes-entries/enablereuse.txt -text
+changes-entries/h2-rst-access-500-fix.txt -text
 changes-entries/h2_header_strictness.txt -text
 changes-entries/h2_proxy_content_type.txt -text
 changes-entries/h2_proxy_host.txt -text
