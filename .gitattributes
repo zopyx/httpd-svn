@@ -7,6 +7,7 @@ changes-entries/DAVReadOnly_in_dav_method_propfind.txt -text
 changes-entries/enablereuse.txt -text
 changes-entries/h2-rst-access-500-fix.txt -text
 changes-entries/h2_header_strictness.txt -text
+changes-entries/h2_max_data_frame_len.txt -text
 changes-entries/h2_proxy_content_type.txt -text
 changes-entries/h2_proxy_host.txt -text
 changes-entries/h2_trailers.txt -text
@@ -496,6 +497,7 @@ test/modules/http2/test_103_upgrade.py -text
 test/modules/http2/test_104_padding.py -text
 test/modules/http2/test_105_timeout.py -text
 test/modules/http2/test_106_shutdown.py -text
+test/modules/http2/test_107_frame_lengths.py -text
 test/modules/http2/test_200_header_invalid.py -text
 test/modules/http2/test_201_header_conditional.py -text
 test/modules/http2/test_202_trailer.py -text
