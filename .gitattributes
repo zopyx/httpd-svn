@@ -2,21 +2,6 @@
 .github/workflows/linux.yml -text
 build/PrintPath -text
 build/win32/apache.ico -text
-changes-entries/DAVLockDiscovery.txt -text
-changes-entries/DAVReadOnly_in_dav_method_propfind.txt -text
-changes-entries/enablereuse.txt -text
-changes-entries/h2-rst-access-500-fix.txt -text
-changes-entries/h2_header_strictness.txt -text
-changes-entries/h2_max_data_frame_len.txt -text
-changes-entries/h2_proxy_content_type.txt -text
-changes-entries/h2_proxy_host.txt -text
-changes-entries/h2_trailers.txt -text
-changes-entries/mapping_encode.txt -text
-changes-entries/md_locks_and_fix.txt -text
-changes-entries/pr66421.txt -text
-changes-entries/proxy_uwsgi_response_validation.txt -text
-changes-entries/rotatlogs_truncate_rotated.txt -text
-changes-entries/ssl_proxy_bind.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
 docs/icons/alert.black.gif -text svneol=unset#image/gif
