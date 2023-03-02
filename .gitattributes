@@ -1,5 +1,5 @@
 * text=auto !eol
-/.travis.yml -text
+.github/workflows/linux.yml -text
 build/win32/apache.ico -text
 changes-entries/h2-rst-access-500-fix.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
@@ -428,8 +428,8 @@ support/win32/aprun.ico -text
 support/win32/apstop.ico -text
 support/win32/srun.bmp svneol=native#unset
 support/win32/sstop.bmp svneol=native#unset
+test/README.ci -text
 test/README.pytest -text
-test/README.travis -text
 test/conftest.py -text
 test/modules/core/__init__.py -text
 test/modules/core/conftest.py -text
