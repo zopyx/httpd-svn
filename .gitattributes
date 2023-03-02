@@ -14,6 +14,7 @@ changes-entries/h2_trailers.txt -text
 changes-entries/mapping_encode.txt -text
 changes-entries/md_locks_and_fix.txt -text
 changes-entries/pr66421.txt -text
+changes-entries/proxy_uwsgi_response_validation.txt -text
 changes-entries/rotatlogs_truncate_rotated.txt -text
 changes-entries/ssl_proxy_bind.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
