@@ -11,6 +11,7 @@ changes-entries/h2_max_data_frame_len.txt -text
 changes-entries/h2_proxy_content_type.txt -text
 changes-entries/h2_proxy_host.txt -text
 changes-entries/h2_trailers.txt -text
+changes-entries/mapping_encode.txt -text
 changes-entries/md_locks_and_fix.txt -text
 changes-entries/pr66421.txt -text
 changes-entries/rotatlogs_truncate_rotated.txt -text
