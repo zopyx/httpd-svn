@@ -2,6 +2,7 @@
 .github/workflows/linux.yml -text
 build/win32/apache.ico -text
 changes-entries/h2-rst-access-500-fix.txt -text
+changes-entries/md_v2.4.21.txt -text
 changes-entries/pr66421.txt -text
 changes-entries/rotatlogs_truncate_rotated.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
