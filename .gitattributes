@@ -2,6 +2,7 @@
 .github/workflows/linux.yml -text
 build/PrintPath -text
 build/win32/apache.ico -text
+changes-entries/errorlogformat.txt -text
 changes-entries/md_v2.4.21.txt -text
 changes-entries/rewrite-bctls -text
 changes-entries/rewrite-escape.diff -text
