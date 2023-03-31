@@ -5,6 +5,7 @@ build/win32/apache.ico -text
 changes-entries/errorlogformat.txt -text
 changes-entries/http2_pr66539.txt -text
 changes-entries/md_v2.4.21.txt -text
+changes-entries/proxy_check_path.txt -text
 changes-entries/rewrite-bctls -text
 changes-entries/rewrite-escape.diff -text
 changes-entries/rewrite-qsd-regression.diff -text
