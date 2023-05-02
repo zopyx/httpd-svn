@@ -1018,6 +1018,7 @@ test/modules/http2/config.ini
 test/modules/http2/gen
 test/modules/http2/mod_h2test/*.slo
 test/pyhttpd/config.ini
+test/pyhttpd/mod_aptest/*.slo
 test/sni
 test/test-writev
 test/test_date
