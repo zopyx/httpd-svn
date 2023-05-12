@@ -2,6 +2,7 @@
 .github/workflows/linux.yml -text
 build/PrintPath -text
 build/win32/apache.ico -text
+changes-entries/h2_early_hints_and_fixes.txt -text
 changes-entries/tls-rustls-update.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
@@ -492,6 +493,8 @@ test/modules/http2/htdocs/cgi/hello.py -text
 test/modules/http2/htdocs/cgi/mnot164.py -text
 test/modules/http2/htdocs/cgi/necho.py -text
 test/modules/http2/htdocs/cgi/requestparser.py -text
+test/modules/http2/htdocs/cgi/ssi/include.inc -text
+test/modules/http2/htdocs/cgi/ssi/test.html -text
 test/modules/http2/htdocs/cgi/upload.py -text
 test/modules/http2/htdocs/noh2/alive.json -text
 test/modules/http2/htdocs/noh2/index.html -text
@@ -503,6 +506,9 @@ test/modules/http2/test_003_get.py -text
 test/modules/http2/test_004_post.py -text
 test/modules/http2/test_005_files.py -text
 test/modules/http2/test_006_assets.py -text
+test/modules/http2/test_007_ssi.py -text
+test/modules/http2/test_008_ranges.py -text
+test/modules/http2/test_009_timing.py -text
 test/modules/http2/test_100_conn_reuse.py -text
 test/modules/http2/test_101_ssl_reneg.py -text
 test/modules/http2/test_102_require.py -text
