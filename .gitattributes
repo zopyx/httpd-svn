@@ -531,6 +531,7 @@ test/modules/http2/test_500_proxy.py -text
 test/modules/http2/test_501_proxy_serverheader.py -text
 test/modules/http2/test_502_proxy_port.py -text
 test/modules/http2/test_600_h2proxy.py -text
+test/modules/http2/test_601_h2proxy_twisted.py -text
 test/modules/http2/test_700_load_get.py -text
 test/modules/http2/test_710_load_post_static.py -text
 test/modules/http2/test_711_load_post_cgi.py -text
