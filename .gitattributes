@@ -3,6 +3,7 @@
 build/PrintPath -text
 build/win32/apache.ico -text
 changes-entries/h2_early_hints_and_fixes.txt -text
+changes-entries/h2_v2.0.18.txt -text
 changes-entries/pr66597.txt -text
 changes-entries/proxy_http2_retries.txt -text
 changes-entries/tls-rustls-update.txt -text
