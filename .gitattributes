@@ -6,6 +6,7 @@ changes-entries/h2_early_hints_and_fixes.txt -text
 changes-entries/h2_v2.0.18.txt -text
 changes-entries/pr66597.txt -text
 changes-entries/proxy_http2_retries.txt -text
+changes-entries/resp_passed.txt -text
 changes-entries/tls-rustls-update.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
