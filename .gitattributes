@@ -6,6 +6,7 @@ changes-entries/h2_early_hints_and_fixes.txt -text
 changes-entries/h2_flush_fix.txt -text
 changes-entries/h2_pr66646.txt -text
 changes-entries/h2_v2.0.18.txt -text
+changes-entries/h2_websockets.txt -text
 changes-entries/pr66597.txt -text
 changes-entries/proxy_http2_retries.txt -text
 changes-entries/resp_passed.txt -text
@@ -359,6 +360,8 @@ modules/http2/h2_headers.c -text
 modules/http2/h2_headers.h -text
 modules/http2/h2_protocol.c -text
 modules/http2/h2_protocol.h -text
+modules/http2/h2_ws.c -text
+modules/http2/h2_ws.h -text
 modules/loggers/mod_log_json.c -text
 modules/loggers/mod_log_json.dsp -text
 modules/md/Makefile.in -text
@@ -464,6 +467,8 @@ support/win32/srun.bmp svneol=native#unset
 support/win32/sstop.bmp svneol=native#unset
 test/README.ci -text
 test/README.pytest -text
+test/clients/Makefile.in -text
+test/clients/h2ws.c -text
 test/conftest.py -text
 test/modules/core/__init__.py -text
 test/modules/core/conftest.py -text
@@ -540,6 +545,8 @@ test/modules/http2/test_700_load_get.py -text
 test/modules/http2/test_710_load_post_static.py -text
 test/modules/http2/test_711_load_post_cgi.py -text
 test/modules/http2/test_712_buffering.py -text
+test/modules/http2/test_800_websockets.py -text
+test/modules/http2/ws_server.py -text
 test/modules/md/__init__.py -text
 test/modules/md/conftest.py -text
 test/modules/md/data/store_migrate/1.0/sample1/accounts/ACME-localhost-0000/account.json -text
@@ -666,6 +673,7 @@ test/pyhttpd/log.py -text
 test/pyhttpd/mod_aptest/mod_aptest.c -text
 test/pyhttpd/nghttp.py -text
 test/pyhttpd/result.py -text
+test/pyhttpd/ws_util.py -text
 test/test_travis_conditions.sh -text
 test/travis_Dockerfile_slapd -text
 test/travis_Dockerfile_slapd.centos7 -text
