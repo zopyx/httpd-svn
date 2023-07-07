@@ -6,6 +6,7 @@ changes-entries/h2_flush_fix.txt -text
 changes-entries/h2_max_data_frame_len.txt -text
 changes-entries/h2_pr66646.txt -text
 changes-entries/h2_v2.0.18.txt -text
+changes-entries/ldap-rebind.txt -text
 changes-entries/pr66597.txt -text
 changes-entries/pr66626.txt -text
 changes-entries/proxy_http2_retries.txt -text
