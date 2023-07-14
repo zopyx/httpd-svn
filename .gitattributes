@@ -9,6 +9,7 @@ changes-entries/h2_pr66646.txt -text
 changes-entries/h2_proxyrequests.txt -text
 changes-entries/h2_v2.0.18.txt -text
 changes-entries/h2_websockets.txt -text
+changes-entries/md_v2.4.23.txt -text
 changes-entries/pr66597.txt -text
 changes-entries/pr66672.txt -text
 changes-entries/proxy_http2_retries.txt -text
@@ -567,6 +568,7 @@ test/modules/md/data/test_conf_validate/test_014.conf -text
 test/modules/md/data/test_drive/test1.example.org.conf -text
 test/modules/md/data/test_roundtrip/temp.conf -text
 test/modules/md/dns01.py -text
+test/modules/md/dns01_v2.py -text
 test/modules/md/http_challenge_foobar.py -text
 test/modules/md/md_acme.py -text
 test/modules/md/md_cert_util.py -text
