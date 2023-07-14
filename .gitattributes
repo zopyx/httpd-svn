@@ -9,6 +9,7 @@ changes-entries/h2_v2.0.18.txt -text
 changes-entries/ldap-rebind.txt -text
 changes-entries/pr66597.txt -text
 changes-entries/pr66626.txt -text
+changes-entries/pr66672.txt -text
 changes-entries/proxy_http2_retries.txt -text
 changes-entries/tls-rustls-update.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
