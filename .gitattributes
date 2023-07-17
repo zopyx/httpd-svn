@@ -2,6 +2,7 @@
 .github/workflows/linux.yml -text
 build/PrintPath -text
 build/win32/apache.ico -text
+changes-entries/alias-preserve-path.txt -text
 changes-entries/apxs-i-wo-n.txt -text
 changes-entries/h2_early_hints_and_fixes.txt -text
 changes-entries/h2_flush_fix.txt -text
