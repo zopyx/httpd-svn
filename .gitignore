@@ -1006,6 +1006,9 @@ test/.libs
 test/.pytest_cache
 test/Makefile
 test/a.out
+test/clients/.deps
+test/clients/Makefile
+test/clients/h2ws
 test/dbu
 test/gen
 test/httpdunit
