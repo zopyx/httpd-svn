@@ -1,6 +1,7 @@
 * text=auto !eol
 .github/workflows/linux.yml -text
 build/win32/apache.ico -text
+changes-entries/h2_cleanup.txt -text
 changes-entries/h2_early_hints_and_fixes.txt -text
 changes-entries/h2_flush_fix.txt -text
 changes-entries/h2_max_data_frame_len.txt -text
