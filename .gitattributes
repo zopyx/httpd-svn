@@ -1,27 +1,6 @@
 * text=auto !eol
 .github/workflows/linux.yml -text
 build/win32/apache.ico -text
-changes-entries/h2_cleanup.txt -text
-changes-entries/h2_early_hints_and_fixes.txt -text
-changes-entries/h2_flush_fix.txt -text
-changes-entries/h2_max_data_frame_len.txt -text
-changes-entries/h2_pr66646.txt -text
-changes-entries/h2_proxy_errors.txt -text
-changes-entries/h2_proxy_forwarded_host.txt -text
-changes-entries/h2_proxyrequests.txt -text
-changes-entries/h2_stream_timeout.txt -text
-changes-entries/h2_v2.0.18.txt -text
-changes-entries/h2_websockets.txt -text
-changes-entries/ldap-rebind.txt -text
-changes-entries/md_v2.4.23.txt -text
-changes-entries/md_v2.4.24.txt -text
-changes-entries/mime_update.txt -text
-changes-entries/pr66597.txt -text
-changes-entries/pr66626.txt -text
-changes-entries/pr66672.txt -text
-changes-entries/pr66801.txt -text
-changes-entries/proxy_http2_retries.txt -text
-changes-entries/tls-rustls-update.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
 docs/icons/alert.black.gif -text svneol=unset#image/gif
