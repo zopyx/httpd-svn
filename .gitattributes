@@ -21,6 +21,7 @@ changes-entries/md_v2.4.25.txt -text
 changes-entries/pr66597.txt -text
 changes-entries/pr66672.txt -text
 changes-entries/pr66801.txt -text
+changes-entries/pr68080.txt -text
 changes-entries/proxy_http2_retries.txt -text
 changes-entries/resp_passed.txt -text
 changes-entries/tls-rustls-update.txt -text
