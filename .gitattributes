@@ -15,6 +15,7 @@ changes-entries/h2_proxyrequests.txt -text
 changes-entries/h2_stream_timeout.txt -text
 changes-entries/h2_v2.0.18.txt -text
 changes-entries/h2_websockets.txt -text
+changes-entries/ldap_status.txt -text
 changes-entries/md_v2.4.23.txt -text
 changes-entries/md_v2.4.24.txt -text
 changes-entries/md_v2.4.25.txt -text
