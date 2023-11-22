@@ -2,6 +2,7 @@
 .github/workflows/linux.yml -text
 build/PrintPath -text
 build/win32/apache.ico -text
+changes-entries/ab-source-address.txt -text
 changes-entries/alias-preserve-path.txt -text
 changes-entries/apxs-i-wo-n.txt -text
 changes-entries/davlockdbtype.txt -text
