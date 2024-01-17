@@ -8,6 +8,7 @@ changes-entries/apxs-i-wo-n.txt -text
 changes-entries/davlockdbtype.txt -text
 changes-entries/flushing-chunks.txt -text
 changes-entries/h2_cleanup.txt -text
+changes-entries/h2_date_and_bucket_leak.txt -text
 changes-entries/h2_early_hints_and_fixes.txt -text
 changes-entries/h2_flush_fix.txt -text
 changes-entries/h2_pr66646.txt -text
