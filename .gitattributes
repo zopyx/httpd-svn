@@ -1,5 +1,6 @@
 * text=auto !eol
 .github/workflows/linux.yml -text
+/README.md -text
 build/PrintPath -text
 build/win32/apache.ico -text
 changes-entries/ab-source-address.txt -text
