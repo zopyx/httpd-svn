@@ -1,6 +1,7 @@
 * text=auto !eol
 .github/workflows/linux.yml -text
 build/win32/apache.ico -text
+changes-entries/ssl-proxy-chain-certs.txt -text
 changes-entries/xmlchar.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
