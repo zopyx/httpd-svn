@@ -1,7 +1,6 @@
 * text=auto !eol
 .github/workflows/linux.yml -text
 build/win32/apache.ico -text
-changes-entries/mod_slotmem_shm.txt -text
 changes-entries/pr61574.txt -text
 changes-entries/ssl-proxy-chain-certs.txt -text
 changes-entries/xmlchar.txt -text
