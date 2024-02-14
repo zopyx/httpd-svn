@@ -26,6 +26,7 @@ changes-entries/md_v2.4.23.txt -text
 changes-entries/md_v2.4.24.txt -text
 changes-entries/md_v2.4.25.txt -text
 changes-entries/mod_headers-edit_all.txt -text
+changes-entries/mod_slotmem_shm.txt -text
 changes-entries/openssl3.txt -text
 changes-entries/pr65091.txt -text
 changes-entries/pr66597.txt -text
