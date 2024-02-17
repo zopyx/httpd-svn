@@ -277,6 +277,8 @@ docs/icons/world2.gif -text svneol=unset#image/gif
 docs/icons/world2.png -text svneol=unset#image/png
 docs/icons/xml.png -text svneol=unset#image/png
 docs/manual/developer/new_api_2_6.html.en.utf8 -text
+docs/manual/dso.html.es.utf8 -text
+docs/manual/dso.xml.es -text
 docs/manual/getting-started.html.ru.utf8 -text
 docs/manual/getting-started.xml.ru -text
 docs/manual/howto/encrypt.html.fr.utf8 -text
