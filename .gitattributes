@@ -36,6 +36,7 @@ changes-entries/pr68080.txt -text
 changes-entries/proxy_http2_retries.txt -text
 changes-entries/resp_passed.txt -text
 changes-entries/ssl-providers.txt -text
+changes-entries/start-threads.txt -text
 changes-entries/tls-rustls-update.txt -text
 changes-entries/xmlchar.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
