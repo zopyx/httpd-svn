@@ -2,6 +2,7 @@
 .github/workflows/linux.yml -text
 build/win32/apache.ico -text
 changes-entries/add-CGIScriptTimeout.txt -text
+changes-entries/h2_date_and_bucket_leak.txt -text
 changes-entries/mod_slotmem_shm.txt -text
 changes-entries/pr61574.txt -text
 changes-entries/pr65091.txt -text
