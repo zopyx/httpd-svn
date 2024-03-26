@@ -1,13 +1,6 @@
 * text=auto !eol
 .github/workflows/linux.yml -text
 build/win32/apache.ico -text
-changes-entries/add-CGIScriptTimeout.txt -text
-changes-entries/h2_date_and_bucket_leak.txt -text
-changes-entries/mod_slotmem_shm.txt -text
-changes-entries/pr61574.txt -text
-changes-entries/pr65091.txt -text
-changes-entries/ssl-proxy-chain-certs.txt -text
-changes-entries/xmlchar.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
 docs/icons/alert.black.gif -text svneol=unset#image/gif
