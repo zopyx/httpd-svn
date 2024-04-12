@@ -40,6 +40,7 @@ changes-entries/ssl-providers.txt -text
 changes-entries/start-threads.txt -text
 changes-entries/systemd-selinux.patch -text
 changes-entries/tls-rustls-update.txt -text
+changes-entries/worker_exit.txt -text
 changes-entries/xmlchar.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
