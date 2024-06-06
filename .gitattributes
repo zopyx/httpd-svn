@@ -1,6 +1,7 @@
 * text=auto !eol
 .github/workflows/linux.yml -text
 build/win32/apache.ico -text
+changes-entries/md_2.4.26.txt -text
 changes-entries/mod_tls_v0.9.0.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
@@ -512,6 +513,7 @@ test/modules/md/data/test_conf_validate/test_014.conf -text
 test/modules/md/data/test_drive/test1.example.org.conf -text
 test/modules/md/data/test_roundtrip/temp.conf -text
 test/modules/md/dns01.py -text
+test/modules/md/dns01_v2.py -text
 test/modules/md/http_challenge_foobar.py -text
 test/modules/md/md_acme.py -text
 test/modules/md/md_cert_util.py -text
