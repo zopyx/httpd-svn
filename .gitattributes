@@ -3,6 +3,8 @@
 build/win32/apache.ico -text
 changes-entries/md_2.4.26.txt -text
 changes-entries/mod_tls_v0.9.0.txt -text
+changes-entries/pr54221.txt -text
+changes-entries/pr61980.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
 docs/icons/alert.black.gif -text svneol=unset#image/gif
@@ -319,6 +321,7 @@ include/http_ssl.h -text
 modules/arch/unix/mod_systemd.c -text
 modules/cache/mod_socache_redis.c -text
 modules/cache/mod_socache_redis.dsp -text
+modules/generators/cgi_common.h -text
 modules/http2/h2_c1.c -text
 modules/http2/h2_c1.h -text
 modules/http2/h2_c1_io.c -text
