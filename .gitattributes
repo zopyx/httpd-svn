@@ -8,6 +8,7 @@ changes-entries/alias-preserve-path.txt -text
 changes-entries/apxs-i-wo-n.txt -text
 changes-entries/dav-browsermatch.txt -text
 changes-entries/davlockdbtype.txt -text
+changes-entries/fix_proxy_determine_address.txt -text
 changes-entries/flushing-chunks.txt -text
 changes-entries/h2_cleanup.txt -text
 changes-entries/h2_date_and_bucket_leak.txt -text
