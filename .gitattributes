@@ -1,6 +1,7 @@
 * text=auto !eol
 .github/workflows/linux.yml -text
 build/win32/apache.ico -text
+changes-entries/fix_proxy_determine_address.txt -text
 changes-entries/linux-log-tid.txt -text
 changes-entries/modssl-no-reneg.txt -text
 changes-entries/pr59396.txt -text
