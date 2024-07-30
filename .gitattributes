@@ -3,6 +3,7 @@
 .github/workflows/windows.yml -text
 /README.md -text
 build/PrintPath -text
+build/modules.c.in -text
 build/win32/apache.ico -text
 changes-entries/ab-source-address.txt -text
 changes-entries/alias-preserve-path.txt -text
