@@ -8,6 +8,7 @@ build/win32/apache.ico -text
 changes-entries/ab-source-address.txt -text
 changes-entries/alias-preserve-path.txt -text
 changes-entries/apxs-i-wo-n.txt -text
+changes-entries/bz69233.txt -text
 changes-entries/dav-browsermatch.txt -text
 changes-entries/davlockdbtype.txt -text
 changes-entries/fix_proxy_determine_address.txt -text
