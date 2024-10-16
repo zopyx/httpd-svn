@@ -8,7 +8,6 @@ build/win32/apache.ico -text
 changes-entries/md_v2.4.28.txt -text
 changes-entries/pr62497.txt -text
 changes-entries/pr65222.txt -text
-changes-entries/pr69397.txt -text
 changes-entries/ssl-hello-vars.txt -text
 changes-entries/tls_removed.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
