@@ -2,6 +2,7 @@
 .github/workflows/linux.yml -text
 .github/workflows/windows.yml -text
 build/win32/apache.ico -text
+changes-entries/md_v2.4.29.txt -text
 changes-entries/modssl-engine-fallback.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
