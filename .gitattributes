@@ -5,6 +5,7 @@
 build/PrintPath -text
 build/modules.c.in -text
 build/win32/apache.ico -text
+changes-entries/github[!!-~]310.txt -text
 changes-entries/md_v2.4.28.txt -text
 changes-entries/md_v2.4.29.txt -text
 changes-entries/md_v2.4.31.txt -text
