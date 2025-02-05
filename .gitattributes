@@ -9,6 +9,7 @@ changes-entries/github[!!-~]310.txt -text
 changes-entries/md_v2.4.28.txt -text
 changes-entries/md_v2.4.29.txt -text
 changes-entries/md_v2.4.31.txt -text
+changes-entries/md_v2.5.1.txt -text
 changes-entries/pr62497.txt -text
 changes-entries/pr65222.txt -text
 changes-entries/ssl-hello-vars.txt -text
@@ -567,6 +568,7 @@ test/modules/md/test_310_conf_store.py -text
 test/modules/md/test_502_acmev2_drive.py -text
 test/modules/md/test_602_roundtrip.py -text
 test/modules/md/test_702_auto.py -text
+test/modules/md/test_710_profiles.py -text
 test/modules/md/test_720_wildcard.py -text
 test/modules/md/test_730_static.py -text
 test/modules/md/test_740_acme_errors.py -text
