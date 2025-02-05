@@ -2,6 +2,7 @@
 .github/workflows/linux.yml -text
 .github/workflows/windows.yml -text
 build/win32/apache.ico -text
+changes-entries/md_v2.5.1.txt -text
 docs/icons/a.gif -text svneol=unset#image/gif
 docs/icons/a.png -text svneol=unset#image/png
 docs/icons/alert.black.gif -text svneol=unset#image/gif
@@ -527,6 +528,7 @@ test/modules/md/test_310_conf_store.py -text
 test/modules/md/test_502_acmev2_drive.py -text
 test/modules/md/test_602_roundtrip.py -text
 test/modules/md/test_702_auto.py -text
+test/modules/md/test_710_profiles.py -text
 test/modules/md/test_720_wildcard.py -text
 test/modules/md/test_730_static.py -text
 test/modules/md/test_740_acme_errors.py -text
