@@ -18,6 +18,7 @@ changes-entries/pr69579.txt -text
 changes-entries/pr69580.txt -text
 changes-entries/pr69590.txt -text
 changes-entries/pr69624.txt -text
+changes-entries/proxyremote_reuse.txt -text
 changes-entries/ssl-check-protoconf.txt -text
 changes-entries/ssl-hello-vars.txt -text
 changes-entries/ssl_prot.txt -text
