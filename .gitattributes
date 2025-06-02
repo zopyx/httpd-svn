@@ -2,6 +2,7 @@
 .github/workflows/linux.yml -text
 .github/workflows/windows.yml -text
 build/win32/apache.ico -text
+changes-entries/dav-get-base-path.txt -text
 changes-entries/github[!!-~]310.txt -text
 changes-entries/md_v2.5.1.txt -text
 changes-entries/pr69590.txt -text
