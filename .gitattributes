@@ -5,6 +5,7 @@
 build/PrintPath -text
 build/modules.c.in -text
 build/win32/apache.ico -text
+changes-entries/SessionDBDCookieName.txt -text
 changes-entries/dav-get-base-path.txt -text
 changes-entries/github[!!-~]310.txt -text
 changes-entries/h2_v2.0.30.txt -text
