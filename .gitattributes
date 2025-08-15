@@ -16,6 +16,7 @@ changes-entries/md_v2.4.29.txt -text
 changes-entries/md_v2.4.31.txt -text
 changes-entries/md_v2.5.1.txt -text
 changes-entries/md_v2.5.2.txt -text
+changes-entries/md_v2.6.1.txt -text
 changes-entries/pr60028.txt -text
 changes-entries/pr60746.txt -text
 changes-entries/pr62497.txt -text
@@ -428,8 +429,6 @@ modules/md/md_store.c -text
 modules/md/md_store.h -text
 modules/md/md_store_fs.c -text
 modules/md/md_store_fs.h -text
-modules/md/md_tailscale.c -text
-modules/md/md_tailscale.h -text
 modules/md/md_time.c -text
 modules/md/md_time.h -text
 modules/md/md_util.c -text
@@ -595,7 +594,6 @@ test/modules/md/test_741_setup_errors.py -text
 test/modules/md/test_750_eab.py -text
 test/modules/md/test_751_sectigo.py -text
 test/modules/md/test_752_zerossl.py -text
-test/modules/md/test_780_tailscale.py -text
 test/modules/md/test_790_failover.py -text
 test/modules/md/test_800_must_staple.py -text
 test/modules/md/test_801_stapling.py -text
