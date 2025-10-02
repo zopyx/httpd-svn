@@ -298,6 +298,7 @@ docs/manual/images/compliance-static.png -text svneol=unset#image/png
 docs/manual/images/custom_errordocs.png -text svneol=unset#image/png
 docs/manual/images/down.gif -text svneol=unset#image/gif
 docs/manual/images/favicon.ico -text
+docs/manual/images/favicon.png -text svneol=unset#image/png
 docs/manual/images/feather.gif -text svneol=unset#image/gif
 docs/manual/images/feather.png -text svneol=unset#image/png
 docs/manual/images/feather_old.gif -text svneol=unset#image/gif
